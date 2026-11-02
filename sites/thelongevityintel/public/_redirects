@@ -12,3 +12,24 @@
 /database/creatine-mono/ /database/creatine 301
 /database/l-theanine /database 301
 /database/l-theanine/ /database 301
+# Wave 2, Nov 2026: 10 of the 12 thin /database/<id> evidence cards merged into the rewritten supplement guides (see content-ledger.csv)
+/database/nr /supplements/nad-boosters-complete-guide 301
+/database/nr/ /supplements/nad-boosters-complete-guide 301
+/database/resveratrol /supplements/best-resveratrol-pterostilbene 301
+/database/resveratrol/ /supplements/best-resveratrol-pterostilbene 301
+/database/omega3 /supplements/best-omega-3-fish-oil 301
+/database/omega3/ /supplements/best-omega-3-fish-oil 301
+/database/vitamin-d /supplements/best-vitamin-d3-k2 301
+/database/vitamin-d/ /supplements/best-vitamin-d3-k2 301
+/database/magnesium /supplements/best-magnesium-supplements 301
+/database/magnesium/ /supplements/best-magnesium-supplements 301
+/database/coq10 /supplements/best-coq10-ubiquinol 301
+/database/coq10/ /supplements/best-coq10-ubiquinol 301
+/database/ashwagandha /supplements/best-ashwagandha-supplements 301
+/database/ashwagandha/ /supplements/best-ashwagandha-supplements 301
+/database/berberine /supplements/best-berberine-supplements 301
+/database/berberine/ /supplements/best-berberine-supplements 301
+/database/quercetin /supplements/quercetin-fisetin-senolytics 301
+/database/quercetin/ /supplements/quercetin-fisetin-senolytics 301
+/database/tmg /database 301
+/database/tmg/ /database 301

@@ -1,9 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
+import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
 import Page from "../legacy/pages/cardio.tsx";
 import meta from "../legacy/pageMeta.json";
 const m = (meta as any)["cardio"];
 ---
 <Base title={`${m.title} | Longevity Intel`} description={m.description} path="/cardio">
-  <Page client:load />
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 crumb-top"><Breadcrumbs items={[{ name: "Home", href: "/" }, { name: m.breadcrumb ?? m.title }]} /></div>
+  <div class="after-crumb"><Page client:load /></div>
 </Base>

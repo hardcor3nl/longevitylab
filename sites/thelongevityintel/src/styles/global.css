@@ -255,6 +255,10 @@ img { height: auto; }
 }
 .fade-up { animation: fade-up .7s var(--ease-out-expo) both; animation-delay: var(--d, 0s); }
 @keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* LCP candidates above the fold (home h1, lede, hero photo): same rise, transform only, so the element is painted
+   from the first frame and Largest Contentful Paint is measurable (an opacity:0 start reports NO_LCP). */
+.rise-up { animation: rise-up .7s var(--ease-out-expo) both; animation-delay: var(--d, 0s); }
+@keyframes rise-up { from { transform: translateY(14px); } to { transform: none; } }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .animate-marquee { animation: marquee 32s linear infinite; will-change: transform; }
 .animate-marquee:hover { animation-play-state: paused; }
@@ -303,7 +307,7 @@ a[class*="rounded-xl"]:active, button:active { transform: scale(.97); }
 [style*="#071a0a"] .text-green-bright, [style*="#061409"] .text-green-bright { color: #4dc478; }
 [style*="#071a0a"] .text-muted, [style*="#071a0a"] [class*="text-muted"] { color: #9fc9a6; }
 /* pages that carry a breadcrumb row above the ported body: the body's own top padding shrinks so the two do not stack */
-.after-crumb > div[class*="pt-28"], .after-crumb > div > div[class*="pt-28"] { padding-top: 1.5rem; }
+.after-crumb > div[class*="pt-28"], .after-crumb > div > div[class*="pt-28"], .after-crumb > div[class*="pt-24"], .after-crumb > div > div[class*="pt-24"], .after-crumb > astro-island > div[class*="pt-2"] { padding-top: 1.5rem; }
 
 /* dark mode: solid fills that carry white text need a deeper green/red, and the bright-green button flips to dark text */
 .dark { --green: #1f7a44; }

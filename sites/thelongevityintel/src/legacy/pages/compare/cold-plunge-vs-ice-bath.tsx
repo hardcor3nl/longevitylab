@@ -8,7 +8,7 @@ import { absoluteUrl } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Cold Plunge vs DIY Ice Bath (2026)',
-  description: 'A complete cost and performance comparison of dedicated cold plunge tubs versus a DIY chest freezer ice bath. Temperature control, filtration, maintenance, and our verdict.',
+  description: 'Dedicated cold plunge tubs vs a DIY chest freezer ice bath: cost, temperature control, filtration, maintenance and our verdict.',
   alternates: { canonical: absoluteUrl('/compare/cold-plunge-vs-ice-bath') },
 }
 

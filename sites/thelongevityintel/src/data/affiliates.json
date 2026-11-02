@@ -427,13 +427,6 @@
     "status": "live"
   },
   {
-    "id": "jarrow-r-ala",
-    "programme": "jarrow-r-ala",
-    "network": "Amazon Associates",
-    "url": "https://amzn.to/4f7ehGI",
-    "status": "live"
-  },
-  {
     "id": "life-extension-fisetin",
     "programme": "life-extension-fisetin",
     "network": "Amazon Associates",
@@ -474,13 +467,6 @@
     "network": "none",
     "url": "https://www.therabody.com/",
     "status": "plain"
-  },
-  {
-    "id": "thorne-dk2",
-    "programme": "thorne-dk2",
-    "network": "Amazon Associates",
-    "url": "https://amzn.to/44djRCp",
-    "status": "live"
   },
   {
     "id": "thorne-ala",

@@ -1,4 +1,4 @@
-import { supplements, getSupplementById } from '@/lib/supplements'
+import { supplements, getSupplementById, supplementHref } from '@/lib/supplements'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { AnimatedSection } from '@/components/AnimatedSection'
@@ -39,7 +39,8 @@ export default function SupplementPage({ params }: { params: { id: string } }) {
   const s = getSupplementById(params.id)
   if (!s) notFound()
 
-  const relatedSupps = supplements.filter(r => s.stacksWith.includes(r.id))
+  // partners without a guide of their own resolve to the hub; leave those out rather than label a hub link with a compound name
+  const relatedSupps = supplements.filter(r => s.stacksWith.includes(r.id) && supplementHref(r.id) !== '/database')
 
   return (
     <div className="pt-28 pb-24">

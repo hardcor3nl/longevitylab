@@ -15,6 +15,8 @@ import { EditorialPromise } from "../legacy/components/EditorialPromise";
 import { QuizTeaser } from "../legacy/components/QuizTeaser";
 import { getAllArticles } from "../lib/content";
 import site from "../../site.config.json";
+import { heroSrcSet, heroFallback } from "../lib/heroes";
+const HERO = "photo-1532187863486-abf9dbad1b69";
 
 const all = await getAllArticles();
 const latest = [...all.filter((a) => a.data.featured), ...all.filter((a) => !a.data.featured)].slice(0, 6);
@@ -28,7 +30,9 @@ const guides = [
 ];
 const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: "Essential Longevity Guides", itemListElement: guides.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, url: new URL(path, site.origin).toString() })) };
 ---
-<Base title="Longevity Intel: Science-Backed Reviews & Protocols" description="Evidence-focused supplement comparisons, wearable and recovery guides, protocols, and a research database, organised so you can weigh sources, limitations, and trade-offs." path="/" jsonLd={[itemList]}>
+<Base title="Longevity Intel: Science-Backed Reviews & Protocols" description="Evidence-focused guides to longevity supplements, wearables, recovery devices, diagnostics and protocols, with sources, limits and trade-offs shown." path="/" jsonLd={[itemList]}>
+  <!-- the hero photo only shows from lg (1024px): preload it there; on phones the LCP is the h1 -->
+  <link slot="head" rel="preload" as="image" href={heroFallback(HERO)} type="image/webp" imagesrcset={heroSrcSet(HERO) ?? undefined} imagesizes="(min-width:1024px) 560px, 1px" media="(min-width: 1024px)" fetchpriority="high" />
   <HomeHero guides={all.length} />
   <TrustBar />
   <CategoryNav />

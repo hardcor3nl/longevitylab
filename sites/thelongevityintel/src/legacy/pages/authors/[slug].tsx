@@ -17,7 +17,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const url = absoluteUrl(`/authors/${author.slug}`)
   return {
     title: `${author.name}, ${author.role}`,
-    description: `${author.bio} Credentials: ${author.credentials}`,
+    description: author.metaDescription ?? `${author.bio} Credentials: ${author.credentials}`,
     alternates: { canonical: url },
     openGraph: {
       title: `${author.name} | ${SITE.name}`,
@@ -38,27 +38,10 @@ export default function AuthorPage({ params }: { params: { slug: string } }) {
     (a, i, arr) => arr.findIndex(x => x.slug === a.slug && x.category === a.category) === i
   )
 
-  const personJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: author.name,
-    jobTitle: author.role,
-    description: author.bio,
-    url: absoluteUrl(`/authors/${author.slug}`),
-    worksFor: {
-      '@type': 'Organization',
-      name: SITE.name,
-      url: SITE.url,
-    },
-    knowsAbout: author.expertise,
-  }
+  // no per-author JSON-LD: the layout already emits the site Organization (with logo), which is the byline everywhere
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
-      />
       <div className="pt-28 pb-24 min-h-screen">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>

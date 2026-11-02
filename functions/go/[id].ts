@@ -1,4 +1,5 @@
 import affiliates from "../../sites/thelongevityintel/src/data/affiliates.json";
+import aliases from "../../sites/thelongevityintel/src/data/affiliate-aliases.json";
 import { deviceClass, refPath, type Affiliate } from "./lib.ts";
 
 interface Env { DB?: D1Database; SITE_ID?: string }
@@ -10,6 +11,9 @@ interface Env { DB?: D1Database; SITE_ID?: string }
  */
 export const onRequestGet: PagesFunction<Env> = async ({ params, request, env, waitUntil }) => {
   const id = String(params.id ?? "").replace(/\/$/, "");
+  // retired duplicate ids: permanent redirect to the id that replaced them (Pages _redirects do not run for Function routes)
+  const alias = (aliases as Record<string, string>)[id];
+  if (alias) return new Response(null, { status: 301, headers: { location: `/go/${alias}`, "cache-control": "public, max-age=86400", "x-robots-tag": "noindex" } });
   const entry = (affiliates as Affiliate[]).find((a) => a.id === id);
   if (!entry) return new Response("Not found", { status: 404, headers: { "x-robots-tag": "noindex" } });
   const headers = { location: entry.url, "cache-control": "no-store", "x-robots-tag": "noindex" };

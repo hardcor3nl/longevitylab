@@ -4,10 +4,19 @@ import { ogUrl } from "./og";
 import { cpdModified } from "./cpd";
 import site from "../../site.config.json";
 
+/** `<title>`: brand suffix only while the whole title stays within 65 characters; Google shows the site name on its own. */
+export const withBrand = (title: string, brand: string, max = 65) => (`${title} | ${brand}`.length <= max ? `${title} | ${brand}` : title);
+
 /** Absolute, slashless URL. */
 export const abs = (p: string) => (p === "/" ? new URL(site.origin + "/").toString() : new URL(p, site.origin).toString());
 /** Real content date: `updated` when present, else `published` (published is the first git commit that added the file). Never build time. */
 export const entryDate = (d: { updated?: string; published: string }) => (d.updated ?? d.published).slice(0, 10);
+
+/**
+ * Crawlable and linked, but noindex and out of the sitemap: interactive tools with little standalone copy (quiz, plan
+ * builder), and the two evidence cards that still have body links from wave-1 content and will 301 to their guides next.
+ */
+export const NOINDEX_ROUTES = new Set(["/quiz", "/get-started", "/database/nmn", "/database/creatine"]);
 
 export async function sitemapGroups(): Promise<SitemapGroup[]> {
   const all = await getAllArticles();
@@ -20,7 +29,7 @@ export async function sitemapGroups(): Promise<SitemapGroup[]> {
     "/database": dateOf("supplements"), "/cost-per-dose": cpdModified(), "/cost-per-dose-statistics": "2026-09-29",
   };
   return [
-    { name: "pages", entries: site.staticRoutes.map((r) => ({ loc: abs(r), lastmod: hubLastmod[r] })) },
+    { name: "pages", entries: site.staticRoutes.map((r) => ({ loc: abs(r), lastmod: hubLastmod[r], noindex: NOINDEX_ROUTES.has(r) })) },
     ...CATEGORIES.map((c) => ({
       name: c,
       entries: byCat(c).map((a) => ({ loc: abs(articleUrl(a)), lastmod: entryDate(a.data), images: [ogUrl(`${a.category}/${a.slug}`)] })),

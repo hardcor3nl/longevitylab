@@ -1,16 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
-import EvidenceRubric from "../components/EvidenceRubric.astro";
 import { protocols } from "../legacy/lib/protocols";
 import { authors, editorialTeam } from "../legacy/lib/authors";
-import { supplements } from "../legacy/lib/supplements";
 import pageMeta from "../legacy/pageMeta.json";
+import EvidenceRubric from "../components/EvidenceRubric.astro";
+import { supplements, mergedRoutes, pendingMerges } from "../legacy/lib/supplements";
 import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
 import ItemListLd from "@portfolio/core/components/ItemListLd.astro";
 import { article as articleLd, canonicalUrl } from "@portfolio/core";
 import { getArticlesByCategory } from "../legacy/lib/content";
-import { orgInfo } from "../lib/seo";
+import { orgInfo, withBrand, NOINDEX_ROUTES } from "../lib/seo";
 import { ogUrl } from "../lib/og";
+import { heroSrcSet, heroFallback } from "../lib/heroes";
 import site from "../../site.config.json";
 
 /**
@@ -27,7 +28,7 @@ export function getStaticPaths() {
     if (OWN_PAGE.has(rel)) continue;
     if (rel === "authors/[slug]") [...new Map([...authors, editorialTeam].map((a) => [a.slug, a])).values()].forEach((a) => add(`authors/${a.slug}`, file, { slug: a.slug }));
     else if (rel === "category/[slug]") ["supplements", "wearables", "diagnostics", "protocols", "recovery"].forEach((s) => add(`category/${s}`, file, { slug: s }));
-    else if (rel === "database/[id]") supplements.forEach((s) => add(`database/${s.id}`, file, { id: s.id }));
+    else if (rel === "database/[id]") supplements.filter((s) => !mergedRoutes[`/database/${s.id}`]).forEach((s) => add(`database/${s.id}`, file, { id: s.id }));
     else if (rel === "protocols/[id]") protocols.forEach((p) => add(`protocols/${p.id}`, file, { id: p.id }));
     else add(rel, file);
   }
@@ -41,19 +42,47 @@ const Page = mod.default;
 const rel = Astro.params.legacy!;
 const meta: any = mod.generateMetadata ? mod.generateMetadata({ params }) : (mod.metadata ?? (pageMeta as any)[rel] ?? {});
 const raw = typeof meta.title === "string" ? meta.title : meta.title?.absolute;
-const title = raw ? `${raw} | Longevity Intel` : "Longevity Intel: Science-Backed Longevity Reviews";
+const title = raw ? withBrand(raw, "Longevity Intel") : "Longevity Intel: Science-Backed Longevity Reviews";
 const description = meta.description ?? "Evidence-focused longevity guides with sources and limitations made visible.";
 const isCategory = rel.startsWith("category/");
 const isProtocol = rel.startsWith("protocols/");
 const catLabel = isCategory ? String(params.slug).replace(/^./, (c) => c.toUpperCase()) : "";
-const crumbs = isCategory ? [{ name: "Home", href: "/" }, { name: catLabel }] : isProtocol ? [{ name: "Home", href: "/" }, { name: "Protocols", href: "/protocols" }, { name: title.replace(/ | Longevity Intel$/, "") }] : [];
+const short = String(meta.breadcrumb ?? raw ?? rel).replace(/\s*\(20\d\d\)$/, ""); // no year stamp in the trail
+// visible trail + BreadcrumbList on every legacy page (the Breadcrumbs component emits the JSON-LD from the same items)
+const PARENT: Record<string, { name: string; href: string }> = {
+  protocols: { name: "Protocols", href: "/protocols" },
+  compare: { name: "Compare", href: "/compare" },
+  database: { name: "Database", href: "/database" },
+  authors: { name: "Authors", href: "/authors" },
+};
+const head = rel.split("/")[0];
+const parent = rel.includes("/") && !isCategory ? PARENT[head] : undefined;
+const crumbs = isCategory
+  ? [{ name: "Home", href: "/" }, { name: catLabel }]
+  : [{ name: "Home", href: "/" }, ...(parent ? [parent] : []), { name: short }];
 const items = isCategory ? getArticlesByCategory(params.slug).map((a) => ({ name: a.frontmatter.title, href: `/${a.category}/${a.slug}` })) : [];
 // expert protocol pages are article-like; their date is the day protocols.ts entered the old repo
-const ld = isProtocol ? [articleLd({ title: title.replace(/ | Longevity Intel$/, ""), description, url: canonicalUrl(site.origin, `/${rel}`, "never"), published: "2026-05-31", image: ogUrl("default"), evidence: "research" }, { ...orgInfo, name: site.name })] : [];
+const pageUrl = canonicalUrl(site.origin, `/${rel}`, "never");
+const org = { ...orgInfo, name: site.name };
+// expert protocol pages open on a full-bleed priority hero photo: preload the same file the <img> requests
+const proto: any = isProtocol ? protocols.find((p) => p.id === params.id) : undefined;
+const protoImage = proto?.image as string | undefined;
+const protoChecked = (proto?.checked as string | undefined) ?? "2026-05-31"; // a dated re-check, else the day protocols.ts entered the old repo
+const ld = isProtocol
+  ? [articleLd({ title: short, description, url: pageUrl, published: "2026-05-31", updated: protoChecked, image: ogUrl("default"), evidence: "research" }, org)]
+  : [];
+const preloads = protoImage ? [{ href: heroFallback(protoImage), as: "image" as const, type: "image/webp", imagesrcset: heroSrcSet(protoImage) ?? undefined, imagesizes: "100vw" }] : [];
+const published = isProtocol ? "2026-05-31" : undefined;
+const modified = isProtocol ? protoChecked : undefined;
 ---
-<Base title={title} description={description} path={`/${rel}`} type={rel.startsWith("compare/") || isProtocol ? "article" : "website"} jsonLd={ld} published={isProtocol ? "2026-05-31" : undefined} modified={isProtocol ? "2026-05-31" : undefined}>
+<Base title={title} description={description} path={`/${rel}`} type={rel.startsWith("compare/") || isProtocol ? "article" : "website"} jsonLd={ld} published={published} modified={modified} noindex={NOINDEX_ROUTES.has(`/${rel}`)} preloads={preloads}>
   {crumbs.length > 0 && <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 crumb-top"><Breadcrumbs items={crumbs} /></div>}
   {isCategory && <ItemListLd items={items} name={`${catLabel} guides`} />}
+  {pendingMerges[`/${rel}`] && (
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6" role="note">
+      <p class="rounded-xl border border-green/25 bg-green/5 px-4 py-3 text-sm text-ink">This short card is being folded into the full guide, which carries the dated trial and guideline sources: <a href={pendingMerges[`/${rel}`]} class="text-green-bright underline underline-offset-2">read the full evidence guide</a>.</p>
+    </div>
+  )}
   <div class={crumbs.length ? "after-crumb" : ""}><Page params={params} /></div>
   {rel === "category/supplements" && (
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20" aria-labelledby="cpd-h">

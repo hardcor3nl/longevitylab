@@ -37,9 +37,9 @@
           "kind": "compare"
         },
         {
-          "href": "/database/nmn",
-          "label": "NMN Evidence Card",
-          "desc": "Scores, mechanism, and stack partners",
+          "href": "/supplements/best-nmn-supplements-2024",
+          "label": "NMN: evidence guide",
+          "desc": "Human trials, limits and cost per study dose",
           "kind": "database"
         },
         {
@@ -542,9 +542,9 @@
           "kind": "compare"
         },
         {
-          "href": "/database/creatine",
-          "label": "Creatine Database Card",
-          "desc": "Evidence summary and stack partners",
+          "href": "/supplements/best-creatine-supplements",
+          "label": "Creatine: evidence guide",
+          "desc": "Meta-analyses, safety and cost per study dose",
           "kind": "database"
         },
         {
@@ -596,9 +596,9 @@
           "kind": "compare"
         },
         {
-          "href": "/database/magnesium",
-          "label": "Glycinate Database Card",
-          "desc": "Our default sleep-friendly form",
+          "href": "/supplements/best-magnesium-supplements",
+          "label": "Magnesium: evidence guide",
+          "desc": "Forms, trials and safety limits",
           "kind": "database"
         },
         {
@@ -643,9 +643,9 @@
           "kind": "best"
         },
         {
-          "href": "/database/omega3",
-          "label": "Carlson Omega-3 Card",
-          "desc": "Top pick evidence profile",
+          "href": "/supplements/best-omega-3-fish-oil",
+          "label": "Omega-3: evidence guide",
+          "desc": "Trials, triglycerides and cost",
           "kind": "database"
         },
         {
@@ -696,9 +696,9 @@
           "kind": "best"
         },
         {
-          "href": "/database/vitamin-d",
-          "label": "D3+K2 Database Card",
-          "desc": "Evidence summary and stack partners",
+          "href": "/supplements/best-vitamin-d3-k2",
+          "label": "Vitamin D3 + K2: evidence guide",
+          "desc": "Guidelines, large trials and safety limits",
           "kind": "database"
         },
         {

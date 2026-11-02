@@ -8,7 +8,7 @@ import { absoluteUrl } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Magnesium Glycinate vs Threonate vs Malate',
-  description: 'The form of magnesium matters enormously for absorption and effect. Full evidence-based comparison of glycinate, L-threonate, and malate, which one for sleep, which for cognition, which for energy.',
+  description: 'Magnesium glycinate, L-threonate and malate compared: absorption, what each form has been studied for (sleep, cognition, energy) and cost.',
   alternates: { canonical: absoluteUrl('/compare/magnesium-forms') },
 }
 

@@ -13,10 +13,10 @@
       "Cognitive"
     ],
     "evidenceLevel": "Moderate",
-    "summary": "A direct NAD+ precursor that restores declining NAD+ levels with age. Strong mechanistic data, growing human trial evidence.",
-    "mechanism": "Converts to NAD+ via the Preiss-Handler pathway. NAD+ is essential for sirtuins, PARP DNA repair, and mitochondrial energy production.",
-    "dosage": "250–500mg/day",
-    "timing": "Morning with or without food",
+    "summary": "Raises blood NAD+ in small human trials (250 to 900 mg/day). Functional benefits so far are small or nominal, and trials are short.",
+    "mechanism": "NMN is a precursor the body converts to NAD+, a coenzyme in cellular energy metabolism. Trials measure the rise in blood NAD+, not outcomes in tissues.",
+    "dosage": "250 mg/day (Igarashi 2022, Yoshino 2021); 300 to 900 mg/day (Yi 2023)",
+    "timing": "Not specified in the cited trials",
     "stacksWith": [
       "resveratrol",
       "tmg",
@@ -24,7 +24,8 @@
     ],
     "avoid": [],
     "affiliateUrl": "/go/prohealth-nmn",
-    "reviewSlug": "supplements/best-nmn-supplements-2024"
+    "reviewSlug": "supplements/best-nmn-supplements-2024",
+    "checked": "2026-11-02"
   },
   {
     "id": "nr",
@@ -231,17 +232,18 @@
       "Recovery",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "summary": "The most evidence-backed performance supplement. Increasingly recognised for cognitive benefits and longevity effects beyond muscle.",
-    "mechanism": "Regenerates ATP via phosphocreatine system. Increases PCr stores in muscle and brain. Neuroprotective at multiple targets.",
-    "dosage": "3–5g/day (no loading needed)",
-    "timing": "Anytime: consistency matters more than timing",
+    "evidenceLevel": "Moderate",
+    "summary": "Creatine monohydrate: a meta-analysis found added lean mass and strength with resistance training in older adults. Bone trials found no benefit.",
+    "mechanism": "Raises creatine stores in muscle. Most human trial evidence is for muscle with resistance training; bone and other outcomes have fewer, mostly null trials.",
+    "dosage": "5 g/day (Preen 2003; a 2025 12-week hair RCT); 3 g/day (a 2-year bone RCT in postmenopausal women)",
+    "timing": "Not specified in the cited trials",
     "stacksWith": [
       "vitamin-d",
       "omega3"
     ],
     "avoid": [],
-    "affiliateUrl": "/go/thorne-creatine"
+    "affiliateUrl": "/go/thorne-creatine",
+    "checked": "2026-11-02"
   },
   {
     "id": "berberine",

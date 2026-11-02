@@ -4,7 +4,7 @@ import { Product } from '@/lib/types'
 import { Check, X, ExternalLink, Award } from 'lucide-react'
 import Link from 'next/link'
 import { useRef } from 'react'
-import { isAffiliateDestination } from '@/lib/affiliateLinks'
+import { affiliateAnchor } from '@/lib/affiliateLinks'
 
 /* Amazon Associates policy requires a date/time-stamped "subject to change"
    notice anywhere price/availability is shown. Bump this when product.price
@@ -20,8 +20,8 @@ const badgeStyles: Record<string, string> = {
 export function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, { once: true, margin: '-60px' })
-  const slug = product.affiliateUrl.startsWith('/go/') ? product.affiliateUrl.slice(4) : ''
-  const monetised = slug ? isAffiliateDestination(slug) : false
+  const link = affiliateAnchor(product.affiliateUrl)
+  const monetised = link.sponsored
 
   return (
     <motion.div
@@ -77,11 +77,11 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
         </div>
       </div>
 
-      {/* CTA: always route via /go/ so disclosures + tracking stay consistent */}
+      {/* CTA: live programmes go via the tracked /go/ hop (rel sponsored); plain brand links go straight to the vendor */}
       <div className="px-5 pb-5">
         <Link
-          href={product.affiliateUrl}
-          rel={monetised ? 'nofollow sponsored noopener' : 'noopener'}
+          href={link.href}
+          rel={link.rel ?? 'noopener'}
           className="group flex items-center justify-center gap-2 w-full py-3 bg-green text-white rounded-xl font-medium text-sm hover:bg-green-bright transition-colors cursor-pointer"
         >
           View product

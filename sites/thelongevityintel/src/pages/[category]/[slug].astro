@@ -10,14 +10,14 @@ import EvidenceBadge from "@portfolio/core/components/EvidenceBadge.astro";
 import SourcesList from "@portfolio/core/components/SourcesList.astro";
 import UpdateLog from "@portfolio/core/components/UpdateLog.astro";
 import { article as articleLd, faqPage, canonicalUrl } from "@portfolio/core";
-import { orgInfo, relatedFor } from "../../lib/seo";
+import { orgInfo, relatedFor, withBrand } from "../../lib/seo";
 import { datasetLinksFor } from "../../lib/datasetLinks";
 import { ogUrl } from "../../lib/og";
 import { getAllArticles, articleFaqs, articleUrl, longDate, CATEGORY_LABEL, type Article } from "../../lib/content";
 import { clusterLinksFor } from "../../legacy/lib/contentClusters";
-import { affiliateLinks, isAffiliateDestination } from "../../legacy/lib/affiliateLinks";
+import { affiliateAnchor } from "../../legacy/lib/affiliateLinks";
 import { editorialTeam } from "../../legacy/lib/authors";
-import { heroSrcSet } from "../../lib/heroes";
+import { heroSrcSet, heroFallback } from "../../lib/heroes";
 import site from "../../../site.config.json";
 
 export async function getStaticPaths() {
@@ -43,15 +43,13 @@ const jsonLd = [
   ...(faqs.length ? [faqPage(faqs)] : []),
 ];
 const pick = (p: { affiliateUrl: string }) => {
-  const slug = p.affiliateUrl.startsWith("/go/") ? p.affiliateUrl.slice(4) : "";
-  const live = slug ? isAffiliateDestination(slug) : false;
-  const href = live ? `/go/${slug}` : (affiliateLinks[slug] ?? p.affiliateUrl);
-  return { href, live };
+  const a = affiliateAnchor(p.affiliateUrl);
+  return { href: a.href, live: a.sponsored };
 };
 const PRICE_CHECKED = "July 2026";
 const badgeClass: Record<string, string> = { "Best Pick": "grade-strong", "Runner-Up": "grade-moderate", Budget: "grade-emerging" };
 ---
-<Base title={`${d.title} | ${site.name}`} description={d.description} path={url} type="article" preloads={d.image ? [{ href: `/img/heroes/${d.image}-800.webp`, as: "image", type: "image/webp", imagesrcset: heroSrcSet(d.image) ?? undefined, imagesizes: "(min-width:1152px) 1152px, 100vw" }] : []} image={ogImage} published={d.published} modified={d.updated ?? d.published} jsonLd={jsonLd}>
+<Base title={withBrand(d.title, site.name)} description={d.description} path={url} type="article" preloads={d.image ? [{ href: heroFallback(d.image), as: "image", type: "image/webp", imagesrcset: heroSrcSet(d.image) ?? undefined, imagesizes: "(min-width:1152px) 1152px, 100vw" }] : []} image={ogImage} published={d.published} modified={d.updated ?? d.published} jsonLd={jsonLd}>
   <div class="pt-28 pb-24">
     <header class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
       <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: CATEGORY_LABEL[a.category], href: a.category === "best" ? "/best" : `/category/${a.category}` }, { name: d.title }]} />

@@ -8,6 +8,8 @@ export interface Author {
   credentials: string
   slug: string
   verifiedReviewer?: boolean
+  /** meta description for the profile page (the bio plus credentials runs past 160 characters) */
+  metaDescription?: string
 }
 
 const editorialTeam: Author = {
@@ -19,6 +21,7 @@ const editorialTeam: Author = {
   articles: 0,
   credentials: 'Editorial attribution; no medical credential claimed.',
   slug: 'editorial-team',
+  metaDescription: 'Who writes Longevity Intel: articles are researched and maintained by the editorial team, with sources shown and no medical credential claimed.',
 }
 
 // Add a contributor only after identity, credentials, permission, and the work
