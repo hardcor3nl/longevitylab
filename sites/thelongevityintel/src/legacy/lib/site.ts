@@ -15,7 +15,7 @@ export const SITE = {
   github: 'https://github.com/hardcor3nl/longevitylab',
   ogImage: '/og-default.png',
   logo: '/logo.png',
-  amazonTag: 'michaelregeer-20',
+  amazonTag: 'thelongevityintel-20',
 } as const
 
 export function absoluteUrl(path = '/'): string {
