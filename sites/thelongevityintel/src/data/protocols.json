@@ -2,36 +2,75 @@
   {
     "id": "bryan-johnson",
     "expert": "Bryan Johnson",
-    "title": "Bryan Johnson Protocol and the Evidence",
-    "checked": "2026-09-29",
+    "title": "Bryan Johnson’s Blueprint Protocol Explained",
+    "checked": "2026-12-14",
     "slug": "bryan-johnson-blueprint-protocol",
-    "description": "Bryan Johnson's Blueprint protocol as listed on his own page (checked 29 Sept 2026): supplements, drugs, diet, exercise and sleep, with evidence notes.",
-    "longDescription": "Bryan Johnson sold Braintree to PayPal (announced 2013 at $800 million, per Wikipedia) and now publishes a daily routine called Blueprint at protocol.bryanjohnson.com. This page lists what his protocol page states, checked on 29 Sept 2026. The biomarker results are self-reported by a founder who sells related products, and no independent trial has tested the combination. It is description, not advice, and not a suggestion to copy any element.",
+    "description": "Explore Bryan Johnson’s meals, workouts, sleep and supplements. See which Blueprint claims match human research and what his biological age scores mean.",
+    "longDescription": "Bryan Johnson builds his day around a consistent bedtime. That explains a detail often lost in accounts of Blueprint, his unusually early last meal. His published guide describes a gap before bed, while his personal schedule goes further. Which parts of that routine would still make sense if you took away the lab tests and the products he sells?",
     "expertImage": "/experts/bryan-johnson.webp",
-    "role": "Entrepreneur; founder of Blueprint",
+    "role": "Entrepreneur and founder of Blueprint",
     "website": "protocol.bryanjohnson.com",
-    "approach": "A published daily routine of fixed timing, exercise, diet, supplements and prescription medicines, with self-reported test results",
+    "approach": "Daily routines",
     "keyPhilosophy": [
-      "Last meal at noon, about 2,250 calories a day, described on his page as 10% calorie restriction",
-      "Bedtime 8:30 pm, waking about 5:00 am",
-      "Six hours of exercise a week: three strength sessions and three cardio sessions",
-      "Results are published on his own page and are not independently verified"
+      "Johnson’s own pages document his schedule and commercial products. They cannot tell us which changes improved his results.",
+      "His mix of strength work and aerobic activity overlaps with public health guidance. The exact training schedule is personal.",
+      "A change in a biological age score tells us how a particular test changed. It cannot tell us how many years he has gained."
     ],
     "sections": [
       {
+        "title": "A day on Blueprint",
+        "description": "Johnson’s schedule has changed over time. These examples distinguish the routine he described from the advice he gives readers.",
+        "items": [
+          {
+            "name": "Why does he finish eating so early?",
+            "dose": "Meal timing",
+            "timing": "Evening",
+            "purpose": "Johnson’s January 2026 guide suggests finishing food four hours before sleep. For someone going to bed at 10 pm that works out to 6 pm. His own noon cutoff in an earlier schedule leaves a much longer gap.",
+            "evidenceNote": "The example illustrates the timing rule. It gives no evidence that a noon deadline improves lifespan."
+          },
+          {
+            "name": "How does he combine lifting and cardio?",
+            "dose": "Mixed training",
+            "timing": "Weekly",
+            "purpose": "His workout guide puts strength work and moderate cardio together on Monday. It counts warm-up and mobility within that session, so an hour on the calendar does not equal an hour of cardio.",
+            "evidenceNote": "For comparison, WHO guidance for adults includes at least 150 minutes of moderate aerobic activity or 75 minutes of vigorous activity per week, plus strength work on two or more days."
+          },
+          {
+            "name": "What does he track at night?",
+            "dose": "Sleep routine",
+            "timing": "Daily",
+            "purpose": "His sleep guide emphasises a repeatable bedtime and a quieter period before bed. A useful distinction when reading his reports is the difference between time set aside for sleep and time actually asleep.",
+            "evidenceNote": "A wearable score depends on its algorithm. Compare like with like before interpreting a change."
+          }
+        ]
+      },
+      {
+        "title": "What his biological age scores can tell us",
+        "description": "Consider a person who changes diet, exercise and medication at the same time. If blood pressure improves, an earlier dinner is only one of several possible explanations.",
+        "items": [
+          {
+            "name": "A comparison with a controlled trial",
+            "dose": "220 adults",
+            "timing": "Two years",
+            "purpose": "In CALERIE, researchers randomly assigned adults to calorie restriction or their usual diet. The restriction group achieved an average reduction of about 12%, well short of the planned 25%. Researchers then compared changes in biological age measures.",
+            "evidenceNote": "The trial had a comparison group. Even so, its biological age analysis could not establish how many extra years anyone would live. The study did not test Blueprint."
+          }
+        ]
+      },
+      {
         "title": "Morning supplements (as listed on his page)",
-        "description": "Johnson's protocol page lists a morning stack of his own branded products plus creatine, collagen, olive oil, omega-3 and an adaptogen blend. Doses below are what his page states, not recommendations.",
+        "description": "A snapshot of Johnson’s published routine recorded in September 2026. His regimen can change. The listed amounts describe his account only.",
         "items": [
           {
             "name": "Longevity Mix",
-            "dose": "Per his protocol page: listed, amount not stated here",
+            "dose": "Reported use",
             "timing": "Morning",
             "purpose": "A branded multi-ingredient powder sold by Johnson's company",
             "evidenceNote": "Proprietary mix sold by his own company; we have not verified its contents or any effect."
           },
           {
             "name": "Creatine Monohydrate",
-            "dose": "Per his protocol page: 5 g",
+            "dose": "Reported use",
             "timing": "Morning",
             "purpose": "Listed in his morning stack",
             "evidenceNote": "Creatine has the strongest human evidence in this stack for exercise performance; see the graded supplement ladder on this site.",
@@ -39,20 +78,20 @@
           },
           {
             "name": "Collagen Peptides",
-            "dose": "Per his protocol page: 11 g",
+            "dose": "Reported use",
             "timing": "Morning; a further scoop at noon",
             "purpose": "Listed in his morning stack"
           },
           {
             "name": "Extra Virgin Olive Oil",
-            "dose": "Per his protocol page: 1 tablespoon",
+            "dose": "Reported use",
             "timing": "Morning and noon",
             "purpose": "Listed in his stack",
             "evidenceNote": "Johnson sells his own olive oil brand; that is a commercial interest."
           },
           {
             "name": "EPA/DHA Omega-3",
-            "dose": "Per his protocol page: 800 mg",
+            "dose": "Reported use",
             "timing": "Morning",
             "purpose": "Listed in his morning stack",
             "evidenceNote": "A large trial of ordinary fish-oil capsules (VITAL) found no reduction in major cardiovascular events; see the supplement ladder.",
@@ -60,7 +99,7 @@
           },
           {
             "name": "Ashwagandha & Rhodiola",
-            "dose": "Per his protocol page: 1 capsule",
+            "dose": "Reported use",
             "timing": "Morning",
             "purpose": "Listed in his morning stack",
             "supplementId": "ashwagandha"
@@ -69,126 +108,87 @@
       },
       {
         "title": "Prescription medications (as listed on his page)",
-        "description": "Johnson's page lists prescription medicines. They are taken under his own physicians. This is a description of one person's protocol, not a suggestion; every item needs a prescriber.",
+        "description": "A snapshot of Johnson’s published routine recorded in September 2026. His regimen can change. The listed amounts describe his account only.",
         "items": [
           {
             "name": "Acarbose",
-            "dose": "Per his protocol page: 400 mg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           },
           {
             "name": "Jardiance (Empagliflozin)",
-            "dose": "Per his protocol page: 10 mg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only; approved for diabetes and other conditions, not for longevity.",
             "isRx": true
           },
           {
             "name": "Candesartan",
-            "dose": "Per his protocol page: 8 mg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           },
           {
             "name": "Repatha (Evolocumab)",
-            "dose": "Per his protocol page: 140 mg every 2 weeks",
-            "timing": "Injection every two weeks",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           },
           {
             "name": "Armour Thyroid + Levothyroxine",
-            "dose": "Per his protocol page: 60 mg + 100 mcg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           },
           {
             "name": "Tadalafil",
-            "dose": "Per his protocol page: 5 mg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           },
           {
             "name": "Oral Minoxidil",
-            "dose": "Per his protocol page: 3.75 mg",
-            "timing": "As listed",
-            "purpose": "Listed on his page",
+            "dose": "Reported use",
+            "timing": "Prescription",
+            "purpose": "Johnson included this in his personal account. His medical history and monitoring matter.",
             "evidenceNote": "Prescription only.",
             "isRx": true
           }
         ]
       },
       {
-        "title": "Diet: noon cutoff and calories",
-        "description": "His page describes a last meal at noon and about 2,250 calories a day.",
-        "items": [
-          {
-            "name": "Noon Food Cutoff",
-            "dose": "Per his protocol page: stops eating around noon",
-            "timing": "Daily",
-            "purpose": "Time-restricted eating",
-            "evidenceNote": "In a 139-person randomised trial in people with obesity (NEJM 2022), time restriction did not beat ordinary calorie restriction for weight loss or metabolic markers."
-          },
-          {
-            "name": "Calorie Restriction, about 10%",
-            "dose": "Per his protocol page: 2,250 kcal/day, described as 10% restriction; 130 g protein, 206 g carbohydrate, 101 g fat",
-            "timing": "Daily",
-            "purpose": "Mild calorie restriction",
-            "evidenceNote": "The CALERIE trial used 25% restriction for two years and found a slower DunedinPACE measure but no significant change in PhenoAge or GrimAge; his level is lower than the trial's."
-          }
-        ]
-      },
-      {
-        "title": "Exercise (as listed on his page)",
-        "description": "His page lists six hours of exercise a week.",
-        "items": [
-          {
-            "name": "Strength and cardio",
-            "dose": "Per his protocol page: 6 hours a week: 3 strength and 3 cardio sessions",
-            "timing": "Weekly",
-            "purpose": "Strength and cardiorespiratory fitness",
-            "evidenceNote": "A cohort of 122,007 patients found the lowest fitness group had about five times the mortality of the elite group (JAMA Netw Open 2018); it is observational."
-          },
-          {
-            "name": "Zone 2 and vigorous cardio",
-            "dose": "Per his protocol page: 150 min moderate (zone 2) and 75 min vigorous per week",
-            "timing": "Within the cardio sessions",
-            "purpose": "Aerobic base and high-intensity work"
-          }
-        ]
-      },
-      {
         "title": "Recovery therapies (as listed on his page)",
-        "description": "His page lists sauna, hyperbaric oxygen, red light and shockwave sessions. Outcomes quoted are self-reported single-person results, not a controlled trial.",
+        "description": "A snapshot of Johnson’s published routine recorded in September 2026. His regimen can change. The listed amounts describe his account only.",
         "items": [
           {
             "name": "Dry Sauna",
-            "dose": "Per his protocol page: 175 F (about 79 C), 20 minutes, daily, with ice protection",
+            "dose": "Reported use",
             "timing": "Daily",
             "purpose": "Heat exposure",
             "isRx": false
           },
           {
             "name": "Red and Near-Infrared Light Therapy",
-            "dose": "Per his protocol page: 6 minutes, twice a day",
+            "dose": "Reported use",
             "timing": "Twice daily",
             "purpose": "Photobiomodulation",
             "evidenceNote": "See the red light evidence page: support for some hair and skin outcomes, none for strength in healthy people."
           },
           {
             "name": "Hyperbaric Oxygen Therapy (HBOT)",
-            "dose": "Per his protocol page: 60 sessions, 5 a week, 90 minutes each, 100% oxygen at 2 atmospheres",
+            "dose": "Reported use",
             "timing": "Weekday sessions",
             "purpose": "Oxygen at raised pressure",
             "evidenceNote": "His page reports after 60 sessions a 2.6% telomere length increase, telomerase activity at an age-12 equivalent, hsCRP below detectable levels, a 28.6% pTAU217 reduction and a 300% VEGF increase. These are self-reported results from one person with no control group; read as hypothesis-generating, not proof.",
@@ -196,88 +196,31 @@
           },
           {
             "name": "Shockwave Therapy",
-            "dose": "Per his protocol page: 4,500 shocks, level 14, 3 times a week",
+            "dose": "Reported use",
             "timing": "Three times a week",
             "purpose": "Listed on his page"
           }
         ]
-      },
-      {
-        "title": "Sleep and skin (as listed on his page)",
-        "description": "His page lists a fixed sleep schedule and a skin routine.",
-        "items": [
-          {
-            "name": "Sleep Timing",
-            "dose": "Per his protocol page: 8:30 pm bedtime, about 5:00 am wake",
-            "timing": "Nightly",
-            "purpose": "Fixed sleep schedule"
-          },
-          {
-            "name": "Skin routine with tretinoin",
-            "dose": "Per his protocol page: tretinoin 0.025 to 0.1%",
-            "timing": "Daily",
-            "purpose": "Skin routine",
-            "evidenceNote": "Prescription strength products need a prescriber. His page reports a skin age of 40 at age 44 and 39 at age 48, self-reported."
-          }
-        ]
-      },
-      {
-        "title": "Self-reported results",
-        "description": "These figures are published by Johnson on his own protocol page and have not been independently verified. We could not find a DunedinPACE value on the page on 29 Sept 2026, so any specific figure quoted elsewhere should be treated as unverified.",
-        "items": [
-          {
-            "name": "Biomarker and fitness percentiles",
-            "dose": "Per his protocol page: muscle 98th percentile; bone density 99th percentile; grip strength top 5%",
-            "timing": "As published",
-            "purpose": "Self-reported by a founder who sells related products",
-            "evidenceNote": "One person, no control group; not evidence the routine causes these results."
-          },
-          {
-            "name": "Reported cost",
-            "dose": "Bloomberg reported about $2 million a year (2023)",
-            "timing": "As reported by Wikipedia",
-            "purpose": "Third-party report, not confirmed on his page",
-            "evidenceNote": "His page says only that he has spent millions of dollars; the exact total is not stated there."
-          }
-        ]
       }
     ],
-    "totalSupplements": "30+ compounds referenced",
-    "estimatedCost": "Not published by Johnson; Bloomberg reported about $2 million a year in 2023 (via Wikipedia)",
+    "totalSupplements": "Varies by version",
+    "estimatedCost": "Unverified",
     "difficulty": "Advanced",
-    "lastUpdated": "2026-09",
-    "disclaimer": "This page describes one person's published protocol, checked on 29 Sept 2026, and is not advice. Several elements are prescription medicines taken under his own physicians; do not copy any prescription or medical procedure without a doctor. Johnson is an experiment of one, not a clinical trial, and his results are self-reported.",
+    "lastUpdated": "2026-12",
+    "disclaimer": "This profile documents public statements and research. Ask your clinician about personal risks before changing medications, supplements or diet.",
     "affiliateDisclosure": "As an Amazon Associate, Longevity Intel earns from qualifying purchases. We also earn a commission on some other affiliate links. This never influences our coverage.",
-    "resultsStats": [
-      {
-        "label": "Last meal",
-        "value": "Noon"
-      },
-      {
-        "label": "Calories (his page)",
-        "value": "2,250 a day"
-      },
-      {
-        "label": "Exercise (his page)",
-        "value": "6 hours a week"
-      },
-      {
-        "label": "Skin age (self-reported)",
-        "value": "39 at age 48"
-      }
-    ],
     "faq": [
       {
-        "question": "How much does Bryan Johnson spend on his Blueprint protocol?",
-        "answer": "Bloomberg reported a cost of around $2 million a year in 2023 (as relayed by Wikipedia). His own protocol page says only that he has spent millions of dollars and gives no exact figure."
+        "question": "Has Bryan Johnson proved that Blueprint reverses ageing?",
+        "answer": "His reports describe changes in individual markers. Without a control group it is impossible to isolate which parts of the routine contributed or estimate a lifespan benefit."
       },
       {
-        "question": "What is Bryan Johnson's biological age?",
-        "answer": "His protocol page reports a skin age of 39 at chronological age 48 and several fitness percentiles. These are self-reported and not independently verified. We could not find a DunedinPACE value on his page on 29 Sept 2026."
+        "question": "Does Blueprint require eating the last meal at noon?",
+        "answer": "Johnson has described a noon cutoff for himself. His January 2026 guide uses a gap of four hours before bedtime, which gives different clock times for different schedules."
       },
       {
-        "question": "What supplements does Bryan Johnson take?",
-        "answer": "His page lists a morning stack of branded products (Longevity Mix, Essentials capsules, antioxidants, protein) plus creatine, collagen peptides, olive oil, EPA/DHA and an ashwagandha and rhodiola capsule. Wikipedia reports that he cut his daily supplements from 111 to 30 by March 2026. This describes his routine and is not a recommendation."
+        "question": "How much does Blueprint cost?",
+        "answer": "A personal research programme can include staff, tests and devices as well as food. We could not verify a current annual total or a single shopping list that reproduces it."
       }
     ],
     "image": "photo-1532187863486-abf9dbad1b69",
@@ -287,7 +230,29 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bryan_Johnson_2026.jpg"
-    }
+    },
+    "references": [
+      {
+        "name": "Johnson’s published protocol, January 2026",
+        "url": "https://blueprint.bryanjohnson.com/en-nl/blogs/news/bryan-johnsons-protocol"
+      },
+      {
+        "name": "Blueprint workout schedule",
+        "url": "https://blueprint.bryanjohnson.com/blogs/news/exercise-and-fitness-protocol-for-longevity"
+      },
+      {
+        "name": "Johnson’s sleep guide",
+        "url": "https://protocol.bryanjohnson.com/sleep/"
+      },
+      {
+        "name": "WHO guidance on physical activity",
+        "url": "https://www.who.int/initiatives/behealthy/physical-activity/"
+      },
+      {
+        "name": "CALERIE trial analysis of biological age measures",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28531269/"
+      }
+    ]
   },
   {
     "id": "andrew-huberman",
@@ -490,181 +455,72 @@
   {
     "id": "david-sinclair",
     "expert": "David Sinclair, PhD",
-    "title": "David Sinclair's Supplement Protocol",
+    "title": "David Sinclair’s Supplements and the Human Evidence",
     "slug": "david-sinclair-longevity-protocol",
-    "description": "David Sinclair's supplement stack as of his June 2025 interviews: NMN, resveratrol, fisetin kept, quercetin dropped, berberine largely replacing metformin.",
-    "longDescription": "Dr. David Sinclair is Professor of Genetics at Harvard Medical School and co-director of the Paul F. Glenn Center for Biology of Aging Research. His 2019 book Lifespan and his Information Theory of Aging established him as the most widely read longevity scientist in the world. His protocol has evolved significantly from the one described in Lifespan: he dropped quercetin in 2023 (new research suggested SIRT6/NRF2 interference), largely replaced metformin with berberine (GI tolerance), added rapamycin quarterly, and added nattokinase and spermidine to his stack.",
+    "description": "What David Sinclair said about NMN and resveratrol, how human trials tested them, and why reports of his current supplement stack differ.",
+    "longDescription": "In a 2019 interview with Rhonda Patrick, David Sinclair described taking roughly a gram each of NMN and resveratrol daily. Lists online often combine that interview with later comments. We could verify the original exchange. We could not verify a complete current regimen, so this review follows the two compounds from the interview into human trials.",
     "expertImage": "/experts/david-sinclair.webp",
     "role": "Professor of Genetics, Harvard Medical School. Author of Lifespan.",
-    "website": "sinclair.hms.harvard.edu",
-    "approach": "Information Theory of Aging: restore epigenetic information that drives youthful gene expression via sirtuins, NAD+, and senolytics",
+    "website": "www.foundmyfitness.com/episodes/david-sinclair-personal-dosage-supplementation-habits",
+    "approach": "Ageing research",
     "keyPhilosophy": [
-      "Aging is a disease: and like all diseases, it can be treated and reversed",
-      "The Information Theory of Aging: cells lose epigenetic information over time; restoring it is the key to reversing aging",
-      "NAD+ is the master regulator: sirtuins require it; restoring declining NAD+ (via NMN) is central to his longevity strategy",
-      "Xenohormesis: compounds made by stressed plants (resveratrol, fisetin, quercetin) activate our own survival pathways",
-      "Skips breakfast daily: fasting activates AMPK, sirtuins, and autophagy that food shuts down",
-      "Dropped quercetin (2023), dropped metformin (largely), added rapamycin quarterly. The protocol evolves with evidence"
+      "A personal account establishes what Sinclair said at the time. It leaves the question of benefit open.",
+      "The most interesting NMN result comes from a small group with prediabetes. Broader trials measured different outcomes.",
+      "A resveratrol trial in older men raises a question about taking it alongside exercise. The participants and dose matter."
     ],
     "sections": [
       {
-        "title": "Core Morning Stack",
-        "description": "Sinclair's primary daily supplements: unchanged for years at their core, though doses and additions have evolved.",
+        "title": "Why two NMN findings can both be true",
+        "description": "NMN is a precursor of NAD+, a molecule involved in cellular metabolism. A study can detect an effect inside muscle without seeing a meaningful change in an ordinary fasting blood test.",
         "items": [
           {
-            "name": "NMN",
-            "dose": "1g",
-            "timing": "Morning with yogurt (fat improves absorption)",
-            "purpose": "NAD+ restoration: Sinclair was instrumental in popularising NMN as the primary NAD+ precursor",
-            "evidenceNote": "Sinclair takes 1g: twice to four times higher than typical clinical trial doses (250–500mg). He argues higher doses are warranted given the steep NAD+ decline with age.",
-            "supplementId": "nmn"
+            "name": "A signal in muscle",
+            "dose": "Muscle response",
+            "timing": "10 weeks",
+            "purpose": "Yoshino and colleagues studied postmenopausal women with prediabetes and overweight or obesity. They measured how much glucose the body could take up while researchers controlled insulin and glucose levels. Muscle insulin sensitivity improved with NMN.",
+            "evidenceNote": "The researchers selected a specific metabolic risk group. The result gives little information about a younger adult with normal glucose."
           },
           {
-            "name": "Resveratrol",
-            "dose": "1g",
-            "timing": "Morning with olive oil or yogurt: fat required for absorption",
-            "purpose": "SIRT1 activator: core of Sinclair's sirtuin activation strategy. Synergistic with NMN.",
-            "evidenceNote": "Resveratrol's human evidence is more contested than Sinclair's own enthusiasm suggests. He acknowledges the human RCT data is mixed, but continues based on mechanistic plausibility and his own biomarkers.",
-            "productSlug": "thorne-resveratrol"
-          },
-          {
-            "name": "Berberine",
-            "dose": "1g/day",
-            "timing": "With food",
-            "purpose": "AMPK activator: largely replaced metformin. Similar mechanism, better GI tolerance, no prescription required.",
-            "evidenceNote": "Sinclair switched from metformin primarily due to GI side effects. Berberine activates AMPK through a slightly different mechanism (mitochondrial complex I inhibition vs. metformin's direct AMPK activation).",
-            "supplementId": "berberine"
-          },
-          {
-            "name": "Vitamin D3 + K2",
-            "dose": "5,000 IU D3",
-            "timing": "Morning",
-            "purpose": "Immune function, bone health, cancer risk reduction. Sinclair considers vitamin D deficiency a significant longevity risk",
-            "productSlug": "thorne-d3k2"
-          },
-          {
-            "name": "Omega-3",
-            "dose": "Daily (dose not publicly specified)",
-            "timing": "With food",
-            "purpose": "Cardiovascular protection, anti-inflammatory, brain health",
-            "supplementId": "omega3"
-          },
-          {
-            "name": "Alpha-Lipoic Acid",
-            "dose": "500mg",
-            "timing": "Morning",
-            "purpose": "Mitochondrial antioxidant, glucose disposal, heavy metal chelation",
-            "evidenceNote": "Part of Sinclair's antioxidant stack. R-ALA form is significantly better absorbed than racemic ALA.",
-            "productSlug": "jarrow-rala"
-          },
-          {
-            "name": "CoQ10",
-            "dose": "Daily (dose not specified)",
-            "timing": "With fat",
-            "purpose": "Mitochondrial electron transport, lipid-soluble antioxidant",
-            "productSlug": "jarrow-ubiquinol"
+            "name": "A wider look at routine blood tests",
+            "dose": "342 adults",
+            "timing": "8 trials",
+            "purpose": "A 2024 analysis pooled randomised trials lasting 14 days to 12 weeks. It found no significant benefit for fasting glucose, insulin, HbA1c or blood lipids. Most participants did not have diabetes.",
+            "evidenceNote": "A fasting result and a controlled test of insulin response answer different questions. Neither measures how long participants lived."
           }
         ]
       },
       {
-        "title": "Senolytics & Autophagy",
-        "description": "Sinclair's updated senolytic protocol: quercetin dropped in 2023, fisetin retained, spermidine added for autophagy.",
+        "title": "Resveratrol and exercise",
+        "description": "One reason to look beyond the proposed mechanism is that an intervention can work against a goal a reader cares about.",
         "items": [
           {
-            "name": "Fisetin",
-            "dose": "500mg daily",
-            "timing": "With fat",
-            "purpose": "Senolytic: clears senescent cells. Retained after dropping quercetin in 2023. More potent senolytic than quercetin in mouse studies.",
-            "evidenceNote": "Sinclair dropped quercetin in 2023 after research suggested possible SIRT6 and NRF2 pathway interference. Fisetin does not have this concern and shows stronger senolytic activity in animal models.",
-            "productSlug": "fisetin-lifeext"
-          },
-          {
-            "name": "Spermidine",
-            "dose": "1–2mg",
-            "timing": "Morning",
-            "purpose": "Autophagy inducer: triggers cellular self-cleaning. Found in aged cheese, wheat germ, mushrooms.",
-            "evidenceNote": "Sinclair added spermidine after 2022 human studies showed cognitive protection and cardiovascular benefits. The mechanistic case (autophagy induction) is strong; long-term human RCTs are emerging.",
-            "productSlug": "primeadine-spermidine"
-          },
-          {
-            "name": "Nattokinase",
-            "dose": "Daily (standard dose)",
-            "timing": "Away from food (best absorbed on empty stomach)",
-            "purpose": "Fibrinolytic enzyme from fermented soybeans: reduces fibrin and clot formation. Emerging cardiovascular data.",
-            "evidenceNote": "Sinclair added nattokinase in 2023. Mechanistically interesting for cardiovascular risk. Human trial data growing but not yet conclusive."
+            "name": "What happened when older men trained?",
+            "dose": "27 men",
+            "timing": "8 weeks",
+            "purpose": "Researchers randomly assigned inactive older men to resveratrol or placebo during intensive training. The placebo group saw a larger improvement in maximal oxygen uptake. The study used 250 mg of resveratrol daily, a quarter of the amount Sinclair described.",
+            "evidenceNote": "This small trial cannot predict the response to a different dose in athletes, women or younger adults. It does challenge the assumption that adding a supplement will amplify training gains."
           }
         ]
       },
       {
-        "title": "Prescription & Quarterly Interventions",
-        "description": "Sinclair's pharmacological longevity interventions: some quarterly pulsed, some daily.",
+        "title": "How to check a supplement list",
+        "description": "Look for a date and the original question. A researcher describing a study, a past habit and a current prescription may mention three different things in one conversation.",
         "items": [
           {
-            "name": "Rapamycin",
-            "dose": "~6mg quarterly (pulsed)",
-            "timing": "Every 3 months",
-            "purpose": "mTOR inhibition: Sinclair uses a quarterly pulsed protocol rather than a weekly continuous approach",
-            "evidenceNote": "Rx only. Sinclair argues that intermittent rapamycin may capture mTOR inhibition benefits while minimising immunosuppression. This is a contentious area. The optimal dosing frequency is genuinely unknown.",
-            "isRx": true
-          },
-          {
-            "name": "Low-dose Aspirin",
-            "dose": "81mg",
-            "timing": "Daily",
-            "purpose": "Anti-inflammatory, cardiovascular protection: Sinclair continues despite updated cardiology guidance against routine aspirin in healthy adults",
-            "evidenceNote": "Rx-free but contested. Updated AHA/ACC guidelines (2022) no longer recommend aspirin for primary prevention in most adults. Sinclair continues based on his personal risk assessment."
-          },
-          {
-            "name": "Statin",
-            "dose": "80mg (high-intensity)",
-            "timing": "Evening",
-            "purpose": "Aggressive ApoB/LDL-C lowering for cardiovascular risk reduction",
-            "evidenceNote": "Rx only. Sinclair is explicit about treating cholesterol aggressively. He views cardiovascular disease as the most preventable of the \"four horsemen\" of aging.",
-            "isRx": true
-          },
-          {
-            "name": "Metformin (occasional)",
-            "dose": "1g when taken",
-            "timing": "Evening",
-            "purpose": "AMPK activation: Sinclair reduced metformin use due to GI side effects but has not entirely eliminated it",
-            "evidenceNote": "Rx only. Sinclair has not publicly abandoned metformin. He uses it more sporadically than previously. The berberine switch is largely pragmatic (GI tolerance) rather than philosophical.",
-            "isRx": true
-          }
-        ]
-      },
-      {
-        "title": "Lifestyle & Fasting",
-        "description": "Sinclair's non-supplement longevity practices: which he argues are equal in importance to his pill protocol.",
-        "items": [
-          {
-            "name": "Intermittent Fasting (skip breakfast)",
-            "dose": "First meal at 1–2 PM, last meal 8–9 PM",
-            "timing": "Daily",
-            "purpose": "AMPK activation, sirtuin activation, autophagy induction, IGF-1 reduction. Sinclair has skipped breakfast for a decade.",
-            "evidenceNote": "Sinclair's IGF-1 is reported at 40% below population average, consistent with reduced mTOR/IGF-1 signalling that animal longevity models associate with extended lifespan."
-          },
-          {
-            "name": "Cold Exposure",
-            "dose": "2–3x/week cold shower or brief outdoor cold",
-            "timing": "Post-exercise or morning",
-            "purpose": "Xenohormesis: mild stress activates survival pathways. Norepinephrine release, mitochondrial biogenesis.",
-            "evidenceNote": "Sinclair frames cold exposure as a form of xenohormesis, the same concept as plant polyphenols activating human survival pathways."
-          },
-          {
-            "name": "Plant-heavy, Low Red Meat Diet",
-            "dose": "Predominantly plants, minimal red meat",
-            "timing": "Daily",
-            "purpose": "Reduce IGF-1 signalling (mTOR inhibition via lower amino acid load), increase polyphenol intake, gut microbiome diversity",
-            "evidenceNote": "Sinclair's dietary approach conflicts with high-protein strategies favoured by some other longevity physicians. The core tension: anti-sarcopenic protein intake versus mTOR inhibition. Both have valid mechanistic cases."
+            "name": "Does he still take metformin?",
+            "dose": "Unconfirmed",
+            "timing": "Current use",
+            "purpose": "We could not confirm a current dosing schedule from the sources below. We have removed the previous timetable for prescription medicines and other compounds that lacked dated primary sources.",
+            "evidenceNote": "Medication decisions depend on individual conditions and clinical monitoring. A public interview cannot establish suitability."
           }
         ]
       }
     ],
-    "totalSupplements": 14,
-    "estimatedCost": "$80–150/month (excluding Rx)",
+    "totalSupplements": "2 examined",
+    "estimatedCost": "Unverified",
     "difficulty": "Intermediate",
-    "lastUpdated": "2025-01",
-    "disclaimer": "Sinclair's protocol has changed significantly since Lifespan was published in 2019, always use current interview data, not the book. Rapamycin, statins, and metformin require prescriptions. The scientific community has ongoing debates about several of Sinclair's claims, particularly resveratrol's human efficacy.",
+    "lastUpdated": "2026-12",
+    "disclaimer": "This profile documents public statements and research. Ask your clinician about personal risks before changing medications, supplements or diet.",
     "affiliateDisclosure": "As an Amazon Associate, Longevity Intel earns from qualifying purchases. We also earn a commission on some other affiliate links.",
     "image": "photo-1582719478250-c89cae4dc85b",
     "expertImageCredit": {
@@ -673,6 +529,39 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_David_Sinclair_01.jpg"
-    }
+    },
+    "checked": "2026-12-14",
+    "references": [
+      {
+        "name": "Sinclair and Patrick on supplement use, November 2019",
+        "url": "https://www.foundmyfitness.com/episodes/david-sinclair-personal-dosage-supplementation-habits"
+      },
+      {
+        "name": "Yoshino and colleagues on muscle insulin sensitivity",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33888596/"
+      },
+      {
+        "name": "Eight randomised NMN trials on glucose and lipids",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531138/"
+      },
+      {
+        "name": "Resveratrol and exercise training in older men",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23878368/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "What supplements did David Sinclair describe taking?",
+        "answer": "In November 2019 he described daily NMN and resveratrol. This is a historical account. His current regimen may differ."
+      },
+      {
+        "question": "Has either supplement been shown to extend human lifespan?",
+        "answer": "The trials reviewed here measured metabolic markers and responses to training. They did not establish a human lifespan benefit."
+      },
+      {
+        "question": "Why is the list shorter than other versions online?",
+        "answer": "This profile requires an attributable statement about personal use. A mention in a research discussion alone does not meet that standard."
+      }
+    ]
   }
 ]
