@@ -4,19 +4,15 @@ import HomeHero from "../components/HomeHero.astro";
 import ArticleCard from "../components/ArticleCard.astro";
 import CorrectionsBand from "../components/CorrectionsBand.astro";
 import { ArrowUpRight } from "@lucide/astro";
-import { TrustBar } from "../legacy/components/TrustBar";
 import { CategoryNav } from "../legacy/components/CategoryNav";
 import { HubPillars } from "../legacy/components/HubPillars";
-import { StartHere } from "../legacy/components/StartHere";
 import { TopGuides } from "../legacy/components/TopGuides";
 import { DatabaseTeaser } from "../legacy/components/DatabaseTeaser";
-import { ProtocolsTeaser } from "../legacy/components/ProtocolsTeaser";
-import { EditorialPromise } from "../legacy/components/EditorialPromise";
 import { QuizTeaser } from "../legacy/components/QuizTeaser";
 import { getAllArticles } from "../lib/content";
 import site from "../../site.config.json";
-import { heroSrcSet, heroFallback } from "../lib/heroes";
-const HERO = "photo-1532187863486-abf9dbad1b69";
+
+
 
 const all = await getAllArticles();
 const latest = [...all.filter((a) => a.data.featured), ...all.filter((a) => !a.data.featured)].slice(0, 6);
@@ -30,10 +26,30 @@ const guides = [
 ];
 const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: "Essential Longevity Guides", itemListElement: guides.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, url: new URL(path, site.origin).toString() })) };
 ---
-<Base title="Longevity Intel | Supplement Reviews & Evidence Grades" description="Compare longevity supplements, wearables and recovery tools by evidence grade and cost. Explore study results, limitations and practical guides." path="/" jsonLd={[itemList]}>
-  <!-- the hero photo only shows from lg (1024px): preload it there; on phones the LCP is the h1 -->
-  <link slot="head" rel="preload" as="image" href={heroFallback(HERO)} type="image/webp" imagesrcset={heroSrcSet(HERO) ?? undefined} imagesizes="(min-width:1024px) 560px, 1px" media="(min-width: 1024px)" fetchpriority="high" />
+<Base motion={false} title="Longevity Intel | Supplements, Health Tech & Research" description="Compare longevity supplements, wearables and recovery tools by evidence grade and cost. Explore study results, limitations and practical guides." path="/" jsonLd={[itemList]}>
   <HomeHero guides={all.length} />
+  <section class="max-w-7xl mx-auto px-5 lg:px-8 py-12 lg:py-16" aria-labelledby="desk-heading">
+    <div class="flex justify-between gap-4 items-center mb-7">
+      <h2 id="desk-heading" class="font-display text-3xl md:text-4xl">The evidence desk</h2>
+      <a href="/how-we-research" class="text-green font-semibold text-sm hover:underline">Our method ↗</a>
+    </div>
+    <div class="desk-grid">
+      {[
+        ["Protocols", "Bryan Johnson’s Blueprint", "How much of his routine holds up outside his own lab?", "/protocols/bryan-johnson"],
+        ["Supplements", "David Sinclair’s stack", "What human trials found for NMN and resveratrol.", "/protocols/david-sinclair"],
+        ["Wearables", "Stelo or Lingo?", "Two $89 plans. Two different wear times.", "/wearables/best-continuous-glucose-monitors"],
+        ["Red light", "Joovv Solo 3.0", "Why six inches changes the output comparison.", "/recovery/joovv-solo-3-review"],
+        ["Recovery", "Boots vs garments", "Feeling better and regaining strength can diverge.", "/recovery/compression-therapy-guide"],
+      ].map(([topic,title,summary,href],i)=>(
+        <a class="desk-link" href={href}>
+          <span class="desk-label font-mono">0{i+1}　/　{topic}</span>
+          <h3 class="font-display">{title}</h3><p>{summary}</p>
+          <ArrowUpRight size={22} aria-hidden="true" />
+        </a>
+      ))}
+    </div>
+    <p class="text-xs text-muted mt-3">Bryan Johnson portrait cropped from <a class="underline" href="https://commons.wikimedia.org/wiki/File:Bryan_Johnson_2026.jpg">M Robertson’s photograph</a> · <a class="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </section>
   <nav aria-label="Research shortcuts" class="bg-surface border-y border-border">
     <div class="max-w-7xl mx-auto px-5 lg:px-8 grid sm:grid-cols-3">
       {[
@@ -49,17 +65,13 @@ const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: 
       ))}
     </div>
   </nav>
-  <TrustBar />
   <CategoryNav />
-  <HubPillars />
-  <StartHere />
-  <TopGuides />
   <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20" aria-labelledby="latest-h">
     <div class="flex items-end justify-between mb-10 reveal">
       <div>
         <div class="section-rule"></div>
-        <p class="font-mono text-xs uppercase tracking-[.14em] text-green-bright mb-2">Featured</p>
-        <h2 id="latest-h" class="font-display text-4xl md:text-5xl text-ink leading-tight">Featured reviews</h2>
+        <p class="font-mono text-xs uppercase tracking-[.14em] text-green-bright mb-2">From the archive</p>
+        <h2 id="latest-h" class="font-display text-4xl md:text-5xl text-ink leading-tight">More reviews</h2>
       </div>
       <a href="/best" class="flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink transition-colors group">Best lists<ArrowUpRight class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" /></a>
     </div>
@@ -69,8 +81,26 @@ const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: 
     </div>
   </section>
   <DatabaseTeaser />
-  <ProtocolsTeaser />
-  <EditorialPromise />
+  <HubPillars />
+  <TopGuides />
   <QuizTeaser />
   <CorrectionsBand />
 </Base>
+
+<style>
+.desk-grid{display:grid;gap:14px;grid-template-columns:1.12fr 1fr 1fr}
+.desk-link{position:relative;padding:1.45rem;background:var(--surface);border:1px solid var(--border);border-radius:18px;transition:border-color .2s}
+.desk-link:hover{border-color:var(--green-glow)}
+.desk-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--green)}
+.desk-link h3{margin:1.25rem 0 .4rem;font-size:1.4rem}
+.desk-link p{font-size:.95rem;color:var(--muted);line-height:1.55}
+.desk-link :global(svg){position:absolute;top:1.45rem;right:1.25rem;color:var(--green)}
+.desk-link:first-child{grid-row:span 2;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(0deg,#051928 0%,#051928ed 24%,#05192822 92%),#123853;color:white;isolation:isolate;overflow:hidden}
+.desk-link:first-child::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#051928 0%,#051928de 35%,#05192814 85%,#05192899),url('/experts/bryan-johnson.webp') center 26% / cover;opacity:.98}
+.desk-link:first-child .desk-label{position:absolute;top:1.5rem;left:1.5rem;color:white}
+.desk-link:first-child :global(svg){color:#84ffdf}
+.desk-link:first-child h3{font-size:clamp(1.8rem,3vw,2.65rem)}
+.desk-link:first-child p{color:#e3eeff}
+@media(max-width:900px){.desk-grid{grid-template-columns:1fr 1fr}.desk-link:first-child{grid-column:span 2;min-height:310px}}
+@media(max-width:560px){.desk-grid{grid-template-columns:1fr}.desk-link:first-child{grid-column:span 1}.desk-link h3{margin-top:.65rem}.desk-link{padding:1.1rem}}
+</style>
