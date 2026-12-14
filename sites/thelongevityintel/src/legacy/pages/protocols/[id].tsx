@@ -93,7 +93,7 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
                   <p className="text-muted text-sm mb-2">{protocol.role}</p>
                   <a href={`https://${protocol.website}`} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs text-green-bright hover:text-green transition-colors cursor-pointer">
-                    {protocol.website} <ExternalLink className="w-3 h-3" />
+                    {protocol.id === 'david-sinclair' ? 'Original interview' : protocol.website} <ExternalLink className="w-3 h-3" />
                   </a>
                   <p className="text-muted text-[11px] mt-2">
                     Photo: <a href={protocol.expertImageCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-ink">{protocol.expertImageCredit.author}</a>,{' '}
@@ -109,7 +109,7 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
 
               {/* Philosophy */}
               <div className="mb-10">
-                <h2 className="font-display text-2xl text-ink mb-4">Core Philosophy</h2>
+                <h2 className="font-display text-2xl text-ink mb-4">{protocol.references ? 'What the evidence supports' : 'Core Philosophy'}</h2>
                 <ul className="space-y-3">
                   {protocol.keyPhilosophy.map((point, i) => (
                     <li key={i} className="flex items-start gap-3">
@@ -137,7 +137,7 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
                     {section.items.map((item) => (
                       <div key={item.name}
                         className="bg-surface border border-border rounded-2xl p-5 hover:border-green/25 transition-colors">
-                        <div className="flex items-start justify-between gap-4 mb-2">
+                        <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-2">
                           <div className="flex-1">
                             <div className="flex items-center gap-2 flex-wrap">
                               <h3 className="font-display text-lg text-ink">{item.name}</h3>
@@ -156,7 +156,7 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
                             </div>
                             <p className="text-sm text-muted mt-0.5">{item.purpose}</p>
                           </div>
-                          <div className="text-right shrink-0">
+                          <div className="sm:text-right shrink-0">
                             <div className="font-mono text-xs font-medium text-ink bg-surface-2 px-2.5 py-1 rounded-lg">{item.dose}</div>
                           </div>
                         </div>
@@ -174,6 +174,16 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
                 </div>
               ))}
 
+              {protocol.references && (
+                <section className="mb-10 border-t border-border pt-6">
+                  <h2 className="font-display text-3xl text-ink">Sources and further reading</h2>
+                  <p className="text-sm text-muted my-3">Editorial review · 14 December 2026</p>
+                  <ul>{protocol.references.map((ref: {name: string, url: string}) => (
+                    <li key={ref.url}><a className="block py-2 text-green underline underline-offset-4" href={ref.url}>{ref.name}</a></li>
+                  ))}</ul>
+                  {protocol.id === 'david-sinclair' && <Link className="block mt-4 font-semibold text-green" href="/compare/nmn-vs-nr">Compare NMN and NR →</Link>}
+                </section>
+              )}
               {/* FAQ */}
               {protocol.faq && (
                 <div className="mb-12">

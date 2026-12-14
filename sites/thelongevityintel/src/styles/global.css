@@ -4,8 +4,7 @@
 /* latin subset only: the variable DM Sans package ships every script in one stylesheet */
 @font-face { font-family: "DM Sans Variable"; font-style: normal; font-display: swap; font-weight: 100 1000; src: url("../../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2") format("woff2-variations"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
-/* Longevity Intel: cream paper, ink text, one green, one amber. Instrument Serif display, DM Sans body, DM Mono labels.
-   Tokens are the live site's own; the upgrade adds depth (layered shadows, hairlines, grain), not a new palette. */
+/* Shared design tokens */
 @theme inline {
   --color-ink: var(--ink);
   --color-cream: var(--cream);
@@ -347,3 +346,56 @@ a.lift.glow::after { opacity: 1; }
   .site-nav { view-transition-name: site-nav; } ::view-transition-group(site-nav) { animation-duration: 0s; }
   @keyframes vt-out { to { opacity: 0; } } @keyframes vt-in { from { opacity: 0; } }
 }
+
+
+/* Longevity Intel — editorial palette */
+:root {
+  --cream:#f5f8fb; --surface:#fff; --surface-2:#e9f0f7; --ink:#0b2137;
+  --muted:#4d6175; --border:#d7e1eb; --border-2:#e2ebf3;
+  --green:#005fa6; --green-bright:#005b93; --green-glow:#23bfc5;
+  --shadow-green:0 6px 18px -8px #0067ae70;
+  --shadow-sm:0 2px 5px #15365406; --shadow-md:0 8px 24px -14px #14345037;
+  --shadow-lg:0 18px 44px -18px #15395436;
+}
+html.dark {
+  --cream:#071421; --surface:#0d2032; --surface-2:#122b41; --ink:#f0f7ff;
+  --muted:#b0c4d7; --border:#284256; --border-2:#213a4d;
+  --green:#65e7db; --green-bright:#79d8ff; --green-glow:#4cbecf;
+}
+html.dark .bg-green.text-white, html.dark .bg-green-bright.text-white,
+html.dark .hover\:bg-green-bright:hover.text-white { background:#006294; color:white }
+.font-display, .prose h2, .prose h3, .sources h2, .update-log h2 {
+  font-family:var(--font-sans); font-weight:650; letter-spacing:-.038em; line-height:1.14;
+}
+h1.font-display {letter-spacing:-.052em;font-weight:680}
+main header h1.font-display {max-width:24ch}
+.prose {font-size:clamp(1rem,1vw + .45rem,1.13rem);line-height:1.8}
+.prose > p:first-of-type::first-letter {float:none;font:inherit;margin:0;color:inherit}
+.prose h2 {font-size:clamp(1.45rem,2.6vw,2rem);padding-bottom:.75rem}
+.prose thead th {color:#f5fbff;background:#113149;border-color:#113149;font-size:.74rem}
+.prose tbody tr:nth-child(even) {background:color-mix(in srgb,var(--surface-2) 65%,transparent)}
+.prose td:first-child {font-weight:600}
+.prose table {font-size:.94rem}
+.prose a {text-underline-offset:.2em}
+.section-rule {height:3px;width:3.5rem}
+:focus-visible {outline:3px solid #008cbe;outline-offset:4px}
+.site-nav,.site-nav[data-scrolled="true"],footer.bg-surface {
+  --surface:#102b40; --surface-2:#1b3b52; --cream:#081b2c; --ink:#f5f9ff; --muted:#c0d1e1;
+  --green:#68e4d6; --green-bright:#79eddf; --border:#294359; --border-2:#20384e;
+  background:#071a2a;color:var(--ink);border-color:var(--border);
+}
+.site-nav,.site-nav[data-scrolled="true"] {top:0;left:0;right:0;border-radius:0;border-width:0 0 1px;box-shadow:none}
+.site-nav[data-scrolled="true"] {box-shadow:0 6px 22px #04132120}
+.site-nav .nav-menu, .site-nav .mobile-drawer {background:#0c2438}
+.site-nav .nav-menu {border-radius:14px;box-shadow:0 20px 52px #04152440}
+.li-mark {color:#6cf1d9;flex:none}
+.li-name {font:730 1.22rem/1 var(--font-sans);letter-spacing:-.055em;color:#fff}
+.li-name span {font-weight:450;color:#79efdd;margin-left:.16em}
+.site-nav [href="/get-started"] {border:1px solid #48747f;color:#80efdc;border-radius:40px}
+footer.bg-surface {border-top:4px solid #56dcca}
+footer.bg-surface h2 {color:#79efdd;font-size:.73rem}
+footer.bg-surface a:hover {color:#fff;text-decoration:underline;text-underline-offset:4px}
+footer .bg-green.text-white {background:#075d83;color:white}
+@media(max-width:380px){.li-name{font-size:1rem}.li-mark{width:26px}.site-nav [aria-label="Longevity Intel home"]{gap:4px}}
+@media(min-width:1024px) and (max-width:1180px){.site-nav .px-3{padding-inline:.45rem}.site-nav .text-sm{font-size:.8rem}}
+@media print {footer.bg-surface{display:none}}

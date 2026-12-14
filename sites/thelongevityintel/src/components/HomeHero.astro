@@ -1,77 +1,78 @@
 ---
-import { ArrowRight, BookOpen, Scale, ShieldCheck } from "@lucide/astro";
-import Hero from "./Hero.astro";
-import { supplements, supplementHref } from "../legacy/lib/supplements";
+import { ArrowRight } from "@lucide/astro";
+import { supplements } from "../legacy/lib/supplements";
 import { products } from "../legacy/lib/products";
-import { gradeClass, gradeBars } from "../lib/rubric";
 interface Props { guides: number }
 const { guides } = Astro.props;
-const ledger = ["creatine", "omega3", "nmn", "resveratrol"].map((id) => supplements.find((s) => s.id === id)!).filter(Boolean);
-const stats = [
-  { icon: BookOpen, value: `${guides}`, label: "Guides with sources" },
-  { icon: Scale, value: `${products.length + supplements.length}`, label: "Products and compounds graded" },
-];
+// Cross-sections of a twisted loop. Render as native SVG with no client runtime.
+const rings = Array.from({length:156},(_,i)=>{
+  const a=i*Math.PI/78;
+  const r=161+18*Math.cos(3*a);
+  const x=r*Math.cos(a), y=r*Math.sin(a)*.72+41*Math.sin(2*a+.35);
+  const tilt=180*a/Math.PI+34*Math.sin(2*a);
+  const ry=39+33*(1+Math.sin(3*a+.9));
+  return {transform:"translate("+x.toFixed(2)+" "+y.toFixed(2)+") rotate("+tilt.toFixed(2)+")",ry:ry.toFixed(1),
+    color:"hsl("+Math.round(193+34*Math.sin(a+.3))+" 94% "+Math.round(67+12*Math.cos(3*a))+"%)"};
+});
 ---
-<section class="grain relative flex items-center overflow-hidden bg-cream pt-28 lg:pt-32 pb-10" data-hero data-motion-slot="hero">
-  <!-- static-first: every layer below is plain markup; the motion/3D pass can mount on [data-motion-slot] without touching it -->
-  <div class="absolute top-0 right-0 w-[900px] h-[900px] pointer-events-none" style="background:radial-gradient(ellipse at top right,rgba(45,158,88,.10),transparent 60%)" aria-hidden="true"></div>
-  <div class="absolute bottom-0 left-0 w-[700px] h-[480px] pointer-events-none" style="background:radial-gradient(ellipse at bottom left,rgba(193,125,42,.07),transparent 60%)" aria-hidden="true"></div>
-  <div class="absolute inset-0 opacity-[.05] pointer-events-none" style="background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 30% 40%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 30% 40%,#000,transparent 75%)" aria-hidden="true"></div>
-
-  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-    <div class="grid lg:grid-cols-[1.05fr_.95fr] gap-8 xl:gap-16 items-center">
-      <div>
-        <div class="inline-flex items-center gap-2.5 mb-7 fade-up">
-          <span class="inline-block w-9 h-px bg-green"></span><a href="/how-we-research" class="font-mono text-xs uppercase tracking-widest text-green hover:underline">How we grade the evidence</a></div>
-        <h1 class="font-display text-ink mb-6" style="font-size:clamp(2.9rem,5.6vw,5rem);line-height:1.03;letter-spacing:-.025em;text-wrap:balance">
-          Longevity research<br /><em class="text-green">for everyday decisions</em>
-        </h1>
-        <p class="text-muted text-lg md:text-xl leading-relaxed mb-7 max-w-xl rise-up" style="--d:.12s">Compare supplements, wearables and recovery tools. See what researchers measured, what it costs and where the evidence falls short.</p>
-        <div class="flex flex-wrap gap-3 mb-8 fade-up" style="--d:.2s">
-          <a href="/get-started" class="group flex items-center gap-2 px-6 py-3 bg-green text-white rounded-xl font-semibold text-sm hover:bg-green-bright transition-all duration-200" style="box-shadow:var(--shadow-green)">Start here<ArrowRight class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" /></a>
-          <a href="/best" class="flex items-center gap-2 px-6 py-3 bg-surface border border-border text-ink rounded-xl font-semibold text-sm hover:border-green/40 hover:text-green-bright transition-all duration-200" style="box-shadow:var(--shadow-sm)">Buying guides</a>
-          <a href="/database" class="flex items-center gap-2 px-6 py-3 text-muted hover:text-ink text-sm font-medium transition-colors">Evidence database</a>
-        </div>
-        <div class="flex items-center gap-3 sm:gap-6 border-t border-border pt-5" style="--d:.3s">
-          {stats.map(({ icon: Icon, value, label }, i) => (
-            <div class="flex items-center gap-3">
-              {i > 0 && <div class="w-px h-9 bg-border" aria-hidden="true"></div>}
-              <div class="w-9 h-9 rounded-lg bg-surface border border-border hidden sm:flex items-center justify-center shrink-0"><Icon class="w-4 h-4 text-green" aria-hidden="true" /></div>
-              <div><div class="font-display text-2xl text-ink leading-none">{value}</div><div class="font-mono text-[10px] uppercase tracking-widest text-muted mt-1">{label}</div></div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div class="relative lg:h-[510px] rise-up" style="--d:.15s" data-motion-slot="hero-visual">
-        <!-- photo plate: large screens only -->
-        <div class="hidden lg:block absolute inset-x-4 top-2 bottom-16 rounded-[1.75rem] overflow-hidden border border-border bg-surface-2" style="box-shadow:0 30px 70px -20px rgba(15,20,16,.35),0 8px 20px rgba(15,20,16,.10)">
-          <Hero id="photo-1532187863486-abf9dbad1b69" alt="" eager sizes="(min-width:1024px) 560px, 1px" />
-          <div class="absolute inset-0 bg-linear-to-tr from-black/60 via-black/10 to-transparent"></div>
-
-          <a href="/supplements/best-nmn-supplements-2024" class="absolute top-4 left-4 right-4 block bg-black/55 backdrop-blur-md border border-white/10 rounded-xl px-4 py-3 group">
-            <p class="font-mono text-[10px] uppercase tracking-widest text-white/70 mb-0.5">Featured guide</p>
-            <p class="text-white text-sm font-semibold leading-snug group-hover:underline underline-offset-2">Best NMN Supplements: evidence and trade-offs</p>
-          </a>
-        </div>
-
-        <!-- evidence ledger: real grades from the database, rubric linked -->
-        <aside class="relative lg:absolute lg:left-0 lg:bottom-0 lg:w-[19.5rem] rounded-2xl border border-border bg-surface/95 backdrop-blur-md p-4 drift" style="--d:.4s;box-shadow:var(--shadow-lg)" aria-label="Evidence grades">
-          <div class="flex items-center justify-between mb-3">
-            <p class="font-mono text-[10px] uppercase tracking-widest text-muted flex items-center gap-1.5"><ShieldCheck class="w-3 h-3 text-green-bright" aria-hidden="true" />Evidence grades</p>
-            <a href="/database#rubric" class="font-mono text-[10px] uppercase tracking-widest text-green-bright hover:underline underline-offset-2">Rubric</a>
-          </div>
-          <ul class="space-y-2.5">
-            {ledger.map((s) => (
-              <li><a href={supplementHref(s.id)} class="flex items-center justify-between gap-3 group">
-                <span class="text-sm text-ink group-hover:text-green transition-colors">{s.name}</span>
-                <span class="flex items-center gap-2"><span class="grade-bars" aria-hidden="true">{[1, 2, 3, 4].map((n) => <i class={n <= gradeBars(s.evidenceLevel) ? "on" : ""}></i>)}</span><span class={gradeClass(s.evidenceLevel)}>{s.evidenceLevel}</span></span>
-              </a></li>
-            ))}
-          </ul>
-        </aside>
+<section class="cover" aria-labelledby="cover-head">
+  <div class="spread">
+    <div class="intro">
+      <a class="kicker" href="/how-we-research"><span></span> Longevity research &amp; reviews</a>
+      <h1 id="cover-head">The science of<br/><em>living longer.</em></h1>
+      <p>Explore supplements, health tech and daily routines through human studies, real costs and the limits of the evidence.</p>
+      <div class="actions">
+        <a href="/get-started">Start exploring <ArrowRight size={18} aria-hidden="true"/></a>
+        <a href="/database">Evidence database</a>
       </div>
     </div>
+    <div class="figure" aria-hidden="true">
+      <svg viewBox="0 0 600 510" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(300 255)">
+          <circle r="226" stroke="#a2ddff" opacity=".23" stroke-dasharray="1 6"/>
+          <circle r="213" stroke="#9be3fc" opacity=".1"/>
+          {Array.from({length:60},(_,i)=><path d={i%5===0?"M0 -231v14":"M0 -229v5"} stroke="#a4e4fa" opacity={i%5===0?".65":".25"} transform={"rotate("+6*i+")"}/>)}
+          <g transform="rotate(-29)">
+            {rings.map(r=><ellipse rx="82" ry={r.ry} transform={r.transform} stroke={r.color} stroke-width="1.35" stroke-opacity=".84"/>)}
+          </g>
+          <path d="M-279 0h14m-7-7v14M265 0h14m-7-7v14M-6 0H6M0 -6V6" stroke="#bafcf6" opacity=".7"/>
+        </g>
+      </svg>
+    </div>
+    <nav class="shelf" aria-label="Browse the library">
+      <a href="/best"><strong>{guides}</strong> guides <span>↗</span></a>
+      <a href="/database"><strong>{products.length + supplements.length}</strong> products &amp; compounds <span>↗</span></a>
+      <a href="/database#rubric">Evidence grades <span>↗</span></a>
+      <a href="/free-tools">Free tools <span>↗</span></a>
+    </nav>
   </div>
-  <div class="absolute bottom-0 left-0 right-0 h-28 pointer-events-none" style="background:linear-gradient(to bottom,transparent,var(--cream))" aria-hidden="true"></div>
 </section>
+<style>
+.cover{background:radial-gradient(ellipse at 78% 48%,#10395b 0%,#092239 32%,transparent 65%),#071a2a;color:#f5fbff;padding:5.7rem 0 0;overflow:hidden}
+.spread{max-width:80rem;margin:auto;padding:0 2rem;display:grid;grid-template-columns:1.06fr 1fr;align-items:center}
+.intro{position:relative;z-index:1;padding:3.8rem 0}
+.kicker{display:inline-flex;align-items:center;gap:12px;color:#80ebdc;font:500 .74rem var(--font-mono);letter-spacing:.12em;text-transform:uppercase}
+.kicker span{width:2rem;height:1px;background:currentColor}
+.kicker:hover{text-decoration:underline}
+.cover h1{font:620 clamp(3rem,6.2vw,5.5rem)/1.01 var(--font-sans);letter-spacing:-.065em;margin:1.45rem 0}
+.cover em{font:italic 400 1.19em/.98 "Instrument Serif",Georgia,serif;letter-spacing:-.035em;color:#84f1dc}
+.intro p{font-size:clamp(1rem,1.4vw,1.18rem);line-height:1.65;max-width:44ch;color:#bfd1e1}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.9rem}
+.actions a{display:inline-flex;align-items:center;justify-content:center;gap:1rem;padding:.92rem 1.4rem;border-radius:100px;color:#fff;border:1px solid #456178;font-weight:620;font-size:.94rem;transition:background .2s}
+.actions a:first-child{background:#80efd9;color:#072131;border-color:transparent}
+.actions a:hover{background:#fff;color:#061e32}
+.figure{position:relative;pointer-events:none}
+.figure svg{width:100%;display:block;overflow:visible}
+.shelf{grid-column:1/-1;border-top:1px solid #ffffff30;display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0}
+.shelf a{display:flex;align-items:center;gap:.5rem;font-size:.92rem;color:#cedfec}
+.shelf span,.shelf a:hover{color:#86f4df}
+.shelf strong{font-weight:620;font-size:1.2em;color:#fff}
+@media(max-width:900px){.spread{padding:0 1.35rem}.intro{padding:2.6rem 0}.actions a{padding:.8rem .95rem;font-size:.85rem}.shelf a{font-size:.82rem}}
+@media(max-width:740px){
+.spread{display:block;position:relative}.cover{padding-top:5rem}.intro{padding:2rem 0 1rem}.cover h1{font-size:clamp(2.55rem,10.6vw,4.5rem);margin:1rem 0}
+.figure{max-width:330px;margin:0 auto}.shelf{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem .5rem;padding:1.1rem 0}
+.shelf a:nth-child(2){grid-row:2}.shelf a{font-size:.79rem;gap:.3rem}.kicker{font-size:.64rem}
+.actions{margin-top:1.35rem;gap:.45rem}.actions a{font-size:.8rem;padding:.78rem .85rem;gap:.45rem}
+}
+@media(max-width:365px){.actions a{flex:1;padding:.7rem;font-size:.75rem}.shelf a{font-size:.73rem}}
+</style>
