@@ -10,5 +10,8 @@ type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & { href: str
 export default function Link({ href, prefetch: _p, scroll: _s, replace: _r, ...rest }: Props) {
   const h = typeof href === "string" ? href : href.pathname ?? "/";
   const aff = affiliateAnchor(resolveMerged(h));
-  return <a {...rest} href={aff.href} rel={aff.rel ?? rest.rel} />;
+  const label = aff.amazon && typeof rest.children === "string"
+    ? rest.children.replace(/View product|Where to Buy/i, "View on Amazon")
+    : rest.children;
+  return <a {...rest} href={aff.href} rel={aff.rel ?? rest.rel}>{label}</a>;
 }
