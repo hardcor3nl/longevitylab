@@ -15,6 +15,9 @@ export default function rehypeAffiliates() {
     if (!m) return;
     const a = registry.get(aliases[m[1]] ?? m[1]);
     if (!a) return;
+    if (a.network === "Amazon Associates" && !JSON.stringify(n.children).includes("Amazon")) {
+      n.children.push({ type: "text", value: " (Amazon)" });
+    }
     if (a.status === "live") { n.properties.href = `/go/${a.id}`; n.properties.rel = ["sponsored", "nofollow", "noopener"]; }
     else { n.properties.href = a.url; n.properties.rel = ["noopener"]; }
   });

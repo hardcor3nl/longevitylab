@@ -52,7 +52,7 @@ We disclose all affiliate relationships clearly on every page that contains them
 
 **Types of cookies we use:**
 - **Essential cookies:** Required for the site to function (e.g., theme preference)
-- **Analytics cookies:** We use privacy-respecting analytics to understand traffic patterns (no personal identification)
+- **Analytics cookies:** If you opt in using the footer, Google Analytics uses cookies to count visits and affiliate interactions. Google receives browser and network information. We send a generic page label and no product name in the click event. Change your choice in Analytics preferences at any time. Declining does not disable the separate Cloudflare service.
 - **Affiliate cookies:** Set by third-party merchants when you click affiliate links
 
 **Your choices:**
@@ -62,6 +62,8 @@ You can control cookies through your browser settings. Disabling cookies may aff
       title: 'Third-Party Services',
       content: `We use the following third-party services:
 - **Cloudflare Pages:** Website hosting
+- **Cloudflare Web Analytics:** Website performance and traffic measurement
+- **Google Analytics:** Optional audience measurement after opt-in
 - **Google Fonts:** Typography (Instrument Serif, DM Sans, DM Mono)
 - **Unsplash:** Stock photography
 - **Amazon Associates:** Affiliate programme
@@ -72,7 +74,7 @@ Each service has its own privacy policy governing their data use.`
       title: 'Data Retention',
       content: `We keep emails you send us only as long as needed to respond to you.
 
-Analytics data is retained in anonymised, aggregated form for up to 24 months.`
+We keep your analytics preference in your browser for up to 180 days. With permission, Google Analytics cookies are set for up to 90 days. Withdrawing permission stops future measurement and does not delete historical reports.`
     },
     {
       title: 'Your Rights',

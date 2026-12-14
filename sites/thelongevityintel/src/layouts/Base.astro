@@ -166,7 +166,18 @@ const year = new Date().getFullYear();
           <p class="text-xs text-muted font-mono">For information only. Not medical advice: talk to your doctor before you change anything.</p>
         </div>
       </div>
+      <div class="max-w-6xl mx-auto px-6 pb-5 text-sm">
+        <button id="li-settings" type="button" class="underline" hidden>Analytics preferences</button>
+        <section id="li-choice" aria-label="Optional analytics" hidden>
+          <p>Allow Google Analytics cookies to count visits and clicks on affiliate links? You can change this choice here anytime. <a class="underline" href="/privacy">Privacy details</a></p>
+          <div class="flex gap-3 mt-2">
+            <button id="li-yes" type="button" class="border rounded-lg px-4 py-2">Allow</button>
+            <button id="li-no" type="button" class="border rounded-lg px-4 py-2">Decline</button>
+          </div>
+        </section>
+      </div>
     </footer>
+    <script is:inline defer src="/li-measure.js"></script>
 
     <button type="button" id="to-top" hidden aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-xl bg-surface border border-border text-muted hover:text-green-bright hover:border-green/40 transition-colors cursor-pointer flex items-center justify-center" style="box-shadow:var(--shadow-md)"><ArrowUp class="w-4 h-4" aria-hidden="true" /></button>
 

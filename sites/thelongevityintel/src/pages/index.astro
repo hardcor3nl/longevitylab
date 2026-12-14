@@ -30,10 +30,25 @@ const guides = [
 ];
 const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: "Essential Longevity Guides", itemListElement: guides.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, url: new URL(path, site.origin).toString() })) };
 ---
-<Base title="Longevity Intel: Science-Backed Reviews & Protocols" description="Evidence-focused guides to longevity supplements, wearables, recovery devices, diagnostics and protocols, with sources, limits and trade-offs shown." path="/" jsonLd={[itemList]}>
+<Base title="Longevity Intel | Supplement Reviews & Evidence Grades" description="Compare longevity supplements, wearables and recovery tools by evidence grade and cost. Explore study results, limitations and practical guides." path="/" jsonLd={[itemList]}>
   <!-- the hero photo only shows from lg (1024px): preload it there; on phones the LCP is the h1 -->
   <link slot="head" rel="preload" as="image" href={heroFallback(HERO)} type="image/webp" imagesrcset={heroSrcSet(HERO) ?? undefined} imagesizes="(min-width:1024px) 560px, 1px" media="(min-width: 1024px)" fetchpriority="high" />
   <HomeHero guides={all.length} />
+  <nav aria-label="Research shortcuts" class="bg-surface border-y border-border">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 grid sm:grid-cols-3">
+      {[
+        ["01 / Compare", "NMN vs. NR", "/compare/nmn-vs-nr"],
+        ["02 / Calculate", "Cost per study dose", "/cost-per-dose"],
+        ["03 / Explore", "Free research tools", "/free-tools"],
+      ].map(([label, name, href]) => (
+        <a href={href} class="group flex items-center justify-between gap-3 py-4 sm:p-6 border-b last:border-0 sm:border-b-0 sm:border-r border-border hover:bg-cream transition-colors">
+          <span><span class="block text-green font-mono uppercase tracking-widest text-xs mb-1">{label}</span>
+          <span class="font-display text-2xl lg:text-3xl text-ink group-hover:text-green">{name}</span></span>
+          <ArrowUpRight class="w-5 h-5 text-green shrink-0" aria-hidden="true" />
+        </a>
+      ))}
+    </div>
+  </nav>
   <TrustBar />
   <CategoryNav />
   <HubPillars />
@@ -44,7 +59,7 @@ const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: 
       <div>
         <div class="section-rule"></div>
         <p class="font-mono text-xs uppercase tracking-[.14em] text-green-bright mb-2">Featured</p>
-        <h2 id="latest-h" class="font-display text-4xl md:text-5xl text-ink leading-tight">Recent reviews</h2>
+        <h2 id="latest-h" class="font-display text-4xl md:text-5xl text-ink leading-tight">Featured reviews</h2>
       </div>
       <a href="/best" class="flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink transition-colors group">Best lists<ArrowUpRight class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" /></a>
     </div>

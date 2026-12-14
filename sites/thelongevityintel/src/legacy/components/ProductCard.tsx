@@ -84,7 +84,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
           rel={link.rel ?? 'noopener'}
           className="group flex items-center justify-center gap-2 w-full py-3 bg-green text-white rounded-xl font-medium text-sm hover:bg-green-bright transition-colors cursor-pointer"
         >
-          View product
+          {link.amazon ? "View on Amazon" : "View product"}
           <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
         </Link>
         {monetised && (
