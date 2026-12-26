@@ -48,8 +48,8 @@ export default function GetStarted() {
     if (goal === 'sleep') {
       recs.push({
         title: 'Sleep Optimization Protocol',
-        description: 'Circadian rhythm mastery, sleep architecture, environmental optimization, and supplement timing.',
-        href: '/sleep',
+        description: 'Six steps ranked by evidence, from a regular bedtime to caffeine and light.',
+        href: '/protocols/sleep-hygiene-protocol',
         icon: '🌙',
         color: 'bg-blue-500/10 border-blue-500/25',
       })
@@ -116,8 +116,8 @@ export default function GetStarted() {
       recs.push(
         {
           title: 'Sleep Optimization',
-          description: 'Master circadian rhythm and sleep quality.',
-          href: '/sleep',
+          description: 'A regular bedtime first, then caffeine and light.',
+          href: '/protocols/sleep-hygiene-protocol',
           icon: '🌙',
           color: 'bg-blue-500/10 border-blue-500/25',
         },

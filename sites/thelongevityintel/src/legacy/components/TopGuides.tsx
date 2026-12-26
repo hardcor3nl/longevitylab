@@ -5,10 +5,10 @@ import { AnimatedSection } from './AnimatedSection'
 /** Curated money pages: the routes people (and Google) should find first. */
 const guides = [
   {
-    href: '/best/complete-longevity-stack',
-    category: 'Stack',
-    title: 'Complete Longevity Supplement Stack',
-    desc: 'Tiered what / when / why: start with foundations, not hype compounds.',
+    href: '/best/best-longevity-supplements',
+    category: 'Supplements',
+    title: 'Longevity Supplements, Graded',
+    desc: 'Ranked by strength of human evidence, with cost per month.',
   },
   {
     href: '/supplements/best-nmn-supplements-2024',
@@ -19,8 +19,8 @@ const guides = [
   {
     href: '/protocols/sleep-hygiene-protocol',
     category: 'Protocol',
-    title: 'Sleep Hygiene Protocol',
-    desc: '20 ranked changes. Highest leverage intervention in longevity.',
+    title: 'Sleep: What Works',
+    desc: 'Six steps ranked by human evidence, starting with a regular bedtime.',
   },
   {
     href: '/recovery/best-home-saunas-infrared-2024',

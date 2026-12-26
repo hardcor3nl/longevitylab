@@ -2,11 +2,11 @@ export const NAV_GROUPS = [
   {
     label: "Topics",
     items: [
-      { href: "/sleep", label: "Sleep Optimization", desc: "Circadian rhythm & sleep stack" },
-      { href: "/cardio", label: "Zone 2 & VO₂ Max", desc: "Cardio training science" },
-      { href: "/nutrition", label: "Nutrition", desc: "Longevity eating frameworks" },
-      { href: "/stress-resilience", label: "Stress Resilience", desc: "Meditation, adaptogens, breathwork" },
-      { href: "/exotic-methods", label: "Exotic Methods", desc: "Peptides, NAD+ IV, advanced protocols" },
+      { href: "/protocols/sleep-hygiene-protocol", label: "Sleep", desc: "Six steps ranked by evidence" },
+      { href: "/cardio", label: "Zone 2 & VO₂ Max", desc: "Heart-rate calculator and guides" },
+      { href: "/protocols/longevity-nutrition-framework", label: "Nutrition", desc: "Which food changes matter most" },
+      { href: "/protocols/breathwork-protocols", label: "Stress & Breathwork", desc: "Techniques tested in trials" },
+      { href: "/protocols/longevity-exercise-protocol", label: "Exercise", desc: "How much strength and cardio" },
     ],
   },
   {
@@ -25,6 +25,8 @@ export const NAV_GROUPS = [
       { href: "/protocols", label: "Expert Protocols", desc: "Huberman, Sinclair, Bryan Johnson & more" },
       { href: "/compare", label: "Comparisons", desc: "Head-to-head product breakdowns" },
       { href: "/database", label: "Supplement Database", desc: "Evidence grades for 68+ compounds" },
+      { href: "/supplements/itp-mouse-lifespan-results", label: "ITP Results", desc: "What extended mouse lifespan" },
+      { href: "/supplements/longevity-clinical-trials", label: "Human Trials", desc: "29 studies with end dates" },
       { href: "/cost-per-dose", label: "Cost per Study Dose", desc: "Monthly price at the dose studies used" },
       { href: "/glossary", label: "Glossary", desc: "Longevity terms explained" },
       { href: "/authors", label: "Editorial Team", desc: "How articles are attributed and reviewed" },
@@ -35,11 +37,11 @@ export const NAV_GROUPS = [
 
 export const FOOTER_LINKS: Record<string, [string, string][]> = {
   Topics: [
-    ["Sleep Optimization", "/sleep"],
+    ["Sleep", "/protocols/sleep-hygiene-protocol"],
     ["Zone 2 & VO₂ Max", "/cardio"],
-    ["Nutrition", "/nutrition"],
-    ["Stress Resilience", "/stress-resilience"],
-    ["Exotic Methods", "/exotic-methods"],
+    ["Nutrition", "/protocols/longevity-nutrition-framework"],
+    ["Stress & Breathwork", "/protocols/breathwork-protocols"],
+    ["Exercise", "/protocols/longevity-exercise-protocol"],
   ],
   Reviews: [
     ["Supplements", "/category/supplements"],

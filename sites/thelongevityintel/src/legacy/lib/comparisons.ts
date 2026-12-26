@@ -2,6 +2,8 @@ import data from "../../data/comparisons.json";
 
 export type Comparison = {
   slug: string;
+  /** Where the comparison lives: most are sourced articles, not /compare pages. */
+  href: string;
   title: string;
   subtitle: string;
   category: string;

@@ -17,11 +17,13 @@ import site from "../../site.config.json";
 const all = await getAllArticles();
 const latest = [...all.filter((a) => a.data.featured), ...all.filter((a) => !a.data.featured)].slice(0, 6);
 const guides = [
-  ["Complete Longevity Supplement Stack", "/best/complete-longevity-stack"],
+  ["Longevity Supplements, Graded", "/best/best-longevity-supplements"],
   ["Best NMN Supplements", "/supplements/best-nmn-supplements-2024"],
-  ["Sleep Hygiene Protocol", "/protocols/sleep-hygiene-protocol"],
+  ["Sleep: What Works", "/protocols/sleep-hygiene-protocol"],
   ["Best Home Infrared Saunas", "/recovery/best-home-saunas-infrared-2024"],
   ["Best Longevity Wearables", "/best/best-wearables-longevity-2024"],
+  ["ITP Results: Compounds Tested in Mice", "/supplements/itp-mouse-lifespan-results"],
+  ["Longevity Clinical Trials Tracker", "/supplements/longevity-clinical-trials"],
   ["Beginner Longevity Path", "/get-started"],
 ];
 const itemList = { "@context": "https://schema.org", "@type": "ItemList", name: "Essential Longevity Guides", itemListElement: guides.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, url: new URL(path, site.origin).toString() })) };

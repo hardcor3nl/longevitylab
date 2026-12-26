@@ -10,7 +10,7 @@ const url = absoluteUrl('/compare')
 export const metadata: Metadata = {
   title: 'Longevity Comparisons: NMN vs NR & More',
   description:
-    'Decision matrix for longevity: NMN vs NR, WHOOP vs Oura, sauna types, magnesium forms, creatine vs HMB, and cold plunge vs DIY, with clear verdicts.',
+    'Sourced head-to-heads: NMN vs NR, WHOOP vs Oura, Stelo vs Lingo, Garmin vs WHOOP, red light panels, blood-test memberships and fasting vs calorie cutting.',
   alternates: { canonical: url },
   openGraph: {
     title: `Comparisons | ${SITE.name}`,
@@ -41,8 +41,8 @@ export default function ComparePage() {
             Head-to-head comparisons
           </h1>
           <p className="text-muted text-lg max-w-2xl leading-relaxed">
-            When two options both look good, use these evidence tables. Every card has a clear
-            verdict, category, and links into deeper reviews.
+            When two options both look good, use these evidence tables. Every page lists its
+            sources and the date we checked them.
           </p>
         </AnimatedSection>
 
@@ -50,13 +50,13 @@ export default function ComparePage() {
         <AnimatedSection className="mb-12">
           <div className="flex items-center gap-2 mb-4">
             <Sparkles className="w-4 h-4 text-amber" />
-            <p className="font-mono text-xs uppercase tracking-widest text-muted">Most searched</p>
+            <p className="font-mono text-xs uppercase tracking-widest text-muted">Start here</p>
           </div>
           <div className="grid md:grid-cols-3 gap-4">
             {featured.map(c => (
               <Link
                 key={c.slug}
-                href={`/compare/${c.slug}`}
+                href={c.href}
                 className="group relative overflow-hidden rounded-2xl border border-border bg-surface p-5 hover:border-green/35 hover:shadow-lg transition-all h-full"
               >
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"
@@ -104,7 +104,7 @@ export default function ComparePage() {
           {rest.map((c, i) => (
             <AnimatedSection key={c.slug} delay={i * 0.05}>
               <Link
-                href={`/compare/${c.slug}`}
+                href={c.href}
                 className="group block bg-surface border border-border rounded-2xl p-5 hover:border-green/30 hover:shadow-md transition-all h-full"
               >
                 <div className="flex items-start justify-between gap-3 mb-2">

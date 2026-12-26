@@ -37,15 +37,9 @@
           "kind": "compare"
         },
         {
-          "href": "/supplements/best-nmn-supplements-2024",
-          "label": "NMN: evidence guide",
-          "desc": "Human trials, limits and cost per study dose",
-          "kind": "database"
-        },
-        {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "Where NMN sits in a full protocol",
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         },
         {
@@ -53,6 +47,18 @@
           "label": "All Supplement Reviews",
           "desc": "Browse the full supplement library",
           "kind": "hub"
+        },
+        {
+          "href": "/supplements/itp-mouse-lifespan-results",
+          "label": "ITP Results Table",
+          "desc": "What extended mouse lifespan, and what failed",
+          "kind": "guide"
+        },
+        {
+          "href": "/supplements/longevity-clinical-trials",
+          "label": "Human Trials Tracker",
+          "desc": "29 studies with size and end date",
+          "kind": "guide"
         }
       ]
     },
@@ -69,39 +75,26 @@
         "best-home-saunas-infrared-2024",
         "sauna-protocol",
         "sunlighten-mpulse-sauna-review",
-        "clearlight-sanctuary-2-review",
-        "sauna-types"
+        "clearlight-sanctuary-2-review"
       ],
       "links": [
         {
           "href": "/recovery/best-home-saunas-infrared-2024",
-          "label": "Best Home Saunas 2026",
-          "desc": "Infrared vs traditional: researched and compared",
+          "label": "Home Saunas",
+          "desc": "Traditional and infrared compared",
           "kind": "best"
         },
         {
           "href": "/protocols/sauna-protocol",
-          "label": "Sauna Protocol",
-          "desc": "Temperature, duration, frequency for longevity",
+          "label": "Sauna and Longevity",
+          "desc": "Cohort results next to trials",
           "kind": "protocol"
-        },
-        {
-          "href": "/compare/sauna-types",
-          "label": "Sauna Types Compared",
-          "desc": "Infrared, traditional, and hybrid trade-offs",
-          "kind": "compare"
         },
         {
           "href": "/recovery/sunlighten-mpulse-sauna-review",
           "label": "Sunlighten mPulse Review",
-          "desc": "Our top full-spectrum pick, deep dive",
+          "desc": "Specs, price and evidence",
           "kind": "guide"
-        },
-        {
-          "href": "/recovery/sunlighten-mpulse-sauna-review",
-          "label": "mPulse Database Entry",
-          "desc": "Evidence summary and product specs",
-          "kind": "database"
         },
         {
           "href": "/category/recovery",
@@ -124,41 +117,20 @@
       ],
       "slugs": [
         "cold-plunge-ice-bath-review",
-        "cold-exposure-protocol",
-        "cold-shower-protocol",
         "the-plunge-pro-review",
-        "morozko-forge-review",
-        "cold-plunge-vs-ice-bath"
+        "morozko-forge-review"
       ],
       "links": [
         {
           "href": "/recovery/cold-plunge-ice-bath-review",
-          "label": "Best Cold Plunges 2026",
-          "desc": "DIY to pro pods: ranked by temp and value",
+          "label": "Cold Plunge Evidence",
+          "desc": "Soreness, mood, muscle and heart safety",
           "kind": "best"
         },
         {
-          "href": "/protocols/cold-exposure-protocol",
-          "label": "Cold Exposure Protocol",
-          "desc": "How long, how cold, how often",
-          "kind": "protocol"
-        },
-        {
-          "href": "/compare/cold-plunge-vs-ice-bath",
-          "label": "Cold Plunge vs Ice Bath",
-          "desc": "Which modality fits your setup",
-          "kind": "compare"
-        },
-        {
-          "href": "/protocols/cold-shower-protocol",
-          "label": "Cold Shower Protocol",
-          "desc": "Zero-equipment starting point",
-          "kind": "protocol"
-        },
-        {
           "href": "/recovery/the-plunge-pro-review",
-          "label": "The Plunge Pro Card",
-          "desc": "Our top commercial plunge pick",
+          "label": "The Plunge Review",
+          "desc": "Specs, price and evidence",
           "kind": "database"
         },
         {
@@ -181,39 +153,19 @@
       ],
       "slugs": [
         "sleep-hygiene-protocol",
-        "best-sleep-tools",
-        "light-therapy-circadian-protocol",
         "best-magnesium-supplements"
       ],
       "links": [
         {
-          "href": "/sleep",
-          "label": "Sleep Optimization Hub",
-          "desc": "Architecture, circadian, and stack overview",
+          "href": "/protocols/sleep-hygiene-protocol",
+          "label": "Sleep: What Works",
+          "desc": "Six steps ranked by evidence",
           "kind": "hub"
         },
         {
-          "href": "/protocols/sleep-hygiene-protocol",
-          "label": "Sleep Hygiene Protocol",
-          "desc": "20 changes ranked by impact",
-          "kind": "protocol"
-        },
-        {
-          "href": "/best/best-sleep-tools",
-          "label": "Best Sleep Tools",
-          "desc": "Trackers, masks, cooling, and light",
-          "kind": "best"
-        },
-        {
-          "href": "/protocols/light-therapy-circadian-protocol",
-          "label": "Circadian Light Protocol",
-          "desc": "Morning and evening light timing",
-          "kind": "protocol"
-        },
-        {
           "href": "/supplements/best-magnesium-supplements",
-          "label": "Best Magnesium for Sleep",
-          "desc": "Glycinate and threonate ranked",
+          "label": "Magnesium Guide",
+          "desc": "Forms, trials and safety limits",
           "kind": "guide"
         },
         {
@@ -221,6 +173,18 @@
           "label": "Beginner Longevity Path",
           "desc": "Sleep is step 2 in our 5-step plan",
           "kind": "hub"
+        },
+        {
+          "href": "/supplements/glycine-for-sleep",
+          "label": "Glycine for Sleep",
+          "desc": "Small trials, read closely",
+          "kind": "guide"
+        },
+        {
+          "href": "/wearables/smart-rings-compared",
+          "label": "Smart Rings Compared",
+          "desc": "Prices and validation studies",
+          "kind": "guide"
         }
       ]
     },
@@ -237,7 +201,6 @@
         "magnesium"
       ],
       "slugs": [
-        "complete-longevity-stack",
         "best-longevity-supplements",
         "best-creatine-supplements",
         "best-omega-3-fish-oil",
@@ -246,15 +209,9 @@
       ],
       "links": [
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "Tiered what / when / why framework",
-          "kind": "best"
-        },
-        {
           "href": "/best/best-longevity-supplements",
-          "label": "Best Longevity Supplements",
-          "desc": "Top-ranked compounds overall",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         },
         {
@@ -276,10 +233,22 @@
           "kind": "hub"
         },
         {
-          "href": "/best/best-longevity-labs",
-          "label": "Best Longevity Labs",
-          "desc": "Test before you stack",
+          "href": "/diagnostics/best-at-home-blood-tests-2024",
+          "label": "At-Home Blood Tests",
+          "desc": "Which markers match a lab draw",
           "kind": "best"
+        },
+        {
+          "href": "/supplements/itp-mouse-lifespan-results",
+          "label": "ITP Results Table",
+          "desc": "What extended mouse lifespan, and what failed",
+          "kind": "guide"
+        },
+        {
+          "href": "/supplements/longevity-clinical-trials",
+          "label": "Human Trials Tracker",
+          "desc": "29 studies with size and end date",
+          "kind": "guide"
         }
       ]
     },
@@ -301,33 +270,27 @@
       "links": [
         {
           "href": "/cardio",
-          "label": "Cardio Optimization Hub",
-          "desc": "Zone 2 calculator and protocol",
+          "label": "Zone 2 Calculator",
+          "desc": "Heart-rate range from age and resting pulse",
           "kind": "hub"
         },
         {
           "href": "/protocols/zone2-training-deep-dive",
-          "label": "Zone 2 Deep Dive",
-          "desc": "12-week programme and science",
+          "label": "Is Zone 2 the Best Cardio?",
+          "desc": "What a 2025 review found",
           "kind": "protocol"
         },
         {
           "href": "/diagnostics/vo2-max-testing-guide",
-          "label": "VO₂ Max Testing Guide",
-          "desc": "How to measure and improve it",
+          "label": "VO₂ Max Testing",
+          "desc": "Lab, watch or field test",
           "kind": "guide"
         },
         {
           "href": "/protocols/longevity-exercise-protocol",
-          "label": "Longevity Exercise Protocol",
-          "desc": "Strength + Zone 2 + VO₂ max together",
+          "label": "Exercise for Longevity",
+          "desc": "How much cardio and strength work",
           "kind": "protocol"
-        },
-        {
-          "href": "/compare/cardio-modalities",
-          "label": "Cardio Modalities Compared",
-          "desc": "Row, bike, run, swim trade-offs",
-          "kind": "compare"
         },
         {
           "href": "/get-started",
@@ -350,38 +313,31 @@
       "slugs": [
         "longevity-nutrition-framework",
         "protein-timing-leucine-threshold",
-        "intermittent-fasting-longevity-guide",
-        "longevity-cooking-guide"
+        "intermittent-fasting-longevity-guide"
       ],
       "links": [
         {
-          "href": "/nutrition",
-          "label": "Nutrition Hub",
-          "desc": "Evidence-first eating frameworks",
+          "href": "/protocols/longevity-nutrition-framework",
+          "label": "The Longevity Diet",
+          "desc": "Food changes ranked by estimated effect",
           "kind": "hub"
         },
         {
-          "href": "/protocols/longevity-nutrition-framework",
-          "label": "Nutrition Framework",
-          "desc": "No ideology: just the data",
-          "kind": "protocol"
-        },
-        {
           "href": "/protocols/protein-timing-leucine-threshold",
-          "label": "Protein Timing Guide",
-          "desc": "Why 30g × 3 beats one big meal",
+          "label": "Protein Per Meal",
+          "desc": "Amounts by body weight and age",
           "kind": "guide"
         },
         {
           "href": "/protocols/intermittent-fasting-longevity-guide",
-          "label": "IF for Longevity",
-          "desc": "What the fasting evidence supports",
+          "label": "Fasting vs Calorie Restriction",
+          "desc": "What the trials show",
           "kind": "protocol"
         },
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Supplement Stack",
-          "desc": "Fill gaps after food is dialled in",
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         },
         {
@@ -389,6 +345,12 @@
           "label": "Beginner Path",
           "desc": "Nutrition is step 4 in the plan",
           "kind": "hub"
+        },
+        {
+          "href": "/protocols/fasting-mimicking-diet",
+          "label": "Fasting-Mimicking Diet",
+          "desc": "What the human trials show",
+          "kind": "guide"
         }
       ]
     },
@@ -409,7 +371,7 @@
         "joovv-solo-3-review",
         "mito-red-light-mitopro-1500-review",
         "platinumled-biomax-300-review",
-        "light-therapy-circadian-protocol"
+        "sleep-hygiene-protocol"
       ],
       "links": [
         {
@@ -421,7 +383,7 @@
         {
           "href": "/recovery/mito-red-light-mitopro-1500-review",
           "label": "MitoPRO 1500 Review",
-          "desc": "Our top value full-body panel",
+          "desc": "Measured output and price",
           "kind": "guide"
         },
         {
@@ -431,15 +393,9 @@
           "kind": "guide"
         },
         {
-          "href": "/recovery/mito-red-light-mitopro-1500-review",
-          "label": "MitoPRO Database Card",
-          "desc": "Evidence summary and specs",
-          "kind": "database"
-        },
-        {
-          "href": "/protocols/light-therapy-circadian-protocol",
-          "label": "Circadian Light Protocol",
-          "desc": "Morning sun vs evening red/NIR",
+          "href": "/protocols/sleep-hygiene-protocol",
+          "label": "Sleep: What Works",
+          "desc": "Six steps ranked by evidence",
           "kind": "protocol"
         },
         {
@@ -447,6 +403,12 @@
           "label": "Recovery Devices Hub",
           "desc": "Red light, sauna, cold, and more",
           "kind": "hub"
+        },
+        {
+          "href": "/recovery/red-light-therapy-evidence",
+          "label": "Red Light Evidence",
+          "desc": "Graded outcome by outcome",
+          "kind": "guide"
         }
       ]
     },
@@ -485,7 +447,7 @@
         {
           "href": "/wearables/whoop-vs-oura-comparison",
           "label": "WHOOP vs Oura",
-          "desc": "6-month head-to-head for longevity",
+          "desc": "Two-year cost and validation studies",
           "kind": "compare"
         },
         {
@@ -525,45 +487,32 @@
       ],
       "slugs": [
         "best-creatine-supplements",
-        "creatine-vs-hmb",
-        "strength-training-longevity"
+        "longevity-exercise-protocol"
       ],
       "links": [
         {
           "href": "/supplements/best-creatine-supplements",
-          "label": "Best Creatine for Longevity",
-          "desc": "Forms, dose, brain + muscle evidence",
+          "label": "Creatine Guide",
+          "desc": "Trials, safety and cost per dose",
           "kind": "best"
         },
         {
-          "href": "/compare/creatine-vs-hmb",
-          "label": "Creatine vs HMB",
-          "desc": "When each compound makes sense",
-          "kind": "compare"
-        },
-        {
-          "href": "/supplements/best-creatine-supplements",
-          "label": "Creatine: evidence guide",
-          "desc": "Meta-analyses, safety and cost per study dose",
-          "kind": "database"
-        },
-        {
-          "href": "/protocols/strength-training-longevity",
-          "label": "Strength Training Protocol",
-          "desc": "Creatine only works with training stimulus",
+          "href": "/protocols/longevity-exercise-protocol",
+          "label": "Exercise for Longevity",
+          "desc": "How much cardio and strength work",
           "kind": "protocol"
         },
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "Creatine sits in Tier 1 universals",
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         },
         {
-          "href": "/best/best-longevity-supplements",
-          "label": "Best Longevity Supplements",
-          "desc": "Where creatine ranks overall",
-          "kind": "best"
+          "href": "/protocols/protein-timing-leucine-threshold",
+          "label": "Protein Per Meal",
+          "desc": "Amounts by body weight and age",
+          "kind": "guide"
         }
       ]
     },
@@ -579,32 +528,19 @@
       ],
       "slugs": [
         "best-magnesium-supplements",
-        "magnesium-forms",
         "sleep-hygiene-protocol"
       ],
       "links": [
         {
           "href": "/supplements/best-magnesium-supplements",
-          "label": "Best Magnesium Supplements",
-          "desc": "Glycinate vs threonate vs malate",
+          "label": "Magnesium Guide",
+          "desc": "Forms, trials and safety limits",
           "kind": "best"
         },
         {
-          "href": "/compare/magnesium-forms",
-          "label": "Magnesium Forms Compared",
-          "desc": "Pick the right form for your goal",
-          "kind": "compare"
-        },
-        {
-          "href": "/supplements/best-magnesium-supplements",
-          "label": "Magnesium: evidence guide",
-          "desc": "Forms, trials and safety limits",
-          "kind": "database"
-        },
-        {
           "href": "/protocols/sleep-hygiene-protocol",
-          "label": "Sleep Hygiene Protocol",
-          "desc": "Magnesium is support, not the foundation",
+          "label": "Sleep: What Works",
+          "desc": "Six steps ranked by evidence",
           "kind": "protocol"
         },
         {
@@ -614,9 +550,9 @@
           "kind": "guide"
         },
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "Tier 1 dosing and timing",
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         }
       ]
@@ -643,28 +579,16 @@
           "kind": "best"
         },
         {
-          "href": "/supplements/best-omega-3-fish-oil",
-          "label": "Omega-3: evidence guide",
-          "desc": "Trials, triglycerides and cost",
-          "kind": "database"
-        },
-        {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "EPA+DHA dose in Tier 1",
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         },
         {
           "href": "/diagnostics/longevity-biomarkers-guide",
-          "label": "Biomarker Guide",
-          "desc": "Omega-3 index testing",
+          "label": "Biomarkers That Matter",
+          "desc": "The short list, ranked",
           "kind": "guide"
-        },
-        {
-          "href": "/best/best-longevity-supplements",
-          "label": "Best Longevity Supplements",
-          "desc": "Where omega-3 ranks overall",
-          "kind": "best"
         },
         {
           "href": "/category/supplements",
@@ -696,33 +620,21 @@
           "kind": "best"
         },
         {
-          "href": "/supplements/best-vitamin-d3-k2",
-          "label": "Vitamin D3 + K2: evidence guide",
-          "desc": "Guidelines, large trials and safety limits",
-          "kind": "database"
-        },
-        {
           "href": "/supplements/best-magnesium-supplements",
-          "label": "Best Magnesium",
-          "desc": "Required cofactor for D metabolism",
+          "label": "Magnesium Guide",
+          "desc": "Forms, trials and safety limits",
           "kind": "guide"
         },
         {
-          "href": "/best/best-longevity-labs",
-          "label": "Best Longevity Labs",
-          "desc": "Test 25-OH D before high dosing",
-          "kind": "best"
-        },
-        {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete Longevity Stack",
-          "desc": "Tier 1 placement and timing",
+          "href": "/diagnostics/best-at-home-blood-tests-2024",
+          "label": "At-Home Blood Tests",
+          "desc": "Which markers match a lab draw",
           "kind": "best"
         },
         {
           "href": "/best/best-longevity-supplements",
-          "label": "Best Longevity Supplements",
-          "desc": "Overall ranking context",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence",
           "kind": "best"
         }
       ]
@@ -733,9 +645,9 @@
       "title": "Related tools for supplements",
       "links": [
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete stack",
-          "desc": "Tiered dosing framework"
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence"
         },
         {
           "href": "/database",
@@ -748,9 +660,10 @@
           "desc": "NAD+ precursor matchup"
         },
         {
-          "href": "/best/best-longevity-supplements",
-          "label": "Top 10 overall",
-          "desc": "Evidence-ranked list"
+          "href": "/supplements/itp-mouse-lifespan-results",
+          "label": "ITP Results Table",
+          "desc": "What extended mouse lifespan, and what failed",
+          "kind": "guide"
         }
       ]
     },
@@ -765,7 +678,7 @@
         {
           "href": "/wearables/whoop-vs-oura-comparison",
           "label": "WHOOP vs Oura",
-          "desc": "Source-checked comparison"
+          "desc": "Two-year cost and validation studies"
         },
         {
           "href": "/diagnostics/hrv-guide",
@@ -774,8 +687,8 @@
         },
         {
           "href": "/protocols/sleep-hygiene-protocol",
-          "label": "Sleep protocol",
-          "desc": "Data needs behaviour"
+          "label": "Sleep: What Works",
+          "desc": "Six steps ranked by evidence"
         }
       ]
     },
@@ -784,13 +697,13 @@
       "links": [
         {
           "href": "/recovery/best-home-saunas-infrared-2024",
-          "label": "Best saunas",
-          "desc": "Infrared ranked"
+          "label": "Home Saunas",
+          "desc": "Traditional and infrared compared"
         },
         {
           "href": "/recovery/cold-plunge-ice-bath-review",
-          "label": "Best cold plunges",
-          "desc": "DIY to pro"
+          "label": "Cold Plunge Evidence",
+          "desc": "Soreness, mood, muscle and heart safety"
         },
         {
           "href": "/recovery/best-red-light-therapy-panels-2024",
@@ -799,8 +712,8 @@
         },
         {
           "href": "/protocols/sauna-protocol",
-          "label": "Sauna protocol",
-          "desc": "Dose and frequency"
+          "label": "Sauna and Longevity",
+          "desc": "Cohort results next to trials"
         }
       ]
     },
@@ -808,19 +721,14 @@
       "title": "Related tools for diagnostics",
       "links": [
         {
-          "href": "/best/best-longevity-labs",
-          "label": "Best longevity labs",
-          "desc": "What to order first"
+          "href": "/diagnostics/best-at-home-blood-tests-2024",
+          "label": "At-Home Blood Tests",
+          "desc": "Which markers match a lab draw"
         },
         {
           "href": "/diagnostics/longevity-biomarkers-guide",
-          "label": "Biomarker guide",
-          "desc": "What each number means"
-        },
-        {
-          "href": "/diagnostics/best-at-home-blood-tests-2024",
-          "label": "At-home blood tests",
-          "desc": "Panels compared"
+          "label": "Biomarkers That Matter",
+          "desc": "The short list, ranked"
         },
         {
           "href": "/get-started",
@@ -838,14 +746,14 @@
           "desc": "Personalised order of ops"
         },
         {
-          "href": "/sleep",
-          "label": "Sleep hub",
-          "desc": "Circadian foundations"
+          "href": "/protocols/sleep-hygiene-protocol",
+          "label": "Sleep: What Works",
+          "desc": "Six steps ranked by evidence"
         },
         {
           "href": "/cardio",
-          "label": "Zone 2 hub",
-          "desc": "Calculator + protocol"
+          "label": "Zone 2 Calculator",
+          "desc": "Heart-rate range from age and resting pulse"
         },
         {
           "href": "/protocols",
@@ -858,9 +766,9 @@
       "title": "Related tools",
       "links": [
         {
-          "href": "/best/complete-longevity-stack",
-          "label": "Complete stack",
-          "desc": "Core decision page"
+          "href": "/best/best-longevity-supplements",
+          "label": "Longevity Supplements, Graded",
+          "desc": "Ranked by strength of human evidence"
         },
         {
           "href": "/database",

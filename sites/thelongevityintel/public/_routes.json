@@ -1,7 +1,15 @@
 {
   "version": 1,
   "include": [
-    "/go/*"
+    "/go/*",
+    "/best/best-longevity-travel",
+    "/best/best-longevity-travel/",
+    "/best/longevity-for-women",
+    "/best/longevity-for-women/",
+    "/protocols/grounding-earthing-protocol",
+    "/protocols/grounding-earthing-protocol/",
+    "/protocols/hormone-optimization-guide",
+    "/protocols/hormone-optimization-guide/"
   ],
   "exclude": []
 }

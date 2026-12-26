@@ -3,7 +3,7 @@
     "id": "bryan-johnson",
     "expert": "Bryan Johnson",
     "title": "Bryan Johnson’s Blueprint Protocol Explained",
-    "checked": "2026-12-14",
+    "checked": "2026-12-26",
     "slug": "bryan-johnson-blueprint-protocol",
     "description": "Explore Bryan Johnson’s meals, workouts, sleep and supplements. See which Blueprint claims match human research and what his biological age scores mean.",
     "longDescription": "Bryan Johnson builds his day around a consistent bedtime. That explains a detail often lost in accounts of Blueprint, his unusually early last meal. His published guide describes a gap before bed, while his personal schedule goes further. Which parts of that routine would still make sense if you took away the lab tests and the products he sells?",
@@ -17,6 +17,26 @@
       "A change in a biological age score tells us how a particular test changed. It cannot tell us how many years he has gained."
     ],
     "sections": [
+      {
+        "title": "What changed in 2026",
+        "description": "Two developments matter if you are reading about his routine for the first time.",
+        "items": [
+          {
+            "name": "An autoimmune gastritis diagnosis",
+            "dose": "Health news",
+            "timing": "Announced 30 June 2026",
+            "purpose": "Johnson said he learned in May that he has autoimmune gastritis, in which the immune system attacks the stomach lining. Gizmodo reports that it causes B12 and iron deficiency and has no cure. He does not know when it began.",
+            "evidenceNote": "One person's diagnosis cannot show that Blueprint caused, prevented or slowed anything."
+          },
+          {
+            "name": "Public second thoughts",
+            "dose": "Statement",
+            "timing": "Late July 2026",
+            "purpose": "He wrote that he wondered whether he had taken longevity too far. We found no statement that he has ended the routine, and we could not confirm which supplements or medicines changed after the diagnosis.",
+            "evidenceNote": "The lists further down were recorded in September 2026."
+          }
+        ]
+      },
       {
         "title": "A day on Blueprint",
         "description": "Johnson’s schedule has changed over time. These examples distinguish the routine he described from the advice he gives readers.",
@@ -211,6 +231,10 @@
     "affiliateDisclosure": "As an Amazon Associate, Longevity Intel earns from qualifying purchases. We also earn a commission on some other affiliate links. This never influences our coverage.",
     "faq": [
       {
+        "question": "What illness does Bryan Johnson have?",
+        "answer": "In June 2026 Johnson said he has autoimmune gastritis, a condition in which the immune system attacks the stomach lining. He said it was found in May 2026 and that he does not know how long he has had it."
+      },
+      {
         "question": "Has Bryan Johnson proved that Blueprint reverses ageing?",
         "answer": "His reports describe changes in individual markers. Without a control group it is impossible to isolate which parts of the routine contributed or estimate a lifespan benefit."
       },
@@ -251,6 +275,14 @@
       {
         "name": "CALERIE trial analysis of biological age measures",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28531269/"
+      },
+      {
+        "name": "Gizmodo on Johnson’s autoimmune diagnosis, July 2026",
+        "url": "https://gizmodo.com/dont-die-guy-bryan-johnson-says-he-has-serious-autoimmune-disease-2000781915"
+      },
+      {
+        "name": "Dazed on his second thoughts, 2026",
+        "url": "https://www.dazeddigital.com/life-culture/article/70752/1/is-longevity-dead-bryan-johnson-dont-die-movement"
       }
     ]
   },

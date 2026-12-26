@@ -1,0 +1,41 @@
+compound,extended_lifespan,males,females,main_paper_year,main_paper_doi,note
+Rapamycin,yes,+23% (highest dose tested in 2014),+26%,2014,10.1111/acel.12194,Prescription immunosuppressant. Worked even when started at 600 days of age (2009).
+Rapamycin + acarbose,yes,Longer than earlier rapamycin-only cohorts,Same as rapamycin alone,2022,10.1111/acel.13724,"Comparison is with earlier cohorts, not a same-year rapamycin arm."
+Acarbose,yes,+22% (2014); +16% to 17% at the two higher doses (2019),+5% (2014); +4% to 5% (2019),2014,10.1111/acel.12170,Prescription diabetes drug. Replicated in 2019.
+17-alpha-estradiol,yes,+12% (2014); +19% when started at 16 months (2021),No effect,2014,10.1111/acel.12170,Late-start result in 2021. Males only.
+16-alpha-hydroxyestriol,yes,+15%,7% shorter,2024,10.1007/s11357-024-01176-2,Opposite effects by sex.
+Canagliflozin,yes,+14%,No effect from 6 or 7 months; 6% shorter when started at 16 months,2020,10.1172/jci.insight.140019,Prescription diabetes drug. Late-start harm in females: 2024.
+NDGA,yes,+8% to 10%,No effect,2014,10.1111/acel.12170,First seen in 2008. Median only; no gain in maximum lifespan.
+Protandim (botanical mix),yes,Longer median lifespan,No effect,2016,10.1111/acel.12496,No gain in maximum lifespan reported in the abstract.
+Aspirin,yes,Longer (p = 0.01),No effect,2008,10.1111/j.1474-9726.2008.00414.x,Did not repeat: no benefit at either of two doses in 2019.
+Glycine (8% of diet),yes,+4% to 6%,+4% to 6%,2019,10.1111/acel.12953,The abstract gives one range for both sexes. 8% of the whole diet is a very large share.
+Captopril,yes,Unclear,+4% to 5%,2022,10.1111/acel.13724,Male result muddied by short-lived controls at one site.
+Astaxanthin,yes,+12% (2024),No effect,2024,10.1007/s11357-023-01011-0,Did not repeat at different doses or start ages in 2026.
+Meclizine,yes,+8% (2024),No effect,2024,10.1007/s11357-023-01011-0,Did not repeat in 2026.
+Resveratrol,no,,,2011,10.1093/gerona/glq178,Two doses; null again in 2013
+Curcumin,no,,,2013,10.1093/gerona/gls070,From 4 months of age
+Green tea extract,no,,,2013,10.1093/gerona/gls070,A later reanalysis found a survival signal in females
+Metformin (alone),no,,,2016,10.1111/acel.12496,0.1% of the diet; the reanalysis found a signal in males
+Fish oil,no,,,2016,10.1111/acel.12496,
+Nicotinamide riboside (NR),no,,,2021,10.1111/acel.13328,
+Fisetin,no,,,2024,10.1007/s11357-023-01011-0,At the dose and method used
+Alpha-ketoglutarate (AKG),no,,,2024,10.1007/s11357-024-01176-2,Null again in 2026
+Simvastatin,no,,,2011,10.1093/gerona/glq178,Two doses
+Medium-chain triglyceride oil,no,,,2013,10.1093/gerona/gls070,
+Oxaloacetic acid,no,,,2013,10.1093/gerona/gls070,
+Methylene blue,no,,,2014,10.1111/acel.12170,No change in median; 6% longer maximum lifespan in females
+Ursodeoxycholic acid (UDCA),no,,,2016,10.1111/acel.12496,
+Ursolic acid,no,,,2019,10.1111/acel.12898,
+Inulin,no,,,2019,10.1111/acel.12953,
+Leucine,no,,,2022,10.1111/acel.13724,
+Sulindac,no,,,2022,10.1111/acel.13724,
+"1,3-butanediol",no,,,2022,10.1111/acel.13724,"2% in females, only when one site with short-lived controls is included"
+Candesartan cilexetil,no,,,2021,10.1111/acel.13328,
+Hydralazine,no,,,2024,10.1007/s11357-024-01176-2,
+Nebivolol,no,,,2024,10.1007/s11357-024-01176-2,4% shorter in females
+Sodium thiosulfate,no,,,2024,10.1007/s11357-024-01176-2,
+Dimethyl fumarate,no,,,2024,10.1007/s11357-023-01011-0,Diet held about 35% of the target dose
+Pioglitazone,no,,,2026,10.1007/s11357-026-02201-2,Shorter lifespan in females
+Atorvastatin + telmisartan,no,,,2026,10.1007/s11357-026-02201-2,
+Methotrexate,no,,,2026,10.1007/s11357-026-02201-2,
+Mifepristone,no,,,2026,10.1007/s11357-026-02201-2,

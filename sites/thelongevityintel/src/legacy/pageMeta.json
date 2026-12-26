@@ -12,28 +12,8 @@
     "description": "Longevity supplement, wearable, recovery-device, and protocol comparisons with sources, selection criteria, and limitations."
   },
   "cardio": {
-    "title": "Zone 2 Cardio & VO₂ Max Protocol",
-    "description": "Interactive Zone 2 heart-rate calculator and longevity cardio protocol, the foundation for VO₂ max and healthspan."
-  },
-  "compare/cardio-modalities": {
-    "title": "Cardio Modalities Compared for Longevity",
-    "description": "Compare Zone 2 cardio modalities by accessibility, injury risk, fitness effect, and practical longevity trade-offs."
-  },
-  "compare/cold-plunge-vs-ice-bath": {
-    "title": "Cold Plunge vs DIY Ice Bath: Is a $5,000 Tub Worth It? (2026)",
-    "description": "Dedicated cold plunge tubs vs a DIY chest freezer ice bath: cost, temperature control, filtration, maintenance and our verdict."
-  },
-  "compare/creatine-vs-hmb": {
-    "title": "Creatine vs HMB: Which Anti-Sarcopenic Supplement Wins? (2026)",
-    "description": "A complete evidence-based comparison of creatine monohydrate and HMB for preserving muscle mass with age. Study counts, mechanisms, pricing, and our verdict."
-  },
-  "compare/magnesium-forms": {
-    "title": "Magnesium Glycinate vs L-Threonate vs Malate: Which Form Wins? (2026)",
-    "description": "Magnesium glycinate, L-threonate and malate compared: absorption, what each form has been studied for (sleep, cognition, energy) and cost."
-  },
-  "compare/meditation-apps": {
-    "title": "Meditation Apps: Honest Comparison",
-    "description": "Compare meditation apps by approach, evidence, cost, and use cases so you can choose a practical fit."
+    "title": "Zone 2 Heart Rate Calculator",
+    "description": "Free zone 2 heart rate calculator using your age and resting pulse, with sourced answers on how much easy and hard cardio to do each week."
   },
   "compare/nmn-vs-nr": {
     "title": "NMN vs NR: Human Evidence, Limits & Safety",
@@ -43,23 +23,11 @@
     "title": "Longevity Comparisons: NMN vs NR & More",
     "description": "Decision matrix for longevity: NMN vs NR, WHOOP vs Oura, sauna types, magnesium forms, creatine vs HMB, and cold plunge vs DIY, with clear verdicts."
   },
-  "compare/sauna-types": {
-    "title": "Infrared vs Traditional Sauna: Full Comparison",
-    "description": "Compare infrared and traditional sauna approaches, including temperature, comfort, cost, and practical trade-offs."
-  },
-  "compare/whoop-vs-oura": {
-    "title": "WHOOP 5.0 vs Oura Ring 4: Evidence & Cost (2026)",
-    "description": "WHOOP 5.0 vs Oura Ring 4 compared for recovery, sleep, battery life, cost, and published validation, with no unsupported hands-on claims."
-  },
   "contact": {
     "title": "Contact",
     "description": "Contact Longevity Intel for partnerships, product review submissions, editorial enquiries, and press."
   },
   "database": {},
-  "exotic-methods": {
-    "title": "Advanced Longevity Methods",
-    "description": "Peptides, NAD+ IV, rapamycin, and other advanced longevity interventions, evidence, risks, and practical framing."
-  },
   "get-started": {
     "title": "Build Your Longevity Plan: Beginner Path",
     "description": "A guided 5-step longevity path: baseline testing, sleep, Zone 2 cardio, nutrition, and a tiered supplement stack. Personalised for your goal and budget."
@@ -67,10 +35,6 @@
   "glossary": {
     "title": "Longevity Glossary: Biomarkers & Terms",
     "description": "Plain-English explanations of the biomarkers, tests, and scientific terms used in longevity medicine, HRV, ApoB, NAD+, VO2 max, and more."
-  },
-  "nutrition": {
-    "title": "Longevity Nutrition Framework",
-    "description": "Evidence-first nutrition for healthspan: protein timing, fasting, micronutrients, and frameworks without diet ideology."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -83,14 +47,6 @@
   "quiz": {
     "title": "Health Habits Quiz: Free Self-Reflection",
     "description": "Answer eight self-reported questions about sleep, movement, food and stress. Review your selections; this does not measure biological age, diagnose a condition or recommend treatment."
-  },
-  "sleep": {
-    "title": "Sleep Optimization for Longevity",
-    "description": "Science-backed sleep protocols, tools, and stacks, the highest-leverage intervention in longevity medicine."
-  },
-  "stress-resilience": {
-    "title": "Stress Resilience Protocols",
-    "description": "Meditation, breathwork, adaptogens, and lifestyle tools to lower allostatic load and protect long-term health."
   },
   "terms": {
     "title": "Terms of Service",

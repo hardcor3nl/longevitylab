@@ -1,1 +1,9 @@
 # Paths answered with HTTP 410 (intentionally removed, no replacement). One per line. Run: pnpm seo:gone thelongevityintel
+/best/best-longevity-travel
+/best/longevity-for-women
+/protocols/hormone-optimization-guide
+/protocols/grounding-earthing-protocol
+/best/best-longevity-travel/
+/best/longevity-for-women/
+/protocols/hormone-optimization-guide/
+/protocols/grounding-earthing-protocol/

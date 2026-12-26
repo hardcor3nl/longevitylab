@@ -1,33 +1,7 @@
 import Link from 'next/link'
-import { BadgeCheck, Info, ArrowUpRight } from 'lucide-react'
-import { getAuthorByName, getVerifiedReviewerByName } from '@/lib/authors'
+import { Info, ArrowUpRight } from 'lucide-react'
+import { getAuthorByName } from '@/lib/authors'
 
-/* Compact trust strip shown under the article byline.
-   Health (YMYL) content lives or dies on visible review credentials. */
-export function ReviewedBy({ reviewerName, reviewedAt }: { reviewerName?: string; reviewedAt?: string }) {
-  const reviewer = getVerifiedReviewerByName(reviewerName)
-  if (!reviewer || !reviewedAt) return null
-
-  return (
-    <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4 px-4 py-3 bg-green/[0.06] border border-green/15 rounded-xl">
-      <div className="flex items-center gap-2">
-        <BadgeCheck className="w-4 h-4 text-green-bright shrink-0" />
-        <span className="text-xs text-ink">
-          Medically reviewed by{' '}
-          <Link href={`/authors/${reviewer.slug}`} className="font-semibold text-green-bright hover:text-green transition-colors">
-            {reviewer.name}
-          </Link>{' '}
-          on <time dateTime={reviewedAt}>{reviewedAt}</time>
-        </span>
-      </div>
-      <span className="hidden sm:block w-px h-4 bg-green/20" />
-      <span className="text-xs text-muted">
-        Reviewer identity and date are recorded for this article.{' '}
-        <Link href="/about" className="underline underline-offset-2 hover:text-ink transition-colors">Our process</Link>
-      </span>
-    </div>
-  )
-}
 
 /* FTC-compliant disclosure shown above product recommendations. */
 export function AffiliateDisclosure() {

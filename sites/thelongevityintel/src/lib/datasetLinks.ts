@@ -32,7 +32,7 @@ export function datasetLinksFor(a: { slug: string; category?: string; body?: str
       return { c, hits: terms.filter((t) => mentions(t)).length };
     })
     .filter((x) => x.hits > 0).sort((x, y) => y.hits - x.hits || x.c.slug.localeCompare(y.c.slug)).slice(0, limit.compares)
-    .map(({ c }) => ({ href: `/compare/${c.slug}`, label: `${c.title}: ${c.subtitle ?? "side by side"}`, note: String(c.verdict ?? "") }));
+    .map(({ c }) => ({ href: c.href, label: `${c.title}: ${c.subtitle ?? "side by side"}`, note: String(c.verdict ?? "") }));
   const self = a.category ? `/${a.category}/${a.slug}` : `/${a.slug}`;
   const seenHref = new Set<string>();
   return [...records, ...compares].filter((l) => l.href !== self && !seenHref.has(l.href) && seenHref.add(l.href));

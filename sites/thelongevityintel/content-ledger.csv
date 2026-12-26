@@ -147,3 +147,35 @@ url,decision,target_query,reason,redirect_target,date,status,word_count,needs_so
 /database/tmg,merge,,"thin evidence card (~250 words) with no dedicated guide; merged into the database hub",/database,2026-11-02,applied,,,evidence-card,,
 /database/creatine-mono,redirect,creatine monohydrate,legacy product URL still crawled and 404 in GSC (2026-10-09); database entry is /database/creatine,/database/creatine,2026-10-09,applied,,,legacy,,
 /database/l-theanine,redirect,l-theanine,legacy product URL still crawled and 404 in GSC (2026-10-09); no L-theanine entry in the database,/database,2026-10-09,applied,,,legacy,,
+/best/complete-longevity-stack,redirect,complete longevity supplement stack,unsourced page folded into a sourced page on the same question,/best/best-longevity-supplements,2026-12-26,applied,1870,,article,2026-07-16,2026-06-06
+/best/best-nootropics-longevity,redirect,best nootropics for cognitive longevity,unsourced page folded into a sourced page on the same question,/best/best-longevity-supplements,2026-12-26,applied,1700,,article,2025-01-19,2026-06-06
+/best/best-longevity-labs,redirect,best blood testing labs for longevity,unsourced page folded into a sourced page on the same question,/diagnostics/best-at-home-blood-tests-2024,2026-12-26,applied,1571,,article,2025-02-05,2026-06-06
+/best/best-longevity-clinics,redirect,best longevity clinics,unsourced page folded into a sourced page on the same question,/best/how-to-find-longevity-doctor,2026-12-26,applied,1247,,article,2024-12-30,2026-06-04
+/best/best-longevity-books,redirect,best longevity books,unsourced page folded into a sourced page on the same question,/best/best-longevity-podcasts,2026-12-26,applied,1099,,article,2024-12-10,2026-06-04
+/best/best-longevity-apps,redirect,best longevity apps,unsourced page folded into a sourced page on the same question,/best/best-wearables-longevity-2024,2026-12-26,applied,1514,,article,2025-01-23,2026-06-06
+/best/best-sleep-tools,redirect,best sleep optimization tools,unsourced page folded into a sourced page on the same question,/protocols/sleep-hygiene-protocol,2026-12-26,applied,1307,,article,2024-12-28,2026-06-04
+/protocols/light-therapy-circadian-protocol,redirect,light therapy and circadian optimization,unsourced page folded into a sourced page on the same question,/protocols/sleep-hygiene-protocol,2026-12-26,applied,1827,,article,2025-02-09,2026-06-06
+/sleep,redirect,,unsourced page folded into a sourced page on the same question,/protocols/sleep-hygiene-protocol,2026-12-26,applied,1788,,legacy,,
+/diagnostics/continuous-glucose-monitoring-guide,redirect,cgm guide for non-diabetics,unsourced page folded into a sourced page on the same question,/wearables/best-continuous-glucose-monitors,2026-12-26,applied,643,,article,2024-10-15,2026-06-04
+/diagnostics/microbiome-testing-guide,redirect,microbiome testing,unsourced page folded into a sourced page on the same question,/supplements/gut-health-longevity,2026-12-26,applied,1673,,article,2025-01-28,2026-06-06
+/protocols/caloric-restriction-guide,redirect,caloric restriction for longevity,unsourced page folded into a sourced page on the same question,/protocols/intermittent-fasting-longevity-guide,2026-12-26,applied,1496,,article,2025-02-20,2026-06-06
+/protocols/cold-exposure-protocol,redirect,cold exposure protocol,unsourced page folded into a sourced page on the same question,/recovery/cold-plunge-ice-bath-review,2026-12-26,applied,1180,,article,2024-12-12,2026-06-04
+/protocols/cold-shower-protocol,redirect,cold shower protocol,unsourced page folded into a sourced page on the same question,/recovery/cold-plunge-ice-bath-review,2026-12-26,applied,1772,,article,2025-02-04,2026-06-06
+/protocols/longevity-cooking-guide,redirect,longevity cooking,unsourced page folded into a sourced page on the same question,/protocols/longevity-nutrition-framework,2026-12-26,applied,1826,,article,2025-02-23,2026-06-06
+/nutrition,redirect,,unsourced page folded into a sourced page on the same question,/protocols/longevity-nutrition-framework,2026-12-26,applied,1567,,legacy,,
+/protocols/strength-training-longevity,redirect,strength training for longevity,unsourced page folded into a sourced page on the same question,/protocols/longevity-exercise-protocol,2026-12-26,applied,1261,,article,2024-12-14,2026-06-04
+/protocols/strength-training-periodisation,redirect,strength training periodisation for longevity,unsourced page folded into a sourced page on the same question,/protocols/longevity-exercise-protocol,2026-12-26,applied,1795,,article,2025-02-14,2026-06-06
+/protocols/stress-longevity-protocol,redirect,stress and longevity,unsourced page folded into a sourced page on the same question,/protocols/breathwork-protocols,2026-12-26,applied,1572,,article,2025-02-13,2026-06-06
+/stress-resilience,redirect,,unsourced page folded into a sourced page on the same question,/protocols/breathwork-protocols,2026-12-26,applied,1661,,legacy,,
+/exotic-methods,redirect,,unsourced page folded into a sourced page on the same question,/supplements/peptides-longevity-guide,2026-12-26,applied,1288,,legacy,,
+/compare/magnesium-forms,redirect,,unsourced page folded into a sourced page on the same question,/supplements/best-magnesium-supplements,2026-12-26,applied,1232,,legacy,,
+/compare/creatine-vs-hmb,redirect,,unsourced page folded into a sourced page on the same question,/supplements/best-creatine-supplements,2026-12-26,applied,1193,,legacy,,
+/compare/cold-plunge-vs-ice-bath,redirect,,unsourced page folded into a sourced page on the same question,/recovery/cold-plunge-ice-bath-review,2026-12-26,applied,1076,,legacy,,
+/compare/cardio-modalities,redirect,,unsourced page folded into a sourced page on the same question,/protocols/zone2-training-deep-dive,2026-12-26,applied,1360,,legacy,,
+/compare/meditation-apps,redirect,,unsourced page folded into a sourced page on the same question,/protocols/breathwork-protocols,2026-12-26,applied,1031,,legacy,,
+/compare/sauna-types,redirect,,unsourced page folded into a sourced page on the same question,/recovery/best-home-saunas-infrared-2024,2026-12-26,applied,1069,,legacy,,
+/compare/whoop-vs-oura,redirect,,unsourced page folded into a sourced page on the same question,/wearables/whoop-vs-oura-comparison,2026-12-26,applied,1286,,legacy,,
+/best/best-longevity-travel,gone,longevity travel,unsourced page on a topic we cannot support; no close replacement,,2026-12-26,applied,1802,,article,2025-02-12,2026-06-06
+/best/longevity-for-women,gone,longevity for women,unsourced page on a topic we cannot support; no close replacement,,2026-12-26,applied,1856,,article,2025-02-15,2026-06-06
+/protocols/hormone-optimization-guide,gone,hormone optimization for longevity,unsourced page on a topic we cannot support; no close replacement,,2026-12-26,applied,2058,,article,2025-02-10,2026-06-06
+/protocols/grounding-earthing-protocol,gone,grounding and earthing,unsourced page on a topic we cannot support; no close replacement,,2026-12-26,applied,1451,,article,2025-01-25,2026-06-06

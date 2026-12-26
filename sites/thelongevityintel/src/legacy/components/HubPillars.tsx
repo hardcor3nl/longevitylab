@@ -34,7 +34,7 @@ const pillars = [
     cta: 'Browse best lists',
     accent: 'bg-amber/10 text-amber border-amber/20',
     links: [
-      { href: '/best/complete-longevity-stack', label: 'Complete stack' },
+      { href: '/best/best-longevity-supplements', label: 'Supplements, graded' },
       { href: '/supplements/best-nmn-supplements-2024', label: 'Best NMN 2026' },
       { href: '/best/best-wearables-longevity-2024', label: 'Best wearables' },
     ],
@@ -68,9 +68,9 @@ const pillars = [
 ]
 
 const quickTopics = [
-  { href: '/sleep', label: 'Sleep', icon: Moon },
+  { href: '/protocols/sleep-hygiene-protocol', label: 'Sleep', icon: Moon },
   { href: '/cardio', label: 'Zone 2', icon: Zap },
-  { href: '/nutrition', label: 'Nutrition', icon: Layers },
+  { href: '/protocols/longevity-nutrition-framework', label: 'Nutrition', icon: Layers },
   { href: '/category/recovery', label: 'Recovery', icon: Sparkles },
   { href: '/category/wearables', label: 'Wearables', icon: Watch },
   { href: '/protocols', label: 'Protocols', icon: FlaskConical },

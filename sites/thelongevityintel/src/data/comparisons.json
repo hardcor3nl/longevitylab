@@ -22,148 +22,81 @@
         "href": "/cost-per-dose",
         "label": "Cost per study dose"
       }
-    ]
+    ],
+    "href": "/compare/nmn-vs-nr"
   },
   {
-    "slug": "whoop-vs-oura",
+    "slug": "whoop-vs-oura-comparison",
+    "href": "/wearables/whoop-vs-oura-comparison",
     "title": "WHOOP vs Oura",
-    "subtitle": "Best longevity wearable?",
+    "subtitle": "Two-year cost and what studies show",
     "category": "Wearables",
-    "verdict": "Oura for sleep; WHOOP for recovery",
-    "description": "Side by side: HRV accuracy, sleep staging, form factor, battery, and real subscription cost.",
-    "a": "WHOOP 4.0",
-    "b": "Oura Gen 3",
+    "verdict": "Oura measured closer to ECG; neither diagnoses anything",
+    "description": "Two-year totals for each plan, plus the one ECG-referenced study that tested both on older hardware.",
+    "a": "WHOOP",
+    "b": "Oura",
     "featured": true,
-    "related": [
-      {
-        "href": "/best/best-wearables-longevity-2024",
-        "label": "Best wearables"
-      },
-      {
-        "href": "/diagnostics/hrv-guide",
-        "label": "HRV guide"
-      }
-    ]
+    "related": []
   },
   {
-    "slug": "sauna-types",
-    "title": "Infrared vs Traditional Sauna",
-    "subtitle": "Which heat therapy wins for longevity?",
-    "category": "Recovery",
-    "verdict": "Traditional data; IR for home fit",
-    "description": "Mortality evidence, temperature, cost, EMF, and installation trade-offs for home heat practice.",
-    "a": "Infrared",
-    "b": "Traditional",
+    "slug": "stelo-vs-lingo",
+    "href": "/wearables/stelo-vs-lingo",
+    "title": "Stelo vs Lingo",
+    "subtitle": "Glucose sensors without a prescription",
+    "category": "Wearables",
+    "verdict": "Similar accuracy class; choose on wear time and phone",
+    "description": "Prices, wear time, apps and accuracy for the two over-the-counter sensors.",
+    "a": "Stelo",
+    "b": "Lingo",
     "featured": true,
-    "related": [
-      {
-        "href": "/recovery/best-home-saunas-infrared-2024",
-        "label": "Best home saunas"
-      },
-      {
-        "href": "/protocols/sauna-protocol",
-        "label": "Sauna protocol"
-      }
-    ]
+    "related": []
   },
   {
-    "slug": "magnesium-forms",
-    "title": "Magnesium Forms Compared",
-    "subtitle": "Glycinate vs L-Threonate vs Malate",
-    "category": "Supplements",
-    "verdict": "Glycinate default; threonate for brain",
-    "description": "Form determines use case. Sleep, cognition, energy, absorption, and what to avoid (oxide).",
-    "a": "Glycinate",
-    "b": "Threonate",
-    "related": [
-      {
-        "href": "/supplements/best-magnesium-supplements",
-        "label": "Best magnesium"
-      },
-      {
-        "href": "/protocols/sleep-hygiene-protocol",
-        "label": "Sleep protocol"
-      }
-    ]
+    "slug": "garmin-vs-whoop-comparison",
+    "href": "/wearables/garmin-vs-whoop-comparison",
+    "title": "Garmin vs WHOOP",
+    "subtitle": "GPS watch or screenless band?",
+    "category": "Wearables",
+    "verdict": "Garmin for GPS; WHOOP for recovery tracking",
+    "description": "One-off price against a yearly membership, with heart-rate variability results from a 2025 ECG study.",
+    "a": "Garmin",
+    "b": "WHOOP",
+    "related": []
   },
   {
-    "slug": "creatine-vs-hmb",
-    "title": "Creatine vs HMB",
-    "subtitle": "Best anti-sarcopenia supplement?",
-    "category": "Supplements",
-    "verdict": "Creatine",
-    "description": "Evidence base, muscle retention, cognitive angles, cost, and who might still consider HMB.",
-    "a": "Creatine",
-    "b": "HMB",
-    "related": [
-      {
-        "href": "/supplements/best-creatine-supplements",
-        "label": "Best creatine"
-      },
-      {
-        "href": "/protocols/strength-training-longevity",
-        "label": "Strength protocol"
-      }
-    ]
-  },
-  {
-    "slug": "cold-plunge-vs-ice-bath",
-    "title": "Cold Plunge vs DIY Ice Bath",
-    "subtitle": "Is a $5,000 plunge worth it?",
+    "slug": "joovv-vs-mito-red-vs-platinumled",
+    "href": "/recovery/joovv-vs-mito-red-vs-platinumled",
+    "title": "Joovv vs Mito Red vs PlatinumLED",
+    "subtitle": "Measured light output",
     "category": "Recovery",
-    "verdict": "DIY for budget; plunge for convenience",
-    "description": "Temperature parity, filtration, maintenance, and when commercial hardware is rational.",
-    "a": "Commercial plunge",
-    "b": "DIY ice bath",
-    "related": [
-      {
-        "href": "/recovery/cold-plunge-ice-bath-review",
-        "label": "Best cold plunges"
-      },
-      {
-        "href": "/protocols/cold-exposure-protocol",
-        "label": "Cold protocol"
-      }
-    ]
+    "verdict": "PlatinumLED measured highest; brand claims ran high",
+    "description": "Independent spectrometer readings next to what each brand advertises.",
+    "a": "Joovv",
+    "b": "Mito Red",
+    "related": []
   },
   {
-    "slug": "cardio-modalities",
-    "title": "Cardio Modalities Compared",
-    "subtitle": "Run vs bike vs row vs swim",
-    "category": "Training",
-    "verdict": "Stack modalities",
-    "description": "VO₂ max stimulus, injury risk, sustainability, and cost for longevity-oriented cardio.",
-    "a": "Zone 2",
-    "b": "VO₂ max work",
-    "related": [
-      {
-        "href": "/cardio",
-        "label": "Cardio hub"
-      },
-      {
-        "href": "/protocols/zone2-training-deep-dive",
-        "label": "Zone 2 guide"
-      }
-    ]
+    "slug": "function-health-vs-superpower",
+    "href": "/diagnostics/function-health-vs-superpower",
+    "title": "Function Health vs Superpower",
+    "subtitle": "Yearly blood-test memberships",
+    "category": "Diagnostics",
+    "verdict": "Close on price; check your state and draw fees",
+    "description": "What each membership includes, where it works and what nobody has shown it improves.",
+    "a": "Function",
+    "b": "Superpower",
+    "related": []
   },
   {
-    "slug": "meditation-apps",
-    "title": "Meditation Apps Compared",
-    "subtitle": "Insight Timer, Calm, Headspace & more",
-    "category": "Stress",
-    "verdict": "Insight Timer for value",
-    "description": "Pricing, free libraries, science framing, and best fit for stress-resilience practice.",
-    "a": "Paid apps",
-    "b": "Free libraries",
-    "related": [
-      {
-        "href": "/stress-resilience",
-        "label": "Stress hub"
-      },
-      {
-        "href": "/protocols/stress-longevity-protocol",
-        "label": "Stress protocol"
-      }
-    ]
+    "slug": "intermittent-fasting-longevity-guide",
+    "href": "/protocols/intermittent-fasting-longevity-guide",
+    "title": "Fasting vs Calorie Restriction",
+    "subtitle": "Does the eating window matter?",
+    "category": "Nutrition",
+    "verdict": "About equal for weight; pick what you can keep",
+    "description": "Three window trials, a 99-trial review and two years of calorie restriction side by side.",
+    "a": "Fasting",
+    "b": "Eating less",
+    "related": []
   }
 ]
