@@ -1,7 +1,7 @@
 import data from "../../data/products.json";
 import cats from "../../data/productCategories.json";
 
-export type EvidenceLevel = "Strong" | "Moderate" | "Emerging" | "Weak";
+export type EvidenceLevel = "Strong" | "Moderate" | "Emerging" | "Weak" | "Not graded";
 export type ProductCategory = string;
 export type Goal = string;
 export interface Product {
@@ -12,7 +12,8 @@ export interface Product {
   category: ProductCategory;
   goals: Goal[];
   evidenceLevel: EvidenceLevel;
-  price: string;
+  /** Only prices read from the maker and dated; otherwise omitted. */
+  price?: string;
   badge?: string;
   summary: string;
   keyBenefits: string[];
@@ -33,6 +34,7 @@ export const evidenceBadgeColors: Record<EvidenceLevel, string> = {
   Moderate: "bg-amber/10 text-amber border-amber/25",
   Emerging: "bg-blue-500/10 text-blue-500 border-blue-500/25",
   Weak: "bg-red-500/10 text-red-400 border-red-500/25",
+  "Not graded": "bg-surface-2 text-muted border-border",
 };
 export const badgeColors: Record<string, string> = {
   "Best Pick": "bg-green/10 text-green-bright border-green/25",

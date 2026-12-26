@@ -1,9 +1,9 @@
 [
   {
     "id": "mito-red-1500",
-    "name": "MitoPRO 1500",
+    "name": "Mito Red MitoPRO 1500",
     "brand": "Mito Red Light",
-    "tagline": "Highest irradiance full-body panel in its class",
+    "tagline": "Full-body red light panel",
     "category": "Red Light Therapy",
     "goals": [
       "Recovery",
@@ -11,101 +11,88 @@
       "Energy",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$599",
-    "badge": "Best Pick",
-    "summary": "The MitoPRO 1500 delivers 97 mW/cm² irradiance: among the highest irradiance figures the manufacturer advertises in its price range. True dual-chip 660nm + 850nm wavelengths, zero flicker, 5-year warranty.",
+    "evidenceLevel": "Moderate",
+    "summary": "An independent reviewer measured the older 1500+ at 76.5 mW/cm² on average, against a claimed 170. The grade is for red light on hair and some skin conditions; most trials used clinical devices, not home panels.",
     "keyBenefits": [
-      "95+ mW/cm² irradiance",
-      "True 660nm + 850nm dual-chip",
-      "No EMF at treatment distance",
-      "Advertised as flicker-free",
-      "5-year warranty"
+      "Measured output on our page",
+      "Maker lists $1,299"
     ],
-    "bestFor": "Full-body red light therapy sessions at home",
+    "bestFor": "People comparing measured output",
     "affiliateUrl": "/go/mito-red-1500",
-    "reviewSlug": "recovery/best-red-light-therapy-panels-2024",
-    "reviewLabel": "Read Full Panel Review"
+    "price": "$1,299 (Sept 2026)",
+    "reviewSlug": "recovery/mito-red-light-mitopro-1500-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "joovv-solo-3",
     "name": "Solo 3.0",
     "brand": "Joovv",
-    "tagline": "Premium modular red light system with app control",
+    "tagline": "Modular red light panel with an app",
     "category": "Red Light Therapy",
     "goals": [
       "Recovery",
       "Skin & Collagen",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$1,199",
-    "badge": "Runner-Up",
-    "summary": "The original consumer red light brand. Beautiful build, app control, ambient mode, and modular design. Irradiance trails cheaper competitors but the ecosystem is unmatched.",
+    "evidenceLevel": "Moderate",
+    "summary": "Independent average reading of 59.2 mW/cm², the lowest of the three brands we compared. Suits buyers who want app control and room to expand.",
     "keyBenefits": [
-      "App-controlled dosing",
-      "Modular: connects to other panels",
-      "Ambient mode for circadian support",
-      "Premium build quality"
+      "App control",
+      "Modular"
     ],
-    "bestFor": "Premium buyers who want the full Joovv ecosystem",
+    "bestFor": "App control over raw output",
     "affiliateUrl": "/go/joovv-solo-3",
-    "reviewSlug": "recovery/best-red-light-therapy-panels-2024",
-    "reviewLabel": "Read Full Panel Review"
+    "reviewSlug": "recovery/joovv-solo-3-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "biomax-300",
     "name": "BioMax 300",
     "brand": "PlatinumLED",
-    "tagline": "Best small panel: 5 wavelengths, ideal for face & joints",
+    "tagline": "Small panel from the PlatinumLED line",
     "category": "Red Light Therapy",
     "goals": [
       "Skin & Collagen",
       "Recovery",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$269",
-    "badge": "Budget",
-    "summary": "5-wavelength panel (630, 660, 810, 830, 850nm) in a compact form factor. Best value for targeted face, joint, or injury treatment.",
+    "evidenceLevel": "Moderate",
+    "summary": "We found no independent measurement of the 300. The larger 900 measured highest of three brands in one reviewer's tests.",
     "keyBenefits": [
-      "5 therapeutic wavelengths",
-      "Compact: ideal for face & joints",
-      "Excellent irradiance for size",
-      "No prescription required"
+      "Small size",
+      "3-year warranty"
     ],
-    "bestFor": "Targeted treatment and beginners entering red light therapy",
+    "bestFor": "Small treatment areas",
     "affiliateUrl": "/go/biomax-300",
-    "reviewSlug": "recovery/best-red-light-therapy-panels-2024",
-    "reviewLabel": "Read Full Panel Review"
+    "price": "$659 (Sept 2026)",
+    "reviewSlug": "recovery/platinumled-biomax-300-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "lumebox",
     "name": "LumeBox",
     "brand": "LumeBox",
-    "tagline": "Portable travel red light therapy device",
+    "tagline": "Hand-held red light device",
     "category": "Red Light Therapy",
     "goals": [
       "Skin & Collagen",
       "Recovery"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$349",
-    "summary": "Compact, travel-friendly red light device with 660nm + 850nm. Lower total irradiance than full panels but excellent portability.",
+    "summary": "We have not found independent output measurements for it. The grade is for red light on hair and some skin conditions, mostly from clinical devices.",
     "keyBenefits": [
-      "Travel-sized",
-      "Rechargeable battery",
-      "660nm + 850nm",
-      "Lightweight (0.8 lbs)"
+      "Portable"
     ],
-    "bestFor": "Travellers wanting red light on the go",
-    "affiliateUrl": "/go/lumebox"
+    "bestFor": "Small areas and travel",
+    "affiliateUrl": "/go/lumebox",
+    "reviewSlug": "recovery/red-light-therapy-evidence",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "sunlighten-mpulse",
     "name": "mPulse Believe",
     "brand": "Sunlighten",
-    "tagline": "Full-spectrum infrared sauna with programmable health protocols",
+    "tagline": "Infrared cabin with separate light bands",
     "category": "Infrared Saunas",
     "goals": [
       "Cardiovascular",
@@ -113,182 +100,154 @@
       "Longevity",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$7,995",
-    "badge": "Premium",
-    "summary": "The most advanced home infrared sauna. Full-spectrum (near, mid, far IR), SoloCarbon heaters at 95% emissivity, programmable health protocols, and built-in tablet.",
+    "evidenceLevel": "Emerging",
+    "summary": "Priced by quote. Infrared sauna trials are small and short, and none shows longer life. The well-known Finnish data are on traditional saunas.",
     "keyBenefits": [
-      "Full-spectrum: near + mid + far IR",
-      "Programmable longevity protocols",
-      "Medical-grade SoloCarbon heaters",
-      "Best-in-class EMF for the spectrum",
-      "Built-in tablet & chromotherapy"
+      "Near, mid and far infrared",
+      "Six preset programs"
     ],
-    "bestFor": "Serious longevity optimisers wanting the best full-spectrum sauna",
+    "bestFor": "Buyers set on infrared",
     "affiliateUrl": "/go/sunlighten-mpulse",
-    "reviewSlug": "recovery/best-home-saunas-infrared-2024",
-    "reviewLabel": "Read Full Sauna Review"
+    "price": "By quote",
+    "reviewSlug": "recovery/sunlighten-mpulse-sauna-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "clearlight-sanctuary",
     "name": "Sanctuary 2",
     "brand": "Clearlight",
-    "tagline": "Ultra-low EMF far-infrared sauna with lifetime heater warranty",
+    "tagline": "Two-person infrared cabin",
     "category": "Infrared Saunas",
     "goals": [
       "Cardiovascular",
       "Recovery",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$4,999",
-    "badge": "Runner-Up",
-    "summary": "Marketed as a low-EMF cabin sauna. True Wave II carbon/ceramic heaters, Western red cedar construction, 2-person capacity, lifetime warranty on heaters.",
+    "evidenceLevel": "Emerging",
+    "summary": "Clearlight publishes no price; retailers list it at about $7,300 to $7,800. We could not verify its low-EMF claim independently.",
     "keyBenefits": [
-      "Ultra-low EMF & ELF",
-      "True Wave II heaters",
-      "Western red cedar",
-      "Lifetime heater warranty",
-      "2-person capacity"
+      "Lifetime residential warranty",
+      "Two people"
     ],
-    "bestFor": "EMF-sensitive buyers wanting premium far-infrared",
+    "bestFor": "Two-person infrared use",
     "affiliateUrl": "/go/clearlight-sanctuary",
-    "reviewSlug": "recovery/best-home-saunas-infrared-2024",
-    "reviewLabel": "Read Full Sauna Review"
+    "price": "About $7,300 to $7,800",
+    "reviewSlug": "recovery/clearlight-sanctuary-2-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "serenelife-sauna",
     "name": "Portable Infrared Sauna",
     "brand": "SereneLife",
-    "tagline": "Affordable portable sauna tent: real benefits, no installation",
+    "tagline": "Portable tent sauna",
     "category": "Infrared Saunas",
     "goals": [
       "Recovery",
       "Inflammation"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$299",
-    "badge": "Budget",
-    "summary": "Foldable portable sauna tent reaching 140°F. Entry-level heat therapy without installation. Head-out design limits full-body protocol but real sweating and cardiovascular response occurs.",
+    "evidenceLevel": "Emerging",
+    "summary": "A low-cost way to find out whether you like heat before buying a cabin. No long-term study used a tent sauna.",
     "keyBenefits": [
-      "No installation required",
-      "Sets up in minutes",
-      "Portable & foldable",
-      "Reaches 140°F"
+      "No installation",
+      "Folds away"
     ],
-    "bestFor": "Renters or beginners testing infrared sauna benefits",
+    "bestFor": "Trying heat cheaply",
     "affiliateUrl": "/go/serenelife-sauna",
     "reviewSlug": "recovery/best-home-saunas-infrared-2024",
-    "reviewLabel": "Read Full Sauna Review"
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "almost-heaven-barrel",
     "name": "Independence 4-Person Barrel Sauna",
     "brand": "Almost Heaven Saunas",
-    "tagline": "The traditional Finnish sauna type behind the KIHD mortality data",
+    "tagline": "Traditional hot-air barrel sauna",
     "category": "Traditional Saunas",
     "goals": [
       "Cardiovascular",
       "Recovery",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$4,895",
-    "badge": "Best Pick",
-    "summary": "The landmark KIHD cohort study linking sauna use to a 40% reduction in cardiovascular mortality was conducted on traditional Finnish saunas, high heat (170–195°F), low humidity with optional steam from water on hot rocks, not infrared. This is the closest home replication of that exact exposure. Western red cedar construction, wood or electric heater options.",
+    "evidenceLevel": "Moderate",
+    "summary": "The closest home option to the saunas in the Finnish cohort, where frequent users died less often. That study shows a link, not cause.",
     "keyBenefits": [
-      "Matches the sauna type used in the KIHD mortality study",
-      "Higher achievable temperature than infrared (up to 195°F)",
-      "Optional löyly (steam) from water on rocks",
-      "Western red cedar: naturally rot and insect resistant",
-      "No installation plumbing required"
+      "Traditional heat",
+      "Outdoor barrel"
     ],
-    "bestFor": "Those specifically wanting to replicate the traditional Finnish sauna protocol behind the strongest cardiovascular mortality data",
+    "bestFor": "People who want a Finnish-style sauna",
     "affiliateUrl": "/go/almost-heaven-barrel",
-    "reviewSlug": "recovery/best-home-saunas-infrared-2024",
-    "reviewLabel": "Read Sauna Type Comparison"
+    "reviewSlug": "protocols/sauna-protocol",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "harvia-electric-heater-kit",
     "name": "Harvia KIP Electric Sauna Heater Kit",
     "brand": "Harvia",
-    "tagline": "Finnish-made electric heater for DIY traditional sauna builds",
+    "tagline": "Heater for a traditional sauna build",
     "category": "Traditional Saunas",
     "goals": [
       "Cardiovascular",
       "Recovery"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$899–1,400",
-    "badge": "Budget",
-    "summary": "For those converting an existing room or building a custom sauna, Harvia is the Finnish industry-standard heater brand, the same heater type used in most commercial and home saunas throughout Scandinavia. Requires 240V electrical connection; pairs with any properly ventilated cedar or spruce-lined room.",
+    "evidenceLevel": "Moderate",
+    "summary": "A heater for converting a room into a traditional sauna. Needs an electrician. The grade is for traditional sauna use, not this heater.",
     "keyBenefits": [
-      "Industry-standard Finnish heater brand",
-      "Significantly cheaper than a pre-built cabin",
-      "Reaches full 170–195°F traditional sauna range",
-      "Digital controller with precise temperature control"
+      "Traditional heat",
+      "For custom builds"
     ],
-    "bestFor": "DIY builders converting an existing space into a traditional sauna",
+    "bestFor": "DIY sauna builds",
     "affiliateUrl": "/go/harvia-heater-kit",
-    "dosage": "Requires 240V dedicated circuit: check local electrical code before purchase"
+    "dosage": "Requires 240V dedicated circuit: check local electrical code before purchase",
+    "reviewSlug": "protocols/sauna-protocol",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "newtowne-hyperbaric-chamber",
     "name": "Vitaeris 320 Mild Hyperbaric Chamber",
     "brand": "Newtowne Hyperbarics",
-    "tagline": "The most accessible mild HBOT chamber for home use (1.3 ATA)",
+    "tagline": "Soft-sided pressure chamber",
     "category": "Hyperbaric Oxygen Therapy",
     "goals": [
       "Longevity",
       "Recovery",
       "Cognitive"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$18,500",
-    "badge": "Best Pick",
-    "summary": "Important context before buying: the landmark Tel Aviv telomere-lengthening study used clinical HBOT at 2.0 ATA with 100% oxygen, a pressure level only achievable in hard-shell chambers with a physician-administered oxygen concentrator, not soft home chambers. Mild hyperbaric chambers like this one operate at 1.3 ATA on ambient air, which has far less direct longevity evidence but is the realistic option for home use. Read our full HBOT evidence breakdown before purchasing.",
+    "evidenceLevel": "Weak",
+    "summary": "The FDA lists 13 cleared uses for hyperbaric oxygen, and longevity is not one of them. Clinical studies used higher pressure and pure oxygen. Only consider one under a doctor's care.",
     "keyBenefits": [
-      "FDA-registered mild hyperbaric chamber",
-      "1.3 ATA: the standard pressure for soft-shell home use",
-      "Large enough for comfortable multi-person or extended sessions",
-      "No physician administration required at this pressure level"
+      "Read the safety section first"
     ],
-    "bestFor": "Those who have read the evidence and understand mild HBOT is a different intervention than clinical 2.0 ATA protocols",
+    "bestFor": "No longevity use we can support",
     "affiliateUrl": "/go/newtowne-hyperbaric",
+    "dosage": "1.3 ATA, 60–90 min sessions",
     "reviewSlug": "recovery/hyperbaric-oxygen-therapy",
-    "reviewLabel": "Read Full HBOT Evidence Review",
-    "dosage": "1.3 ATA, 60–90 min sessions"
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "amazon-mild-hyperbaric-chamber",
     "name": "Portable Mild Hyperbaric Chamber",
     "brand": "Various (Amazon marketplace)",
-    "tagline": "Entry-level soft-shell chambers at a fraction of the premium-brand price",
+    "tagline": "Low-pressure soft chambers",
     "category": "Hyperbaric Oxygen Therapy",
     "goals": [
       "Longevity",
       "Recovery"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$2,500–4,000",
-    "badge": "Budget",
-    "summary": "Amazon carries a range of entry-level soft-shell mild hyperbaric chambers, typically operating at 1.3 ATA, at a fraction of the cost of FDA-registered brands like Newtowne or OxyHealth. Build quality, seam durability, and safety certification vary significantly between listings, read seller documentation and verified reviews carefully before buying, and confirm FDA registration status if that matters to you.",
+    "evidenceLevel": "Weak",
+    "summary": "We found no trial supporting longevity claims for home chambers, and they carry fire and pressure risks. Only consider one under a doctor's care.",
     "keyBenefits": [
-      "Meaningfully lower upfront cost than premium brands",
-      "1.3 ATA: same pressure class as premium soft chambers",
-      "Easier to trial the format before a larger investment"
+      "Read the safety section first"
     ],
-    "bestFor": "Budget-conscious buyers wanting to trial mild HBOT before committing to a premium chamber",
+    "bestFor": "No longevity use we can support",
     "affiliateUrl": "/go/amazon-mild-hyperbaric-chamber",
+    "dosage": "1.3 ATA, 60–90 min sessions",
     "reviewSlug": "recovery/hyperbaric-oxygen-therapy",
-    "reviewLabel": "Read Full HBOT Evidence Review",
-    "dosage": "1.3 ATA, 60–90 min sessions"
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "the-plunge-pro",
-    "name": "The Plunge Pro",
+    "name": "The Plunge",
     "brand": "The Plunge",
-    "tagline": "Best all-around cold plunge: chills to 37°F with filtration",
+    "tagline": "Home cold plunge with a chiller",
     "category": "Cold Plunge & Ice Baths",
     "goals": [
       "Recovery",
@@ -296,53 +255,46 @@
       "Cardiovascular",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$4,990",
-    "badge": "Best Pick",
-    "summary": "Sets the standard for home cold plunge units. Chills to 37°F, built-in filtration keeps water clean for weeks, app-controlled scheduling, insulated body.",
+    "evidenceLevel": "Moderate",
+    "summary": "Cold water helps muscle soreness after hard exercise. It has not been shown to extend life and can strain the heart.",
     "keyBenefits": [
-      "Chills to 37°F (3°C)",
-      "Built-in filtration + sanitation",
-      "App scheduling: pre-chill overnight",
-      "Insulated to maintain temp",
-      "450 lbs capacity"
+      "Chills to 37°F with the Pro Chiller",
+      "1-year warranty"
     ],
-    "bestFor": "Serious cold therapy practitioners wanting a set-and-forget system",
+    "bestFor": "Regular users who want no ice",
     "affiliateUrl": "/go/the-plunge-pro",
-    "reviewSlug": "recovery/cold-plunge-ice-bath-review",
-    "reviewLabel": "Read Full Cold Plunge Review"
+    "price": "$8,490 regular (Sept 2026)",
+    "reviewSlug": "recovery/the-plunge-pro-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "morozko-forge",
     "name": "Morozko Forge",
     "brand": "Morozko",
-    "tagline": "Coldest plunge on the market: chills to 33°F with ozone filtration",
+    "tagline": "Ice-making cold plunge",
     "category": "Cold Plunge & Ice Baths",
     "goals": [
       "Recovery",
       "Energy",
       "Cardiovascular"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$7,990",
-    "badge": "Premium",
-    "summary": "The coldest consumer cold plunge available: reaches 33°F with ozone-filtered crystal-clear water. Commercial-grade compressor. Overkill for most, perfect for extreme cold therapy enthusiasts.",
+    "evidenceLevel": "Moderate",
+    "summary": "Cools to 32°F. No study shows that water colder than about 50°F does more for health, so the extra cost is a preference.",
     "keyBenefits": [
-      "Coldest on market (33°F)",
-      "Ozone filtration: crystal clear",
-      "Commercial-grade compressor",
-      "Can form actual ice"
+      "Makes ice",
+      "Ozone and filter"
     ],
-    "bestFor": "Cold therapy enthusiasts wanting maximum cold stimulus",
+    "bestFor": "People who want the coldest water",
     "affiliateUrl": "/go/morozko-forge",
-    "reviewSlug": "recovery/cold-plunge-ice-bath-review",
-    "reviewLabel": "Read Full Cold Plunge Review"
+    "price": "$12,490 (Sept 2026)",
+    "reviewSlug": "recovery/morozko-forge-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "whoop-4",
-    "name": "WHOOP 4.0",
+    "name": "WHOOP",
     "brand": "WHOOP",
-    "tagline": "Best-in-class HRV tracking and recovery scoring",
+    "tagline": "Screenless recovery band on a membership",
     "category": "Fitness Trackers & HRV",
     "goals": [
       "Recovery",
@@ -350,27 +302,23 @@
       "Cardiovascular",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$239 + $30/mo",
-    "badge": "Best Pick",
-    "summary": "The gold standard for recovery and HRV tracking. No screen: every resource goes into sensor accuracy. Daily recovery and strain scores, best-in-class sleep staging.",
+    "evidenceLevel": "Moderate",
+    "summary": "In one ECG comparison, WHOOP 4.0's overnight HRV was moderately accurate. Newer versions have less independent testing. The grade is for tracking accuracy, not health benefit.",
     "keyBenefits": [
-      "Best HRV accuracy",
-      "Daily recovery + strain scores",
-      "Best sleep staging of any wrist device",
-      "Skin temp + blood oxygen",
-      "24/7 continuous monitoring"
+      "No screen",
+      "Recovery and strain scores"
     ],
-    "bestFor": "Serious longevity optimisers focused on recovery and HRV",
+    "bestFor": "Training and recovery trends",
     "affiliateUrl": "/go/whoop-4",
-    "reviewSlug": "wearables/best-fitness-trackers-longevity",
-    "reviewLabel": "Read Full Tracker Review"
+    "price": "$199 to $359 a year at launch",
+    "reviewSlug": "wearables/whoop-4-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "oura-gen3",
-    "name": "Ring Gen 3",
+    "name": "Oura Ring",
     "brand": "Oura",
-    "tagline": "Most accurate sleep tracker: worn as a ring",
+    "tagline": "Sleep and recovery ring",
     "category": "Fitness Trackers & HRV",
     "goals": [
       "Sleep",
@@ -378,132 +326,110 @@
       "Cardiovascular",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$299 + $5.99/mo",
-    "badge": "Editor's Choice",
-    "summary": "The most accurate consumer sleep tracker available. Finger-based PPG sensors outperform wrist trackers for sleep staging. Continuous skin temperature detects illness 1–3 days early.",
+    "evidenceLevel": "Moderate",
+    "summary": "Oura had the closest overnight HRV to ECG in one study of older hardware. Rings time sleep well but are weaker on sleep stages.",
     "keyBenefits": [
-      "Best sleep staging accuracy",
-      "7-day battery life",
-      "Continuous skin temperature",
-      "Readiness score",
-      "Discreet ring form factor"
+      "Ring format",
+      "$5.99 monthly membership"
     ],
-    "bestFor": "Sleep quality and recovery tracking without wearing a watch",
+    "bestFor": "Overnight tracking without a watch",
     "affiliateUrl": "/go/oura-gen3",
+    "price": "Ring 5 from $399 (Sept 2026)",
     "reviewSlug": "wearables/smart-rings-compared",
-    "reviewLabel": "Read Smart Rings Compared"
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "garmin-fenix7",
     "name": "Fenix 7",
     "brand": "Garmin",
-    "tagline": "Best GPS sports watch with HRV and Body Battery",
+    "tagline": "GPS watch with no subscription",
     "category": "Fitness Trackers & HRV",
     "goals": [
       "Cardiovascular",
       "Recovery",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$649",
-    "badge": "Runner-Up",
-    "summary": "Premium GPS watch with serious health tracking: HRV Status, Body Battery recovery score, VO2 max estimation, and 14-day battery. No subscription required.",
+    "evidenceLevel": "Moderate",
+    "summary": "Now two generations old. Its overnight HRV agreed less closely with ECG than Oura's or WHOOP's in one 2025 study.",
     "keyBenefits": [
-      "HRV Status (4-week baseline)",
-      "Body Battery recovery system",
-      "GPS + multi-sport tracking",
-      "14-day battery life",
-      "No subscription"
+      "Up to 18 days of battery",
+      "No membership"
     ],
-    "bestFor": "Athletes wanting GPS + longevity health tracking in one device",
+    "bestFor": "Outdoor sport",
     "affiliateUrl": "/go/garmin-fenix7",
-    "reviewSlug": "wearables/best-fitness-trackers-longevity",
-    "reviewLabel": "Read Full Tracker Review"
+    "reviewSlug": "wearables/garmin-fenix-7-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "dexcom-stelo",
     "name": "Stelo",
     "brand": "Dexcom",
-    "tagline": "First FDA-cleared CGM for non-diabetics: no prescription needed",
+    "tagline": "Glucose sensor without a prescription",
     "category": "Continuous Glucose Monitors",
     "goals": [
       "Metabolic Health",
       "Longevity",
       "Energy"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$99/month",
-    "badge": "Best Pick",
-    "summary": "The Dexcom Stelo is the first CGM cleared by the FDA specifically for non-diabetics. No prescription, 14-day wear, MARD of 7.8%, and the best app for metabolic pattern recognition.",
+    "evidenceLevel": "Weak",
+    "summary": "For adults not on insulin. Independent average error was 12.9% for over-the-counter sensors. Nothing shows it improves health in healthy people.",
     "keyBenefits": [
-      "No prescription required",
-      "FDA-cleared for non-diabetics",
-      "14-day sensor life",
-      "MARD 7.8% accuracy",
-      "Time-in-range + trend analysis"
+      "15-day sensors",
+      "Apple Watch support"
     ],
-    "bestFor": "Non-diabetics wanting metabolic insights without a prescription",
+    "bestFor": "Short-term curiosity about meals",
     "affiliateUrl": "/go/dexcom-stelo",
-    "reviewSlug": "wearables/best-continuous-glucose-monitors",
-    "reviewLabel": "Read Full CGM Review"
+    "price": "$89 a month (Sept 2026)",
+    "reviewSlug": "wearables/dexcom-stelo-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "theragun-pro-6",
-    "name": "Pro Gen 6",
+    "name": "Theragun PRO",
     "brand": "Theragun",
-    "tagline": "Professional percussive therapy: deepest amplitude available",
+    "tagline": "Percussive massage gun",
     "category": "Massage & Recovery",
     "goals": [
       "Recovery",
       "Inflammation"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$599",
-    "badge": "Best Pick",
-    "summary": "16mm amplitude and 60 lbs stall force: the professional standard for percussive therapy. Rotating arm, OLED screen, Bluetooth app with 30+ guided routines.",
+    "evidenceLevel": "Emerging",
+    "summary": "Two small trials suggest massage guns may ease soreness. None shows one brand beats another.",
     "keyBenefits": [
-      "16mm amplitude (deepest available)",
-      "60 lbs stall force",
-      "Rotating arm for hard-to-reach areas",
-      "OLED screen + 30+ app routines",
-      "150 min battery (2 batteries)"
+      "120-minute battery"
     ],
-    "bestFor": "Athletes and serious users wanting maximum depth and guidance",
+    "bestFor": "Soreness after hard sessions",
     "affiliateUrl": "/go/theragun-pro-6",
-    "reviewSlug": "recovery/best-massage-guns-percussive-therapy",
-    "reviewLabel": "Read Full Massage Gun Review"
+    "price": "$529.99 (Sept 2026)",
+    "reviewSlug": "recovery/theragun-pro-gen6-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "hypervolt-2-pro",
-    "name": "Hypervolt 2 Pro",
+    "name": "Hypervolt Pro",
     "brand": "Hyperice",
-    "tagline": "Quietest premium massage gun: 55dB at full speed",
+    "tagline": "Percussive massage gun",
     "category": "Massage & Recovery",
     "goals": [
       "Recovery",
       "Inflammation"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$329",
-    "badge": "Runner-Up",
-    "summary": "A high-end massage gun advertised at about 55dB. Pressure sensor guides optimal force, Bluetooth app integration, excellent ergonomics.",
+    "evidenceLevel": "Emerging",
+    "summary": "Hyperice now sells the Hypervolt 3 Pro. Small trials suggest some relief of soreness, with no brand advantage.",
     "keyBenefits": [
-      "Advertised at about 55dB",
-      "Pressure sensor feedback",
-      "5 speeds + 5 attachments",
-      "Great balance & ergonomics"
+      "Six speeds on the 3 Pro"
     ],
-    "bestFor": "Home users who want quiet operation and smart guidance",
+    "bestFor": "Soreness after hard sessions",
     "affiliateUrl": "/go/hypervolt-2-pro",
-    "reviewSlug": "recovery/best-massage-guns-percussive-therapy",
-    "reviewLabel": "Read Full Massage Gun Review"
+    "price": "3 Pro $349 (Sept 2026)",
+    "reviewSlug": "recovery/hyperice-hypervolt-2-pro-review",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "nmn",
     "name": "NMN Pro",
     "brand": "ProHealth Longevity",
-    "tagline": "NMN: 500mg sublingual, third-party testing stated by the brand",
+    "tagline": "Raises NAD+ in blood; benefits unclear",
     "category": "NAD+ Precursors",
     "goals": [
       "Longevity",
@@ -511,59 +437,50 @@
       "Cognitive"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$67.99",
-    "badge": "Best Pick",
-    "summary": "ProHealth Longevity NMN Pro states that it uses third-party testing and offers a sublingual delivery option for improved bioavailability. 500mg pure NMN per serving.",
+    "summary": "Human trials show NMN raises blood NAD+ and is well tolerated. Effects on strength, glucose and other outcomes are mixed or small.",
     "keyBenefits": [
-      "Brand states third-party purity testing",
-      "500mg NMN per serving",
-      "Sublingual option available",
-      "No fillers or additives"
+      "Raises blood NAD+",
+      "Lawful as a US supplement"
     ],
-    "bestFor": "NAD+ restoration and longevity supplementation",
+    "bestFor": "People who accept uncertain benefit",
     "affiliateUrl": "/go/prohealth-nmn",
-    "reviewSlug": "supplements/best-nmn-supplements-2024",
-    "reviewLabel": "Read Full NMN Review",
     "dosage": "250–500mg/day",
     "timing": "Morning",
     "stacksWith": [
       "tmg",
       "resveratrol",
       "coq10"
-    ]
+    ],
+    "reviewSlug": "supplements/best-nmn-supplements-2024",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "nr-tru-niagen",
     "name": "Tru Niagen",
     "brand": "ChromaDex",
-    "tagline": "Most studied NR: patented formula with 38+ clinical trials",
+    "tagline": "The other NAD+ precursor",
     "category": "NAD+ Precursors",
     "goals": [
       "Longevity",
       "Energy"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$47.99",
-    "badge": "Runner-Up",
-    "summary": "Tru Niagen uses patented nicotinamide riboside (NR) with more published human clinical trials than any other NAD+ precursor. The safe, well-studied choice.",
+    "summary": "NR also raises NAD+, with similarly mixed results on how people feel or perform. It did not extend lifespan in the US mouse programme.",
     "keyBenefits": [
-      "Patented Niagen NR formula",
-      "38+ human clinical trials",
-      "No fishy taste",
-      "Well-tolerated"
+      "Raises blood NAD+"
     ],
-    "bestFor": "Those who prefer more human trial data over NMN",
+    "bestFor": "People comparing NR and NMN",
     "affiliateUrl": "/go/tru-niagen",
-    "reviewSlug": "supplements/best-nmn-supplements-2024",
-    "reviewLabel": "Read NMN vs NR Review",
     "dosage": "300–600mg/day",
-    "timing": "Morning"
+    "timing": "Morning",
+    "reviewSlug": "supplements/nad-boosters-complete-guide",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "omega3-carlson",
     "name": "Elite Omega-3",
     "brand": "Carlson",
-    "tagline": "IFOS 5-star rated: 1600mg EPA+DHA, Friend of the Sea certified",
+    "tagline": "Concentrated fish oil",
     "category": "Omega Fatty Acids",
     "goals": [
       "Cardiovascular",
@@ -571,28 +488,23 @@
       "Cognitive",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$34.99",
-    "badge": "Best Pick",
-    "summary": "Carlson Elite Omega-3 is IFOS 5-star certified: the highest purity standard for fish oil. 1600mg EPA+DHA per serving from Friend-of-the-Sea certified sources.",
+    "evidenceLevel": "Moderate",
+    "summary": "Over-the-counter fish oil did not cut major heart events in a large trial. A prescription EPA product did in high-risk patients. Omega-3 also raised the risk of atrial fibrillation.",
     "keyBenefits": [
-      "IFOS 5-star purity certified",
-      "1600mg EPA+DHA per serving",
-      "Friend-of-the-Sea certified",
-      "No fishy aftertaste (lemon flavour)"
+      "Lowers triglycerides at high doses"
     ],
-    "bestFor": "Daily cardiovascular and anti-inflammatory omega-3 supplementation",
+    "bestFor": "People with high triglycerides, with a doctor",
     "affiliateUrl": "/go/carlson-omega3",
-    "reviewSlug": "supplements/best-omega-3-fish-oil",
-    "reviewLabel": "Read Full Omega-3 Review",
     "dosage": "2–4g EPA+DHA daily",
-    "timing": "With meals"
+    "timing": "With meals",
+    "reviewSlug": "supplements/best-omega-3-fish-oil",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "creatine-mono",
     "name": "Creatine Monohydrate",
     "brand": "Thorne",
-    "tagline": "Most evidence-backed supplement in sports science: 5g/day",
+    "tagline": "Best-supported supplement here for muscle",
     "category": "Mitochondrial Support",
     "goals": [
       "Strength & Muscle",
@@ -600,27 +512,24 @@
       "Energy",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$39.99",
-    "badge": "Editor's Choice",
-    "summary": "Creatine monohydrate has 500+ studies supporting its efficacy. Thorne's pharmaceutical-grade NSF-certified version is clean, effective, and trusted by professional athletes.",
+    "evidenceLevel": "Moderate",
+    "summary": "Helps older adults gain muscle and strength when they lift weights. Not tested for lifespan. Check with a doctor if you have kidney disease.",
     "keyBenefits": [
-      "500+ supporting studies",
-      "NSF Certified for Sport",
-      "No loading phase needed",
-      "Cognitive + physical benefits",
-      "Pharmaceutical-grade manufacturing"
+      "More muscle and strength with training",
+      "Cheap"
     ],
-    "bestFor": "Everyone over 30: the most evidence-backed supplement for longevity beyond the gym",
+    "bestFor": "Anyone who lifts weights",
     "affiliateUrl": "/go/thorne-creatine",
     "dosage": "3–5g/day",
-    "timing": "Anytime: consistency matters"
+    "timing": "Anytime: consistency matters",
+    "reviewSlug": "supplements/best-creatine-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "magnesium-glycinate",
     "name": "Magnesium Glycinate",
     "brand": "Pure Encapsulations",
-    "tagline": "Best-absorbed magnesium: sleep, recovery, cardiovascular",
+    "tagline": "A gentle form of magnesium",
     "category": "Vitamins & Minerals",
     "goals": [
       "Sleep",
@@ -628,52 +537,46 @@
       "Recovery",
       "Cognitive"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$28.99",
-    "badge": "Best Pick",
-    "summary": "Magnesium glycinate has the best absorption-to-tolerance ratio of all magnesium forms. Pure Encapsulations is hypoallergenic and free from common fillers.",
+    "evidenceLevel": "Moderate",
+    "summary": "Magnesium has moderate evidence for blood pressure and weaker evidence for sleep. Unsafe to self-treat with kidney disease.",
     "keyBenefits": [
-      "Glycinate form: best absorbed",
-      "Hypoallergenic formula",
-      "No GI side effects",
-      "Supports sleep onset and quality"
+      "Small drop in blood pressure"
     ],
-    "bestFor": "Sleep quality, muscle relaxation, and cardiovascular health",
+    "bestFor": "People low in magnesium",
     "affiliateUrl": "/go/pure-mag-glycinate",
     "dosage": "200–400mg elemental",
-    "timing": "Evening, 1 hour before bed"
+    "timing": "Evening, 1 hour before bed",
+    "reviewSlug": "supplements/best-magnesium-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "vitamin-d3-k2",
     "name": "Vitamin D3+K2",
     "brand": "Thorne",
-    "tagline": "D3 with MK-7 K2: bone, immune, cardiovascular support",
+    "tagline": "Useful for some groups, not everyone",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Cardiovascular",
       "Inflammation"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$24.99",
-    "badge": "Best Pick",
-    "summary": "D3 paired with MK-7 K2 ensures calcium goes to bones not arteries. Thorne's 1000 IU D3 + 200mcg K2 combination is the gold standard for supplementation.",
+    "evidenceLevel": "Moderate",
+    "summary": "A 2024 guideline suggests against extra vitamin D for healthy adults under 75. K2 evidence is thin, and vitamin K interacts with warfarin.",
     "keyBenefits": [
-      "D3 + MK-7 K2 combination",
-      "Ensures proper calcium direction",
-      "NSF Certified",
-      "Optimal absorption with fat"
+      "Suggested over 75 and in pregnancy"
     ],
-    "bestFor": "Correcting vitamin D deficiency (>40% of adults) safely",
+    "bestFor": "Groups named in the guideline",
     "affiliateUrl": "/go/thorne-d3k2",
     "dosage": "2,000–5,000 IU D3 daily",
-    "timing": "Morning with a fatty meal"
+    "timing": "Morning with a fatty meal",
+    "reviewSlug": "supplements/best-vitamin-d3-k2",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "coq10-ubiquinol",
     "name": "Ubiquinol CoQ10",
     "brand": "Jarrow Formulas",
-    "tagline": "Ubiquinol form: superior absorption for mitochondrial energy",
+    "tagline": "Best evidence is in heart failure",
     "category": "Mitochondrial Support",
     "goals": [
       "Energy",
@@ -681,25 +584,22 @@
       "Longevity"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$42.99",
-    "badge": "Best Pick",
-    "summary": "Ubiquinol is the active, reduced form of CoQ10 with superior bioavailability, especially important over age 40 when conversion from ubiquinone declines.",
+    "summary": "One heart failure trial found fewer major events. Trials on statin muscle pain disagree. No benefit shown in healthy people.",
     "keyBenefits": [
-      "Ubiquinol form (better absorbed)",
-      "Essential for statin users",
-      "Declines with age: supplementation restores",
-      "Lipid-soluble antioxidant"
+      "Studied alongside heart failure care"
     ],
-    "bestFor": "People over 40, statin users, and those optimising mitochondrial function",
+    "bestFor": "Heart failure patients, with their doctor",
     "affiliateUrl": "/go/jarrow-ubiquinol",
     "dosage": "100–300mg/day",
-    "timing": "With a fatty meal"
+    "timing": "With a fatty meal",
+    "reviewSlug": "supplements/best-coq10-ubiquinol",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "ashwagandha-ksm66",
     "name": "KSM-66 Ashwagandha",
     "brand": "Ixoreal / KSM-66",
-    "tagline": "Most studied ashwagandha extract: 67 clinical trials",
+    "tagline": "Lower stress scores in short trials",
     "category": "Adaptogens",
     "goals": [
       "Sleep",
@@ -708,25 +608,23 @@
       "Energy"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$22.99",
-    "badge": "Best Pick",
-    "summary": "KSM-66 is the most clinically studied ashwagandha extract. 67 peer-reviewed studies demonstrate cortisol reduction, sleep improvement, and testosterone support.",
+    "summary": "Pooled trials found less anxiety and stress, but results varied widely and safety data are limited. Ask first if you have thyroid, liver or autoimmune conditions.",
     "keyBenefits": [
-      "67 clinical trials (most studied)",
-      "Reduces cortisol up to 30%",
-      "Improves sleep onset and quality",
-      "Testosterone + strength support"
+      "Lower stress scores",
+      "Slightly better sleep"
     ],
-    "bestFor": "Stress management, sleep improvement, and cortisol reduction",
+    "bestFor": "Short-term stress",
     "affiliateUrl": "/go/ksm66-ashwagandha",
     "dosage": "300–600mg KSM-66",
-    "timing": "Evening (or split AM/PM)"
+    "timing": "Evening (or split AM/PM)",
+    "reviewSlug": "supplements/best-ashwagandha-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "berberine-hcl",
     "name": "Berberine HCl",
     "brand": "Thorne",
-    "tagline": "Nature's metformin: AMPK activator with cardiovascular benefits",
+    "tagline": "Lowers blood sugar in type 2 diabetes",
     "category": "Mitochondrial Support",
     "goals": [
       "Longevity",
@@ -734,174 +632,152 @@
       "Metabolic Health"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$35.99",
-    "badge": "Best Pick",
-    "summary": "Berberine activates AMPK (the same pathway as metformin), improving insulin sensitivity and cardiovascular markers. Multiple RCTs show meaningful glycaemic and lipid benefits.",
+    "summary": "46 trials found lower HbA1c, all in people with type 2 diabetes. It can interact with medicines and upset the stomach.",
     "keyBenefits": [
-      "AMPK activator",
-      "Improves insulin sensitivity",
-      "Lowers LDL and triglycerides",
-      "Multiple RCTs in humans"
+      "Lower HbA1c in diabetes"
     ],
-    "bestFor": "Metabolic health, blood glucose management, and longevity signalling",
+    "bestFor": "Only with a doctor's input",
     "affiliateUrl": "/go/thorne-berberine",
     "dosage": "500mg 2–3x/day with meals",
-    "timing": "With meals"
+    "timing": "With meals",
+    "reviewSlug": "supplements/best-berberine-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "curcumin-meriva",
     "name": "Meriva-SF Curcumin Phytosome",
     "brand": "Thorne",
-    "tagline": "Phytosome delivery: up to 29x better absorption than standard curcumin",
-    "category": "Antioxidants & Senolytics",
-    "goals": [
-      "Longevity",
-      "Inflammation"
-    ],
-    "evidenceLevel": "Strong",
-    "price": "$54.00",
-    "badge": "Best Pick",
-    "summary": "A meta-analysis of nearly 6,000 participants found curcumin significantly reduces CRP, IL-6, and TNF-α. The catch is bioavailability, standard turmeric is barely absorbed. Meriva phytosome technology solves this, delivering up to 29x more curcumin into circulation than unformulated powder.",
-    "keyBenefits": [
-      "Reduces CRP, IL-6, TNF-α (meta-analysis, n=5,870)",
-      "Phytosome tech: clinically validated absorption boost",
-      "No piperine required for bioavailability",
-      "NSF Certified for Sport"
-    ],
-    "bestFor": "Systemic inflammation reduction: pairs well with omega-3s",
-    "affiliateUrl": "/go/thorne-meriva-curcumin",
-    "dosage": "500–1,000mg/day (Meriva-equivalent)",
-    "timing": "With a meal containing fat"
-  },
-  {
-    "id": "ndga",
-    "name": "NDGA (Nordihydroguaiaretic Acid)",
-    "brand": "Double Wood",
-    "tagline": "One of only a handful of compounds with replicated ITP mouse lifespan extension",
+    "tagline": "May ease arthritis symptoms",
     "category": "Antioxidants & Senolytics",
     "goals": [
       "Longevity",
       "Inflammation"
     ],
     "evidenceLevel": "Emerging",
-    "price": "$28.99",
-    "summary": "Extracted from the creosote bush, NDGA extended median lifespan in male mice in the NIA Interventions Testing Program, the gold-standard multi-site mouse longevity study. Bryan Johnson added 50mg/day to his Blueprint stack in 2026 on the strength of this animal data. Human evidence is essentially nonexistent.",
+    "summary": "A review of 29 arthritis trials found possible symptom relief, but trial quality was low. No longevity evidence.",
     "keyBenefits": [
-      "Replicated lifespan extension in ITP mouse studies",
-      "Potent lipoxygenase inhibitor (anti-inflammatory)",
-      "Antioxidant via free radical scavenging",
-      "Added to Bryan Johnson's 2026 Blueprint stack"
+      "Possible arthritis relief"
     ],
-    "bestFor": "Experimental longevity stackers comfortable acting on strong animal, but no human, data",
+    "bestFor": "Arthritis symptoms, with a doctor",
+    "affiliateUrl": "/go/thorne-meriva-curcumin",
+    "dosage": "500–1,000mg/day (Meriva-equivalent)",
+    "timing": "With a meal containing fat",
+    "reviewSlug": "supplements/curcumin-longevity-guide",
+    "reviewLabel": "Read the evidence"
+  },
+  {
+    "id": "ndga",
+    "name": "NDGA (Nordihydroguaiaretic Acid)",
+    "brand": "Double Wood",
+    "tagline": "Longer life in male mice only",
+    "category": "Antioxidants & Senolytics",
+    "goals": [
+      "Longevity",
+      "Inflammation"
+    ],
+    "evidenceLevel": "Weak",
+    "summary": "Raised median lifespan 8% to 10% in male mice and did nothing for females. We found no human longevity trial, and we do not recommend it.",
+    "keyBenefits": [
+      "Mouse data only"
+    ],
+    "bestFor": "Nobody, on current evidence",
     "affiliateUrl": "/go/ndga",
     "dosage": "50mg/day (Bryan Johnson's dose)",
-    "timing": "With food"
+    "timing": "With food",
+    "reviewSlug": "supplements/lithium-orotate-ndga-2026",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "fisetin",
     "name": "Fisetin",
     "brand": "Life Extension",
-    "tagline": "Potent senolytic: clears zombie cells, a plant senolytic studied in preclinical work",
+    "tagline": "Sold as a senolytic, unproven",
     "category": "Antioxidants & Senolytics",
     "goals": [
       "Longevity",
       "Cognitive",
       "Inflammation"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$22.99",
-    "badge": "Best Pick",
-    "summary": "Fisetin is a flavonoid found in strawberries with senolytic activity reported in preclinical studies. David Sinclair uses 500mg daily after dropping quercetin in 2023.",
+    "evidenceLevel": "Weak",
+    "summary": "No completed trial shows it clears senescent cells in healthy people. It did not extend lifespan in the US mouse programme.",
     "keyBenefits": [
-      "Strongest plant senolytic in animal studies",
-      "Blood-brain barrier penetrant: neuroprotective",
-      "David Sinclair's preferred senolytic",
-      "Autophagy activation",
-      "Anti-inflammatory"
+      "Human trials running"
     ],
-    "bestFor": "Longevity-focused individuals targeting senescent cell clearance",
+    "bestFor": "Waiting for trial results",
     "affiliateUrl": "/go/fisetin-lifeext",
     "dosage": "100–500mg/day or pulsed 1g for 2 days monthly",
-    "timing": "With a fatty meal"
+    "timing": "With a fatty meal",
+    "reviewSlug": "supplements/quercetin-fisetin-senolytics",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "quercetin",
     "name": "Quercetin",
     "brand": "Thorne",
-    "tagline": "Senolytic flavonoid: often stacked with dasatinib for zombie cell clearance",
+    "tagline": "Tested with a cancer drug, not alone",
     "category": "Antioxidants & Senolytics",
     "goals": [
       "Longevity",
       "Inflammation",
       "Cardiovascular"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$28.99",
-    "summary": "Quercetin was a key part of Sinclair's stack until 2023 (dropped over SIRT6 concern). Still widely used as a senolytic, typically pulsed, not daily.",
+    "evidenceLevel": "Weak",
+    "summary": "Human senolytic trials paired quercetin with dasatinib in ill patients. Over-the-counter quercetin alone is unproven.",
     "keyBenefits": [
-      "Senolytic activity (pulsed protocol)",
-      "Anti-inflammatory via NF-κB",
-      "Cardiovascular protection",
-      "Quercetin + Dasatinib combo most studied"
+      "Small pilot studies only"
     ],
-    "bestFor": "Pulsed senolytic protocols (2 days on, 2 weeks off)",
+    "bestFor": "Waiting for trial results",
     "affiliateUrl": "/go/thorne-quercetin",
     "dosage": "500–1000mg pulsed (2 days on, 2 weeks off)",
     "timing": "With food during pulse days",
     "stacksWith": [
       "fisetin"
-    ]
+    ],
+    "reviewSlug": "supplements/quercetin-fisetin-senolytics",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "resveratrol",
     "name": "Trans-Resveratrol",
     "brand": "Thorne",
-    "tagline": "Sirtuin activator: David Sinclair's signature longevity compound",
+    "tagline": "Famous claim, poor follow-up",
     "category": "Antioxidants & Senolytics",
     "goals": [
       "Longevity",
       "Cardiovascular",
       "Inflammation"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$35.99",
-    "summary": "Resveratrol activates SIRT1 and is central to Sinclair's longevity strategy. Human data is more mixed than animal studies, but mechanistic plausibility and Sinclair's personal use keep it popular.",
+    "evidenceLevel": "Weak",
+    "summary": "Not shown to extend human life, and it failed twice in the US mouse lifespan programme. Better glucose control was seen only in people with diabetes.",
     "keyBenefits": [
-      "SIRT1 activator",
-      "Anti-inflammatory via NF-κB",
-      "Cardiovascular protection",
-      "Synergistic with NMN"
+      "Some glucose data in diabetes"
     ],
-    "bestFor": "Sirtuin activation as part of a NAD+ + resveratrol protocol",
+    "bestFor": "Few people, on current evidence",
     "affiliateUrl": "/go/thorne-resveratrol",
     "dosage": "500mg–1g/day",
     "timing": "Morning with olive oil or yoghurt (fat required)",
     "stacksWith": [
       "nmn",
       "tmg"
-    ]
+    ],
+    "reviewSlug": "supplements/best-resveratrol-pterostilbene",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "reishi-mushroom",
     "name": "Reishi Mushroom Extract",
     "brand": "Real Mushrooms",
-    "tagline": "GABA-like calming adaptogen with immune-modulating beta-glucans",
+    "tagline": "Mushroom extract",
     "category": "Adaptogens",
     "goals": [
       "Recovery",
       "Sleep",
       "Longevity"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$34.99",
-    "summary": "Reishi (Ganoderma lucidum) has GABA-like calming activity and immune-modulating beta-glucans, with a long history of traditional use and a growing base of modern clinical interest. Its sedating profile makes it a common evening pairing with sleep-focused stacks.",
-    "keyBenefits": [
-      "GABA-like calming activity",
-      "Beta-glucan immune modulation",
-      "Traditional use for sleep and stress",
-      "Well tolerated at typical doses"
-    ],
-    "bestFor": "Evening stress wind-down, immune support",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/real-mushrooms-reishi",
     "dosage": "1–2g dried or 300–500mg extract/day",
     "timing": "Evening: can be sedating"
@@ -910,23 +786,17 @@
     "id": "cordyceps",
     "name": "Cordyceps Militaris Extract",
     "brand": "Real Mushrooms",
-    "tagline": "Stamina and energy-focused adaptogenic mushroom",
+    "tagline": "Mushroom extract",
     "category": "Adaptogens",
     "goals": [
       "Energy",
       "Cardiovascular",
       "Recovery"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$32.99",
-    "summary": "Cordyceps is studied primarily for exercise performance and energy; some evidence points to improved oxygen utilization (VO2 max) and reduced perceived exertion during endurance activity, plus cortisol-buffering effects during prolonged stress.",
-    "keyBenefits": [
-      "Studied for VO2 max and exercise capacity",
-      "Cortisol buffering during endurance efforts",
-      "Stimulating: not sedating",
-      "Traditional energy tonic"
-    ],
-    "bestFor": "Pre-exercise energy and endurance stamina",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/real-mushrooms-cordyceps",
     "dosage": "500–1,000mg/day",
     "timing": "Morning, pre-exercise: avoid near bedtime (stimulating)"
@@ -935,23 +805,17 @@
     "id": "rhodiola-rosea",
     "name": "Rhodiola Rosea",
     "brand": "Gaia Herbs",
-    "tagline": "Evidence-backed adaptogen for stress, fatigue, and cognitive performance",
+    "tagline": "Herbal extract",
     "category": "Adaptogens",
     "goals": [
       "Energy",
       "Cognitive",
       "Recovery"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$24.99",
-    "summary": "Rhodiola rosea reduces mental fatigue and improves cognitive performance under stress. SHR-5 extract has the most clinical data. Bryan Johnson includes Rhodiola in his morning stack.",
-    "keyBenefits": [
-      "Reduces mental fatigue (multiple RCTs)",
-      "Improves focus under stress",
-      "Adaptogenic: bidirectional stress response",
-      "Bryan Johnson includes in Blueprint"
-    ],
-    "bestFor": "Mental performance, stress resilience, and fatigue reduction",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/gaia-rhodiola",
     "dosage": "200–600mg SHR-5 extract",
     "timing": "Morning (may disrupt sleep if taken late)",
@@ -964,7 +828,7 @@
     "id": "lions-mane",
     "name": "Lion's Mane Mushroom",
     "brand": "Host Defense",
-    "tagline": "NGF stimulator: the only mushroom with clinical cognitive data",
+    "tagline": "Five small trials on thinking",
     "category": "Adaptogens",
     "goals": [
       "Cognitive",
@@ -972,39 +836,31 @@
       "Recovery"
     ],
     "evidenceLevel": "Emerging",
-    "price": "$29.99",
-    "summary": "Lion's Mane stimulates Nerve Growth Factor (NGF) synthesis, promoting neuroplasticity, myelination, and cognitive function. 3 human RCTs show significant cognitive improvement in older adults.",
+    "summary": "A 2025 review found five randomised trials with small cognitive effects. Nothing shows it prevents dementia.",
     "keyBenefits": [
-      "Stimulates NGF and BDNF",
-      "3 human RCTs in cognitive impairment",
-      "Promotes myelination",
-      "Neuroprotective",
-      "Safe long-term use data"
+      "Small cognitive effects"
     ],
-    "bestFor": "Cognitive longevity and neuroplasticity support",
+    "bestFor": "People who accept thin evidence",
     "affiliateUrl": "/go/hostdefense-lionsmane",
     "dosage": "500–1000mg extract (30% beta-glucans)",
-    "timing": "Morning with food"
+    "timing": "Morning with food",
+    "reviewSlug": "supplements/lions-mane-mushroom",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "chromium-picolinate",
     "name": "Chromium Picolinate",
     "brand": "NOW Foods",
-    "tagline": "Trace mineral supporting insulin sensitivity",
+    "tagline": "Trace mineral",
     "category": "Vitamins & Minerals",
     "goals": [
       "Metabolic Health",
       "Longevity"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$9.99",
-    "summary": "Chromium is a trace mineral involved in insulin receptor sensitization. Evidence for glucose control benefit is strongest in people with existing insulin resistance or type 2 diabetes, more modest in metabolically healthy individuals.",
-    "keyBenefits": [
-      "Supports insulin receptor sensitivity",
-      "Inexpensive",
-      "Often stacked with berberine and cinnamon for glucose control"
-    ],
-    "bestFor": "Morning glucose-control stacking, particularly for those with insulin resistance",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-chromium",
     "dosage": "200mcg",
     "timing": "With breakfast"
@@ -1013,20 +869,15 @@
     "id": "ceylon-cinnamon",
     "name": "Ceylon Cinnamon Extract",
     "brand": "NOW Foods",
-    "tagline": "The \"true cinnamon\" species used in most glucose-control research",
+    "tagline": "Spice extract",
     "category": "Vitamins & Minerals",
     "goals": [
       "Metabolic Health"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$14.99",
-    "summary": "Ceylon cinnamon (distinct from the cheaper, coumarin-heavier Cassia cinnamon sold as grocery-store spice) has modest evidence for supporting healthy post-meal glucose response. Ceylon has meaningfully lower coumarin content, relevant for anyone using it at supplement-level daily doses rather than as an occasional spice.",
-    "keyBenefits": [
-      "Lower coumarin than Cassia cinnamon: safer for daily supplemental use",
-      "Modest evidence for post-meal glucose support",
-      "Commonly stacked with berberine and chromium"
-    ],
-    "bestFor": "Morning glucose-control stacking",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-cinnamon",
     "dosage": "1g",
     "timing": "With breakfast"
@@ -1035,47 +886,37 @@
     "id": "vitamin-e-mixed-tocopherols",
     "name": "Vitamin E (Mixed Tocopherols)",
     "brand": "Thorne",
-    "tagline": "Fat-soluble antioxidant that regenerates alongside vitamin C and ALA",
+    "tagline": "Vitamin E",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Inflammation"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$26.00",
-    "summary": "Vitamin E is a fat-soluble antioxidant working in lipid membranes, part of the same regenerative antioxidant network as vitamin C, glutathione, and alpha-lipoic acid. Mixed tocopherol formulations (rather than isolated alpha-tocopherol) better reflect the natural balance found in food and avoid the imbalance concerns raised by some high-dose alpha-tocopherol-only trials.",
-    "keyBenefits": [
-      "Fat-soluble antioxidant network member",
-      "Mixed tocopherol form avoids isolated alpha-tocopherol concerns",
-      "Best absorbed with dietary fat"
-    ],
-    "bestFor": "Fat-soluble nutrient stacking alongside omega-3s and vitamin D3+K2",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/thorne-vitamin-e",
     "dosage": "200IU mixed tocopherols",
-    "timing": "With a fat-containing meal"
+    "timing": "With a fat-containing meal",
+    "reviewSlug": "supplements/longevity-supplements-that-dont-work",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "vitamin-c",
     "name": "Vitamin C (Liposomal)",
     "brand": "LivOn Labs",
-    "tagline": "Most bioavailable vitamin C: liposomal delivery for superior absorption",
+    "tagline": "Vitamin C",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Inflammation",
       "Cardiovascular"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$39.99",
-    "summary": "Liposomal vitamin C achieves plasma levels comparable to IV administration. Strong evidence for collagen synthesis, immune function, and as a cofactor for carnitine and neurotransmitter biosynthesis.",
-    "keyBenefits": [
-      "Liposomal = 5-10x higher plasma levels",
-      "Collagen synthesis cofactor",
-      "Immune modulation",
-      "Antioxidant regeneration (recycles vitamin E)",
-      "Endothelial function support"
-    ],
-    "bestFor": "High-dose vitamin C without GI side effects of standard oral forms",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/livon-vitamin-c",
     "dosage": "1–4g/day in divided doses",
     "timing": "Morning and afternoon"
@@ -1084,25 +925,17 @@
     "id": "zinc-picolinate",
     "name": "Zinc Picolinate",
     "brand": "Thorne",
-    "tagline": "Best-absorbed zinc: immune, testosterone, and protein synthesis",
+    "tagline": "Zinc",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Energy",
       "Recovery"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$18.99",
-    "badge": "Best Pick",
-    "summary": "Zinc picolinate has the highest absorption rate of all zinc forms. Zinc deficiency (common in athletes and the elderly) directly suppresses testosterone and immune function. Several longevity-focused physicians include zinc in their stacks.",
-    "keyBenefits": [
-      "Highest absorption form (picolinate chelate)",
-      "Testosterone synthesis cofactor",
-      "Immune function essential",
-      "DNA synthesis and repair",
-      "Taste and smell receptor function"
-    ],
-    "bestFor": "Athletes, elderly, and anyone with high zinc losses through sweat",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/thorne-zinc",
     "dosage": "15–30mg elemental zinc",
     "timing": "Evening with food (zinc can cause nausea on empty stomach)"
@@ -1111,24 +944,17 @@
     "id": "nac",
     "name": "N-Acetyl Cysteine (NAC)",
     "brand": "Jarrow Formulas",
-    "tagline": "Glutathione precursor: master antioxidant replenishment",
+    "tagline": "N-acetylcysteine",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Inflammation",
       "Cognitive"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$21.99",
-    "summary": "NAC is the rate-limiting precursor to glutathione: the body's master antioxidant. Reduces oxidative stress, supports liver detoxification, and has mucolytic properties. Widely used in clinical medicine.",
-    "keyBenefits": [
-      "Glutathione precursor",
-      "Liver protection and detoxification",
-      "Mucolytic (respiratory health)",
-      "OCD/compulsive behaviour data",
-      "Reduces oxidative stress markers"
-    ],
-    "bestFor": "Glutathione restoration, liver support, and oxidative stress reduction",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/jarrow-nac",
     "dosage": "600–1800mg/day in divided doses",
     "timing": "Away from meals (better absorption)"
@@ -1137,24 +963,17 @@
     "id": "tmg",
     "name": "TMG (Trimethylglycine)",
     "brand": "Jarrow Formulas",
-    "tagline": "Essential methyl donor when stacking NMN or NR",
+    "tagline": "Methyl donor, often sold with NMN",
     "category": "Vitamins & Minerals",
     "goals": [
       "Longevity",
       "Cardiovascular",
       "Energy"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$19.99",
-    "summary": "TMG is a methyl donor that counteracts the methylation depletion caused by NMN and NR supplementation. Lowers homocysteine and is increasingly recommended as a stack partner for NAD+ precursors.",
-    "keyBenefits": [
-      "Counteracts NMN-induced methylation depletion",
-      "Lowers homocysteine",
-      "Osmolyte: cell volume regulation",
-      "Liver protection",
-      "Athletic performance (betaine)"
-    ],
-    "bestFor": "Anyone taking NMN or NR: methylation support is essential",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/jarrow-tmg",
     "dosage": "500mg–3g/day",
     "timing": "Morning with NMN/NR",
@@ -1167,23 +986,17 @@
     "id": "acetyl-l-carnitine",
     "name": "Acetyl-L-Carnitine (ALCAR)",
     "brand": "NOW Foods",
-    "tagline": "Mitochondrial fatty-acid transporter with cognitive and metabolic evidence",
+    "tagline": "Amino acid derivative",
     "category": "Mitochondrial Support",
     "goals": [
       "Energy",
       "Cognitive",
       "Metabolic Health"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$22.99",
-    "summary": "ALCAR shuttles fatty acids into mitochondria for beta-oxidation (energy production) and crosses the blood-brain barrier, giving it a dual metabolic and cognitive evidence base. Often stacked with alpha-lipoic acid and PQQ for a \"metabolic flexibility\" combination targeting fat oxidation during fasted training.",
-    "keyBenefits": [
-      "Shuttles fatty acids into mitochondria for energy production",
-      "Crosses blood-brain barrier",
-      "Commonly stacked with R-ALA and PQQ",
-      "Some evidence for age-related cognitive decline support"
-    ],
-    "bestFor": "Metabolic flexibility stacking, pre-fasted-cardio energy support",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-alcar",
     "dosage": "1–2g",
     "timing": "Morning or pre-exercise",
@@ -1196,49 +1009,42 @@
     "id": "urolithin-a-mitopure",
     "name": "Mitopure Urolithin A",
     "brand": "Timeline Nutrition",
-    "tagline": "The exact formulation used in 4 published human RCTs on mitophagy",
+    "tagline": "Small trials, all paid for by the maker",
     "category": "Mitochondrial Support",
     "goals": [
       "Longevity",
       "Energy",
       "Strength & Muscle"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$50–110/month",
-    "badge": "Editor's Choice",
-    "summary": "Urolithin A triggers mitophagy: clearing damaged mitochondria so they can be replaced. Four separate human RCTs (Nature Metabolism, Cell Reports Medicine, JAMA Network Open, Nature Aging) using this exact formulation showed improved muscle strength, endurance, and immune cell function.",
+    "evidenceLevel": "Emerging",
+    "summary": "Two trials missed their main outcomes. A 650-person study on thinking is under way.",
     "keyBenefits": [
-      "4 published human RCTs on this exact formulation",
-      "Improved muscle strength and endurance (biopsy-verified)",
-      "Nature Aging 2025: improved immune cell metabolism",
-      "No dietary source reliably produces it: most people's gut bacteria can't make enough"
+      "Tested in people",
+      "Larger trial running"
     ],
-    "bestFor": "Adults 40+ targeting mitochondrial quality and muscle-related aging",
+    "bestFor": "Waiting for independent trials",
     "affiliateUrl": "/go/mitopure-timeline",
     "dosage": "500–1,000mg/day",
-    "timing": "With food"
+    "timing": "With food",
+    "price": "$198 a month at trial dose (Sept 2026)",
+    "reviewSlug": "supplements/urolithin-a-mitopure-guide",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "pqq",
     "name": "PQQ (Pyrroloquinoline Quinone)",
     "brand": "Jarrow Formulas",
-    "tagline": "Mitochondrial biogenesis: the only compound that grows new mitochondria",
+    "tagline": "Pyrroloquinoline quinone",
     "category": "Mitochondrial Support",
     "goals": [
       "Energy",
       "Cognitive",
       "Longevity"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$26.99",
-    "summary": "PQQ is unique in that it stimulates mitochondrial biogenesis, the growth of new mitochondria. Most supplements support existing mitochondria; PQQ may actually increase their number.",
-    "keyBenefits": [
-      "Stimulates mitochondrial biogenesis (PGC-1alpha)",
-      "Neuroprotective",
-      "Improves energy and cognitive function",
-      "Synergistic with CoQ10"
-    ],
-    "bestFor": "Mitochondrial biogenesis stacked with CoQ10",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/jarrow-pqq",
     "dosage": "10–20mg/day",
     "timing": "Morning with food",
@@ -1250,7 +1056,7 @@
     "id": "alpha-lipoic-acid",
     "name": "R-Alpha Lipoic Acid",
     "brand": "Jarrow Formulas",
-    "tagline": "Universal antioxidant: regenerates vitamin C, E and glutathione",
+    "tagline": "Evidence in diabetic nerve pain only",
     "category": "Mitochondrial Support",
     "goals": [
       "Longevity",
@@ -1258,29 +1064,26 @@
       "Metabolic Health"
     ],
     "evidenceLevel": "Moderate",
-    "price": "$24.99",
-    "summary": "R-ALA is the biologically active form of alpha-lipoic acid. It regenerates other antioxidants (vitamin C, E, glutathione), improves insulin sensitivity, and is part of David Sinclair's daily stack.",
+    "summary": "Pooled trials found better symptom scores in diabetic nerve damage. It can affect blood sugar.",
     "keyBenefits": [
-      "Regenerates vitamin C, E, CoQ10 and glutathione",
-      "Improves insulin sensitivity",
-      "Crosses blood-brain barrier",
-      "Chelates heavy metals",
-      "David Sinclair's stack"
+      "Symptom relief in diabetic neuropathy"
     ],
-    "bestFor": "Antioxidant network support and glucose metabolism",
+    "bestFor": "Diabetic neuropathy, with a doctor",
     "affiliateUrl": "/go/jarrow-rala",
     "dosage": "100–300mg R-ALA (not racemic)",
     "timing": "With meals",
     "stacksWith": [
       "coq10-ubiquinol",
       "nac"
-    ]
+    ],
+    "reviewSlug": "supplements/alpha-lipoic-acid",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "taurine",
     "name": "Taurine",
     "brand": "NOW Foods",
-    "tagline": "Taurine deficiency linked to aging: may be the longevity molecule of 2023",
+    "tagline": "Lowers some blood markers",
     "category": "Mitochondrial Support",
     "goals": [
       "Longevity",
@@ -1288,172 +1091,143 @@
       "Energy"
     ],
     "evidenceLevel": "Emerging",
-    "price": "$14.99",
-    "badge": "Best Pick",
-    "summary": "A 2023 Science paper showed taurine deficiency drives aging across multiple species, and supplementation extended lifespan in mice by 10-12%. One of the most discussed longevity papers of the decade.",
+    "summary": "34 trials found lower glucose and triglycerides. The anti-ageing headline came from animals, and its key claim was challenged in 2025.",
     "keyBenefits": [
-      "2023 Science paper: taurine deficiency drives aging",
-      "Lifespan extension in multiple animal models",
-      "Cardiovascular protection",
-      "Mitochondrial function",
-      "Very safe: high natural occurrence"
+      "Lower glucose and triglycerides"
     ],
-    "bestFor": "Longevity optimisation based on emerging taurine-aging research",
+    "bestFor": "People tracking metabolic markers",
     "affiliateUrl": "/go/now-taurine",
     "dosage": "1–3g/day",
-    "timing": "Morning or pre-workout"
+    "timing": "Morning or pre-workout",
+    "reviewSlug": "supplements/best-taurine-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "spermidine",
     "name": "Spermidine",
     "brand": "Primeadine",
-    "tagline": "Autophagy inducer from wheat germ: cellular self-cleaning activation",
+    "tagline": "Missed its main trial goal",
     "category": "Mitochondrial Support",
     "goals": [
       "Longevity",
       "Cognitive",
       "Cardiovascular"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$59.99",
-    "summary": "Spermidine induces autophagy: the cellular self-cleaning process that declines with age. David Sinclair and multiple longevity researchers now include it. Human RCTs show cognitive protection and cardiovascular benefits.",
+    "evidenceLevel": "Weak",
+    "summary": "In a 12-month trial of 100 older adults, memory did not improve. Higher intake from food went with longer life in one cohort.",
     "keyBenefits": [
-      "Potent autophagy inducer",
-      "Cognitive protection in human RCTs",
-      "Cardiovascular data emerging",
-      "David Sinclair's stack",
-      "Natural: found in aged cheese and wheat germ"
+      "Found in wheat germ and beans"
     ],
-    "bestFor": "Autophagy activation and longevity: especially combined with intermittent fasting",
+    "bestFor": "Getting it from food",
     "affiliateUrl": "/go/primeadine-spermidine",
     "dosage": "1–2mg/day",
-    "timing": "Morning away from food"
+    "timing": "Morning away from food",
+    "reviewSlug": "supplements/spermidine-longevity",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "nordic-naturals-omega3",
     "name": "Ultimate Omega",
     "brand": "Nordic Naturals",
-    "tagline": "Triglyceride form omega-3: best absorbed, no fishy taste",
+    "tagline": "Fish oil in triglyceride form",
     "category": "Omega Fatty Acids",
     "goals": [
       "Cardiovascular",
       "Inflammation",
       "Cognitive"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$52.99",
-    "badge": "Runner-Up",
-    "summary": "Nordic Naturals Ultimate Omega uses the triglyceride form of omega-3, the natural form found in fish, with superior absorption vs ethyl ester form. No fishy aftertaste.",
+    "evidenceLevel": "Moderate",
+    "summary": "The same evidence applies to all fish oils: no clear cut in heart events from over-the-counter products in a large trial.",
     "keyBenefits": [
-      "Triglyceride form = best absorption",
-      "No fishy aftertaste",
-      "Brand states third-party testing",
-      "1280mg EPA+DHA per serving",
-      "Friend of the Sea certified"
+      "Lowers triglycerides at high doses"
     ],
-    "bestFor": "Those who want the best-absorbed form of omega-3 and cannot tolerate fishy taste",
+    "bestFor": "People who eat little fish",
     "affiliateUrl": "/go/nordic-omega3",
     "dosage": "2–4g EPA+DHA daily",
-    "timing": "With meals"
+    "timing": "With meals",
+    "reviewSlug": "supplements/best-omega-3-fish-oil",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "ca-akg",
     "name": "Ca-AKG (Calcium Alpha-Ketoglutarate)",
     "brand": "Life Extension",
-    "tagline": "TCA cycle intermediate: extended biological age reversal data",
+    "tagline": "No lifespan gain in the main mouse tests",
     "category": "NAD+ Precursors",
     "goals": [
       "Longevity",
       "Energy"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$29.99",
-    "summary": "Ca-AKG is a TCA cycle intermediate that declined with age. A 2021 Cell Metabolism paper showed it extended healthspan in mice by 18% and reversed biological age markers. Included in Bryan Johnson's Blueprint stack.",
+    "evidenceLevel": "Weak",
+    "summary": "AKG did not extend lifespan in two rounds of the US mouse programme. A human trial on blood flow is listed.",
     "keyBenefits": [
-      "2021 Cell Metabolism study: 18% healthspan extension in mice",
-      "TCA cycle substrate",
-      "Bryan Johnson's Blueprint includes it",
-      "Biological age marker improvement",
-      "Epigenetic clock reversal in human pilot data"
+      "Human trial listed"
     ],
-    "bestFor": "Advanced longevity stack: for those wanting to target the TCA cycle",
+    "bestFor": "Waiting for trial results",
     "affiliateUrl": "/go/lifeext-caakg",
     "dosage": "1–2g/day",
-    "timing": "Morning"
+    "timing": "Morning",
+    "reviewSlug": "supplements/itp-mouse-lifespan-results",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "function-health",
     "name": "Function Health",
     "brand": "Function",
-    "tagline": "160+ biomarkers: the most comprehensive DTC blood panel",
+    "tagline": "Yearly blood-test membership",
     "category": "Blood & Diagnostics",
     "goals": [
       "Longevity",
       "Cardiovascular",
       "Metabolic Health"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$499/year",
-    "badge": "Best Pick",
-    "summary": "Function Health offers 160+ biomarkers including ApoB, Lp(a), fasting insulin, homocysteine, and TMAO, more than most concierge practices. Co-founded by Dr. Mark Hyman.",
+    "evidenceLevel": "Weak",
+    "summary": "160+ tests with two draws a year. No trial shows that broad panels improve health in healthy adults.",
     "keyBenefits": [
-      "160+ biomarkers",
-      "Includes ApoB, Lp(a), fasting insulin",
-      "Physician-reviewed results",
-      "Year-over-year trending",
-      "2 panels per year included"
+      "160+ tests",
+      "Two draws a year"
     ],
-    "bestFor": "Comprehensive annual health baseline and longevity tracking",
+    "bestFor": "People who want one yearly panel",
     "affiliateUrl": "/go/function-health",
-    "reviewSlug": "diagnostics/best-at-home-blood-tests-2024",
-    "reviewLabel": "Read Full Blood Test Review"
+    "price": "$365 a year (Sept 2026)",
+    "reviewSlug": "diagnostics/function-health-vs-superpower",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "insidetracker",
     "name": "InsideTracker Ultimate",
     "brand": "InsideTracker",
-    "tagline": "Athlete-optimised blood + DNA testing with food recommendations",
+    "tagline": "Blood tests with lifestyle suggestions",
     "category": "Blood & Diagnostics",
     "goals": [
       "Longevity",
       "Cardiovascular",
       "Strength & Muscle"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$299–699",
-    "badge": "Runner-Up",
-    "summary": "InsideTracker optimises for athletic performance and longevity. Strong mobile app with personalised food and supplement recommendations based on your bloodwork and DNA.",
+    "evidenceLevel": "Weak",
+    "summary": "Check the current plan and price on its site. As with other broad panels, no trial shows better health outcomes in healthy adults.",
     "keyBenefits": [
-      "Athlete-optimised biomarkers",
-      "DNA + blood combination available",
-      "Personalised food recommendations",
-      "Optimal zones not just normal ranges"
+      "Blood markers with advice"
     ],
-    "bestFor": "Athletes wanting bloodwork integrated with performance optimisation",
+    "bestFor": "People who like app-based feedback",
     "affiliateUrl": "/go/insidetracker",
     "reviewSlug": "diagnostics/best-at-home-blood-tests-2024",
-    "reviewLabel": "Read Full Blood Test Review"
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "l-theanine",
     "name": "L-Theanine",
     "brand": "NOW Foods",
-    "tagline": "Green tea amino acid that promotes calm without sedation",
+    "tagline": "Amino acid found in tea",
     "category": "Sleep Aids",
     "goals": [
       "Sleep",
       "Cognitive"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$14.99",
-    "summary": "L-theanine promotes alpha brain wave activity associated with relaxed alertness, working through GABA and glutamate modulation. Well studied for reducing pre-sleep mental chatter without causing drowsiness on its own, commonly stacked with magnesium in evening wind-down routines.",
-    "keyBenefits": [
-      "Promotes alpha wave relaxation",
-      "No next-day grogginess",
-      "Well-tolerated, minimal side effects",
-      "Stacks well with magnesium glycinate"
-    ],
-    "bestFor": "Racing thoughts at bedtime, evening wind-down stacking",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-l-theanine",
     "dosage": "100–200mg",
     "timing": "Evening, 1–2 hours before bed"
@@ -1462,20 +1236,15 @@
     "id": "apigenin",
     "name": "Apigenin (Chamomile Extract)",
     "brand": "Double Wood",
-    "tagline": "Mild anxiolytic flavonoid without next-day alertness reduction",
+    "tagline": "Plant compound found in chamomile",
     "category": "Sleep Aids",
     "goals": [
       "Sleep"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$21.99",
-    "summary": "Apigenin is the flavonoid responsible for chamomile's traditional calming reputation, binding to GABA-A receptors similarly to (but much more mildly than) pharmaceutical benzodiazepines. Popularized in longevity circles partly through David Sinclair's stack.",
-    "keyBenefits": [
-      "GABA-A receptor binding: mild anxiolytic",
-      "Doesn't reduce next-day alertness at typical doses",
-      "Included in several longevity researcher stacks"
-    ],
-    "bestFor": "Mild pre-sleep anxiety without sedation",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/dw-apigenin",
     "dosage": "50mg",
     "timing": "Evening"
@@ -1484,70 +1253,60 @@
     "id": "glycine",
     "name": "Glycine",
     "brand": "BulkSupplements",
-    "tagline": "Amino acid shown to lower core body temperature and improve deep sleep",
+    "tagline": "Small sleep studies",
     "category": "Sleep Aids",
     "goals": [
       "Sleep",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$12.99",
-    "summary": "Glycine supplementation before bed has RCT evidence for improving subjective sleep quality and next-day cognitive performance, likely through mild core-body-temperature reduction. A physiological signal that helps trigger sleep onset. Inexpensive and well tolerated at gram-level doses.",
+    "evidenceLevel": "Weak",
+    "summary": "A few tiny trials, several by staff of a glycine maker, found people felt more rested.",
     "keyBenefits": [
-      "RCT evidence for subjective sleep quality improvement",
-      "May lower core body temperature to aid sleep onset",
-      "Very low cost per effective dose",
-      "Also a collagen-synthesis amino acid"
+      "Felt more rested in small trials"
     ],
-    "bestFor": "Deep sleep quality, especially stacked with magnesium",
+    "bestFor": "A low-cost sleep experiment",
     "affiliateUrl": "/go/bulk-glycine",
     "dosage": "3–5g",
-    "timing": "30–60 minutes before bed"
+    "timing": "30–60 minutes before bed",
+    "reviewSlug": "supplements/glycine-for-sleep",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "magnesium-threonate",
     "name": "Magnesium L-Threonate (Magtein)",
     "brand": "Double Wood",
-    "tagline": "The magnesium form with the strongest blood-brain barrier evidence",
+    "tagline": "Magnesium marketed for memory",
     "category": "Sleep Aids",
     "goals": [
       "Sleep",
       "Cognitive"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$34.99",
-    "summary": "Unlike other magnesium forms, L-threonate has published evidence of meaningfully raising magnesium concentration in cerebrospinal fluid, of particular interest for REM sleep quality and cognitive function specifically, though it delivers less elemental magnesium per dose than glycinate.",
+    "evidenceLevel": "Emerging",
+    "summary": "The memory claim rests on a single 30-day trial of a branded formula.",
     "keyBenefits": [
-      "Strongest published blood-brain barrier evidence of any magnesium form",
-      "May enhance REM sleep quality",
-      "Also studied for cognitive function"
+      "One short memory trial"
     ],
-    "bestFor": "Those prioritizing cognitive and REM-sleep benefits over general repletion",
+    "bestFor": "People who accept thin evidence",
     "affiliateUrl": "/go/magtein",
     "dosage": "2g (providing ~144mg elemental magnesium)",
-    "timing": "Evening, alongside magnesium glycinate if stacking"
+    "timing": "Evening, alongside magnesium glycinate if stacking",
+    "reviewSlug": "supplements/best-magnesium-supplements",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "melatonin-timed-release",
     "name": "Melatonin (Timed-Release)",
     "brand": "Life Extension",
-    "tagline": "Slow-release dosing matched to natural overnight melatonin curve",
+    "tagline": "Slow-release melatonin",
     "category": "Sleep Aids",
     "goals": [
       "Sleep",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$10.99",
-    "badge": "Best Pick",
-    "summary": "Timed-release melatonin avoids the next-morning grogginess of standard formulations by mimicking the body's natural overnight melatonin release curve. Strong evidence for reducing sleep-onset latency and improving circadian alignment.",
-    "keyBenefits": [
-      "Reduces sleep onset latency",
-      "Mimics natural melatonin curve",
-      "Low next-day grogginess",
-      "Useful for jet lag and shift work"
-    ],
-    "bestFor": "Circadian rhythm support and falling asleep faster",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/melatonin-timed-release",
     "dosage": "0.5–3mg, 30–60 min before bed",
     "timing": "Evening, 30–60 minutes before sleep"
@@ -1556,21 +1315,15 @@
     "id": "blue-light-blocking-glasses",
     "name": "Blue-Light Blocking Glasses",
     "brand": "BLUblox",
-    "tagline": "Amber-lens glasses for evening circadian protection",
+    "tagline": "Amber-lens glasses",
     "category": "Sleep Aids",
     "goals": [
       "Sleep"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$89",
-    "summary": "Blocks blue-wavelength light in the evening to prevent suppression of natural melatonin release from screens and indoor lighting. RCTs show modest improvements in sleep quality and onset when worn consistently 2+ hours before bed.",
-    "keyBenefits": [
-      "Blocks 99%+ blue light",
-      "No supplements or chemicals",
-      "Pairs well with melatonin protocols",
-      "One-time purchase"
-    ],
-    "bestFor": "Screen-heavy evenings and delayed sleep phase",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/blublox-glasses",
     "timing": "Worn 2+ hours before bed"
   },
@@ -1578,23 +1331,16 @@
     "id": "citicoline-cognizin",
     "name": "Citicoline (Cognizin)",
     "brand": "Double Wood",
-    "tagline": "Clinically dosed choline source for focus and memory",
+    "tagline": "Choline source",
     "category": "Nootropics & Cognitive",
     "goals": [
       "Cognitive",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$24.99",
-    "badge": "Best Pick",
-    "summary": "Citicoline increases acetylcholine and phosphatidylcholine synthesis, supporting attention, working memory, and brain energy metabolism. The patented Cognizin form has the strongest clinical backing of any choline source.",
-    "keyBenefits": [
-      "Boosts acetylcholine synthesis",
-      "Multiple RCTs in attention/memory",
-      "Supports brain phospholipid membranes",
-      "Well-tolerated long-term"
-    ],
-    "bestFor": "Focus, working memory, and brain energy metabolism",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/citicoline-cognizin",
     "dosage": "250–500mg daily",
     "timing": "Morning, with or without food"
@@ -1603,22 +1349,16 @@
     "id": "bacopa-monnieri",
     "name": "Bacopa Monnieri",
     "brand": "Himalaya",
-    "tagline": "Ayurvedic herb with the deepest memory-formation evidence base",
+    "tagline": "Herbal extract",
     "category": "Nootropics & Cognitive",
     "goals": [
       "Cognitive",
       "Longevity"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$19.99",
-    "summary": "Bacopa Monnieri has the largest body of RCT evidence of any nootropic herb, consistently showing improved memory acquisition and retention after 8-12 weeks of consistent use. Effects build gradually rather than acutely.",
-    "keyBenefits": [
-      "Largest RCT base of any nootropic herb",
-      "Improves memory consolidation",
-      "Antioxidant and adaptogenic effects",
-      "Well-studied safety profile"
-    ],
-    "bestFor": "Long-term memory support: requires 8-12 weeks for full effect",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/bacopa-monnieri",
     "dosage": "300mg standardized extract (50% bacosides)",
     "timing": "With food, consistent daily use"
@@ -1627,71 +1367,61 @@
     "id": "lithium-orotate",
     "name": "Lithium Orotate (Microdose)",
     "brand": "Seeking Health",
-    "tagline": "Trace-mineral neuroprotection at a fraction of the bipolar treatment dose",
+    "tagline": "Mouse data, no finished human trial",
     "category": "Nootropics & Cognitive",
     "goals": [
       "Cognitive",
       "Longevity"
     ],
-    "evidenceLevel": "Emerging",
-    "price": "$15.99",
-    "summary": "Population studies of municipal water supplies consistently associate higher trace lithium levels with lower rates of dementia and all-cause mortality. Microdose lithium orotate (often under 5mg elemental lithium) is far below the therapeutic dose used for bipolar disorder. Bryan Johnson added it to his Blueprint Essential Capsules in 2026. Evidence is epidemiological, not RCT-based, and lithium has a narrow safety margin even at low doses.",
+    "evidenceLevel": "Weak",
+    "summary": "A two-year trial of a different lithium salt missed its main goals. Lithium can harm the kidneys and thyroid.",
     "keyBenefits": [
-      "Epidemiological link to lower dementia rates",
-      "Sub-clinical dose, far below psychiatric range",
-      "Added to Bryan Johnson's 2026 Blueprint stack",
-      "May support GSK-3 inhibition relevant to neuroprotection"
+      "First human trials registered"
     ],
-    "bestFor": "Experimental neuroprotection stacking: requires physician oversight and periodic bloodwork",
+    "bestFor": "Nobody without a doctor",
     "affiliateUrl": "/go/lithium-orotate",
     "dosage": "Microdose only: consult a physician; do not self-dose without guidance",
-    "timing": "Daily, with food"
+    "timing": "Daily, with food",
+    "reviewSlug": "supplements/lithium-orotate-ndga-2026",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "seed-ds01",
     "name": "Seed DS-01 Daily Synbiotic",
     "brand": "Seed",
-    "tagline": "24-strain probiotic with prebiotic capsule-in-capsule delivery",
+    "tagline": "Daily probiotic with prebiotic",
     "category": "Gut & Microbiome",
     "goals": [
       "Longevity",
       "Inflammation",
       "Metabolic Health"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$49.99/month",
-    "badge": "Editor's Choice",
-    "summary": "Seed's 24-strain formulation is backed by a published clinical trial and uses a capsule-in-capsule design to survive stomach acid. Gut microbiome diversity is increasingly linked to inflammation, metabolic health, and healthy aging.",
+    "evidenceLevel": "Emerging",
+    "summary": "A 2026 review found small gains in thinking scores in older adults across different probiotics. Results for one product cannot be assumed.",
     "keyBenefits": [
-      "24 clinically studied strains",
-      "Published RCT on gut barrier integrity",
-      "Survives stomach acid via 2-capsule design",
-      "Includes prebiotic for strain support"
+      "Early evidence on cognition"
     ],
-    "bestFor": "Gut barrier integrity and microbiome diversity",
+    "bestFor": "People who accept early evidence",
     "affiliateUrl": "/go/seed-ds01",
     "dosage": "2 capsules daily",
-    "timing": "Empty stomach, before bed or first thing in morning"
+    "timing": "Empty stomach, before bed or first thing in morning",
+    "reviewSlug": "supplements/gut-health-longevity",
+    "reviewLabel": "Read the evidence"
   },
   {
     "id": "beta-alanine",
     "name": "Beta-Alanine",
     "brand": "NOW Sports",
-    "tagline": "Lactate-buffering amino acid for high-intensity performance",
+    "tagline": "Amino acid used in sport",
     "category": "Sports Performance",
     "goals": [
       "Cardiovascular",
       "Strength & Muscle"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$16.99",
-    "summary": "Beta-alanine raises intramuscular carnosine levels, which buffers the acidosis that limits performance during 1-4 minute high-intensity efforts (Zone 4/5 cardio, repeated sprints). Effect is cumulative: carnosine loading takes 4+ weeks of consistent daily use, not a single pre-workout dose.",
-    "keyBenefits": [
-      "Buffers lactate/H+ accumulation in muscle",
-      "Well-established for high-intensity interval performance",
-      "Cumulative effect: most consistent evidence of any performance amino acid"
-    ],
-    "bestFor": "Zone 4/5 interval training, repeated sprint efforts",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-beta-alanine",
     "dosage": "3–5g/day, split doses to reduce tingling (paresthesia)",
     "timing": "Any time, daily consistency matters more than timing"
@@ -1700,20 +1430,15 @@
     "id": "beetroot-juice",
     "name": "Beet Root Powder / Nitrate Extract",
     "brand": "Superbeets",
-    "tagline": "Nitric oxide booster for improved oxygen efficiency",
+    "tagline": "Dietary nitrate source",
     "category": "Sports Performance",
     "goals": [
       "Cardiovascular"
     ],
-    "evidenceLevel": "Strong",
-    "price": "$39.99",
-    "summary": "Dietary nitrates from beetroot convert to nitric oxide, improving oxygen efficiency and extending time-to-exhaustion in endurance exercise. Evidence is well replicated in cycling and running performance studies at doses providing roughly 5-9 mmol of nitrate.",
-    "keyBenefits": [
-      "Well-replicated endurance performance evidence",
-      "Improves oxygen efficiency (reduced O2 cost at given power output)",
-      "Extends time to exhaustion in trained and untrained athletes"
-    ],
-    "bestFor": "Endurance events, taken 2-3 hours pre-competition",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/superbeets",
     "dosage": "~500ml juice or equivalent powder providing 5–9 mmol nitrate",
     "timing": "2–3 hours before endurance effort"
@@ -1722,21 +1447,16 @@
     "id": "sodium-bicarbonate",
     "name": "Sodium Bicarbonate (Buffered)",
     "brand": "NOW Sports",
-    "tagline": "Extracellular buffer for high-intensity anaerobic performance",
+    "tagline": "Buffer used in sport",
     "category": "Sports Performance",
     "goals": [
       "Cardiovascular",
       "Strength & Muscle"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$11.99",
-    "summary": "Sodium bicarbonate buffers extracellular pH, complementing beta-alanine's intracellular buffering. Evidence is specific to short, high-intensity anaerobic efforts (1-10 minutes). It doesn't meaningfully help Zone 2 aerobic training. GI distress is a common practical limiter; test tolerance before competition use.",
-    "keyBenefits": [
-      "Extracellular pH buffering, complements beta-alanine",
-      "Established evidence for high-intensity anaerobic performance",
-      "Not useful for Zone 2/aerobic training specifically"
-    ],
-    "bestFor": "High-intensity anaerobic efforts only: not Zone 2 cardio",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-sodium-bicarbonate",
     "dosage": "0.3g/kg bodyweight",
     "timing": "60 minutes before high-intensity effort; test GI tolerance first"
@@ -1745,22 +1465,17 @@
     "id": "tart-cherry-extract",
     "name": "Tart Cherry Extract",
     "brand": "NOW Sports",
-    "tagline": "Anthocyanin-rich anti-inflammatory for exercise recovery and sleep",
+    "tagline": "Fruit extract",
     "category": "Sports Performance",
     "goals": [
       "Recovery",
       "Sleep",
       "Inflammation"
     ],
-    "evidenceLevel": "Moderate",
-    "price": "$18.99",
-    "summary": "Tart cherry (Montmorency variety) is rich in anthocyanins with anti-inflammatory and antioxidant activity. Studied for reducing exercise-induced muscle soreness and, separately, has a modest natural melatonin content contributing to sleep-quality benefits, a rare dual-purpose recovery and sleep compound.",
-    "keyBenefits": [
-      "Reduces exercise-induced muscle soreness in RCTs",
-      "Contains natural melatonin: dual recovery/sleep benefit",
-      "Antioxidant anthocyanin content"
-    ],
-    "bestFor": "Post-exercise recovery, especially when training late enough to also benefit sleep",
+    "evidenceLevel": "Not graded",
+    "summary": "We have not published a sourced review of this yet, so we give no grade. Check with a pharmacist or doctor before use.",
+    "keyBenefits": [],
+    "bestFor": "Not assessed",
     "affiliateUrl": "/go/now-tart-cherry",
     "dosage": "480–600mg extract or 8-12oz juice",
     "timing": "Post-exercise or evening"

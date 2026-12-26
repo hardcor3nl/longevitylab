@@ -5,7 +5,7 @@ import EvidenceRubric from "../components/EvidenceRubric.astro";
 import Page from "../legacy/pages/database.tsx";
 import { products } from "../legacy/lib/products";
 ---
-<Base title="Longevity Database: Evidence Grades | Longevity Intel" description={`${products.length} longevity products and compounds with an evidence grade and the rubric behind it. Filter by category, search, and read the full review.`} path="/database">
+<Base title="Longevity Database: Evidence Grades | Longevity Intel" description={`${products.length} longevity products, graded by human evidence where we have published a sourced review. Search, filter by category and read why each got its grade.`} path="/database">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 crumb-top"><Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Database" }]} /></div>
   <div class="after-crumb"><Page client:load /></div>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 -mt-8"><EvidenceRubric /></div>

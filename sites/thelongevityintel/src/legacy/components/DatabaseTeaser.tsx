@@ -11,8 +11,8 @@ const evidenceBadge: Record<string, { color: string; bg: string; border: string 
 }
 
 export function DatabaseTeaser() {
-  const order = ['Strong', 'Moderate', 'Emerging', 'Weak']
-  const top = [...products].sort((a, b) => order.indexOf(a.evidenceLevel) - order.indexOf(b.evidenceLevel)).slice(0, 4)
+  const order = ['Strong', 'Moderate', 'Emerging', 'Weak', 'Not graded']
+  const top = products.filter((p) => ["creatine-mono", "almost-heaven-barrel", "omega3-carlson", "nmn"].includes(p.id)).sort((a, b) => order.indexOf(a.evidenceLevel) - order.indexOf(b.evidenceLevel)).slice(0, 4)
 
   return (
     <section className="py-24 bg-surface/40 border-y border-border relative overflow-hidden">
@@ -25,9 +25,9 @@ export function DatabaseTeaser() {
           <div>
             <div className="section-rule" />
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-green-bright mb-2">Evidence Database</p>
-            <h2 className="font-display text-4xl text-ink leading-tight">Best-Evidenced Picks</h2>
+            <h2 className="font-display text-4xl text-ink leading-tight">Graded by Human Evidence</h2>
             <p className="text-muted mt-2.5 max-w-lg leading-relaxed">
-              Graded by the strength of human evidence, with the rubric shown,
+              How strong is the research behind each product type? Rubric shown,
               across {products.length} longevity products.
             </p>
           </div>

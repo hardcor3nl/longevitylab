@@ -223,7 +223,7 @@
         {
           "href": "/database",
           "label": "Research Database",
-          "desc": "68+ compounds by evidence level",
+          "desc": "68 products, graded where reviewed",
           "kind": "database"
         },
         {
@@ -652,7 +652,7 @@
         {
           "href": "/database",
           "label": "Evidence database",
-          "desc": "68+ compounds by evidence level"
+          "desc": "68 products, graded where reviewed"
         },
         {
           "href": "/compare/nmn-vs-nr",

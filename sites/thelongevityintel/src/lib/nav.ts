@@ -24,7 +24,7 @@ export const NAV_GROUPS = [
     items: [
       { href: "/protocols", label: "Expert Protocols", desc: "Huberman, Sinclair, Bryan Johnson & more" },
       { href: "/compare", label: "Comparisons", desc: "Head-to-head product breakdowns" },
-      { href: "/database", label: "Supplement Database", desc: "Evidence grades for 68+ compounds" },
+      { href: "/database", label: "Supplement Database", desc: "68 products, graded where reviewed" },
       { href: "/supplements/itp-mouse-lifespan-results", label: "ITP Results", desc: "What extended mouse lifespan" },
       { href: "/supplements/longevity-clinical-trials", label: "Human Trials", desc: "29 studies with end dates" },
       { href: "/cost-per-dose", label: "Cost per Study Dose", desc: "Monthly price at the dose studies used" },

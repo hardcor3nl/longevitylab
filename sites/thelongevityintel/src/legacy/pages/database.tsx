@@ -9,7 +9,7 @@ import { AnimatedSection } from '@/components/AnimatedSection'
 import { AffiliateDisclosure } from '@/components/ArticleTrust'
 
 
-const GRADE_ORDER = ['Strong', 'Moderate', 'Emerging', 'Weak']
+const GRADE_ORDER = ['Strong', 'Moderate', 'Emerging', 'Weak', 'Not graded']
 
 function ProductCard({ p, index }: { p: Product; index: number }) {
   return (
@@ -41,7 +41,7 @@ function ProductCard({ p, index }: { p: Product; index: number }) {
           </div>
         </div>
 
-        <p className="text-sm text-muted line-clamp-2 mb-3 leading-relaxed">{p.summary}</p>
+        <p className="text-sm text-muted mb-3 leading-relaxed">{p.summary}</p>
 
         {/* Key benefits */}
         <ul className="space-y-1 mb-4">
@@ -58,9 +58,11 @@ function ProductCard({ p, index }: { p: Product; index: number }) {
           <span className={`font-mono text-[9px] uppercase tracking-wider border px-2 py-0.5 rounded-full ${evidenceBadgeColors[p.evidenceLevel]}`}>
             {p.evidenceLevel}
           </span>
-          <span className="font-mono text-[9px] uppercase tracking-wider border border-border text-muted px-2 py-0.5 rounded-full">
-            {p.price}
-          </span>
+          {p.price && (
+            <span className="font-mono text-[9px] uppercase tracking-wider border border-border text-muted px-2 py-0.5 rounded-full">
+              {p.price}
+            </span>
+          )}
         </div>
       </div>
 
@@ -77,7 +79,7 @@ function ProductCard({ p, index }: { p: Product; index: number }) {
         {p.affiliateUrl && (
           <Link href={p.affiliateUrl}
             className={`flex items-center justify-center gap-2 w-full py-2.5 rounded-xl text-sm font-medium transition-colors cursor-pointer border ${p.reviewSlug ? 'bg-surface border-border text-muted hover:border-green/40 hover:text-ink' : 'bg-green text-white border-green hover:bg-green-bright'}`}>
-            View Best Price <ArrowUpRight className="w-3.5 h-3.5" />
+            See current price <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         )}
         {!p.reviewSlug && !p.affiliateUrl && (
@@ -120,15 +122,15 @@ export default function DatabasePage() {
           </div>
           <h1 className="font-display text-5xl text-ink mb-3">Longevity Database</h1>
           <p className="text-muted text-lg max-w-2xl leading-relaxed">
-            {products.length} longevity products across {allCategories.length} categories, each with an evidence grade for the
-            category of intervention (rubric below). Grades describe the human evidence, not the brand, and there are no numeric scores.
+            {products.length} longevity products across {allCategories.length} categories, graded by the strength of evidence where we have reviewed it
+            (rubric below). Grades describe the human evidence, not the brand. If we have not published a sourced review, the entry says so and has no grade.
           </p>
           <div className="flex flex-wrap gap-6 mt-6">
             {[
-              { value: `${products.length}`, label: 'Products reviewed' },
+              { value: `${products.length}`, label: 'Products listed' },
               { value: `${allCategories.length}`, label: 'Categories' },
-              { value: products.filter(p => p.reviewSlug).length.toString(), label: 'Full review articles' },
-              { value: products.filter(p => p.evidenceLevel === 'Strong').length.toString(), label: 'Graded Strong' },
+              { value: products.filter(p => p.reviewSlug).length.toString(), label: 'With a sourced review' },
+              { value: products.filter(p => p.evidenceLevel === 'Not graded').length.toString(), label: 'Not graded yet' },
             ].map(stat => (
               <div key={stat.label} className="flex items-center gap-2">
                 <span className="font-display text-2xl text-ink">{stat.value}</span>

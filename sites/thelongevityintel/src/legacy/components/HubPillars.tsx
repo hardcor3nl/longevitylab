@@ -54,7 +54,7 @@ const pillars = [
   },
   {
     title: 'Evidence DB',
-    desc: '68+ compounds rated by evidence level and safety.',
+    desc: '68 products, graded by human evidence where reviewed.',
     icon: Database,
     href: '/database',
     cta: 'Open database',
