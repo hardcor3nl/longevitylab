@@ -43,24 +43,12 @@ export default function SupplementPage({ params }: { params: { id: string } }) {
   const relatedSupps = supplements.filter(r => s.stacksWith.includes(r.id) && supplementHref(r.id) !== '/database')
 
   return (
-    <div className="pt-28 pb-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
-          <Link href="/database" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink transition-colors mb-8 cursor-pointer">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to Database
-          </Link>
-
           <div className="grid lg:grid-cols-[1fr_320px] gap-12">
             {/* Main */}
             <div>
-              <div className="mb-2">
-                <span className="font-mono text-[10px] uppercase tracking-widest text-muted">{s.category}</span>
-              </div>
-              <h1 className="font-display text-5xl text-ink mb-2">{s.name}</h1>
-              {s.aliases.length > 0 && (
-                <p className="text-muted text-sm font-mono mb-6">Also known as: {s.aliases.join(' · ')}</p>
-              )}
-
               {/* Evidence grade (rubric printed below) */}
               <div className="flex flex-wrap items-center gap-3 mb-8">
                 <span className={`font-mono text-xs border px-3 py-1 rounded-full uppercase tracking-wider ${evidenceBadgeColors[s.evidenceLevel]}`}>

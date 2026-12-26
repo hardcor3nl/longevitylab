@@ -10,14 +10,8 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="pt-28 pb-24 min-h-screen">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="mb-12">
-          <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Legal</p>
-          <h1 className="font-display text-5xl text-ink mb-4">Terms of Service</h1>
-          <p className="text-muted">Last updated: January 2025</p>
-        </AnimatedSection>
-
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 legal">
         <div className="space-y-8 text-muted leading-relaxed">
           {[
             {

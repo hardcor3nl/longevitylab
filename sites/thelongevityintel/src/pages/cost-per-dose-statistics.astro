@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Masthead from "../components/Masthead.astro";
 import CiteBox from "@portfolio/core/components/CiteBox.astro";
 import ChartFigure from "@portfolio/core/components/ChartFigure.astro";
 import StatGrid from "@portfolio/core/components/StatGrid.astro";
@@ -24,15 +24,10 @@ const barMax = Math.max(1, ...barRows.map((c) => c.medianCost!));
 const c1 = charts["supplement-cost-per-study-dose"], c2 = charts["supplement-testing-statements"];
 ---
 <Base title={title} description={desc} {path} jsonLd={ld} published="2026-09-29" modified="2026-09-29" type="article" motion={true}>
-  <div class="pt-28 pb-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" style={LK_ADAPTIVE}>
-    <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Cost per study dose", href: "/cost-per-dose" }, { name: "Statistics" }]} />
-    <p class="font-mono text-xs uppercase tracking-[.14em] text-green-bright mt-6 mb-2">Computed from our dataset, checked {s.checked}</p>
-    <h1 class="font-display text-4xl md:text-6xl text-ink leading-[1.05] mb-4">{title}</h1>
-    <p class="text-muted text-lg max-w-3xl leading-relaxed mb-6">{lead}</p>
-    <div class="flex items-start gap-3 rounded-xl border border-amber/30 bg-amber/5 px-4 py-3 mb-8" role="note">
-      <ShieldAlert class="w-4 h-4 text-amber mt-0.5 shrink-0" aria-hidden="true" />
-      <p class="text-xs text-muted leading-relaxed"><strong class="text-ink">Talk to your doctor first.</strong> A study dose is context for comparing prices. Some studies were in patients, and nothing here says a dose is safe or right for you.</p>
-    </div>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Cost per study dose", href: "/cost-per-dose" }, { name: "Statistics" }]} kicker={`Computed from our dataset, checked ${s.checked}`} title="Supplement cost" accent="statistics." lede={lead} shape="tools">
+    <div class="mast-note" role="note"><ShieldAlert class="w-4 h-4" aria-hidden="true" /><p><strong>Talk to your doctor first.</strong> A study dose is context for comparing prices. Some studies were in patients, and nothing here says a dose is safe or right for you.</p></div>
+  </Masthead>
+  <div class="mast-body pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" style={LK_ADAPTIVE}>
     <StatGrid items={[
       { value: `${s.products}`, label: "products priced", note: `${s.brands} brands, ${s.compounds} compounds` },
       { value: money(s.medianPrice), label: "median list price", note: "per product, USD" },

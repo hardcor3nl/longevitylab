@@ -7,10 +7,10 @@ import site from "../../site.config.json";
 const require = createRequire(import.meta.url);
 const font = (pkg: string, file: string) => readFileSync(join(require.resolve(`${pkg}/package.json`), "..", "files", file));
 
-/** Brand style for Longevity Intel: cream paper, Instrument Serif headlines, DM Sans small text, deep green accent (mirrors global.css tokens). */
+/** Brand style for Longevity Intel: navy ground, Instrument Serif headlines, DM Sans small text, aqua accent (matches the page mastheads). */
 export const brand: OgBrand = {
   siteName: site.name, mark: "L",
-  bg: "#f5f2eb", ink: "#0f1410", muted: "#566758", accent: "#1a6b3a", rule: "#ddd8ce",
+  bg: "#051928", ink: "#f5f9ff", muted: "#b0c4d7", accent: "#84f1dc", rule: "#294359",
   headingFont: "Instrument Serif", bodyFont: "DM Sans", headingWeight: 400,
   fonts: [
     { name: "Instrument Serif", data: font("@fontsource/instrument-serif", "instrument-serif-latin-400-normal.woff"), weight: 400 },

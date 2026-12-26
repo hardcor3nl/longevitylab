@@ -1,9 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
+import Masthead from "../components/Masthead.astro";
 import Page from "../legacy/pages/get-started.tsx";
 import meta from "../legacy/pageMeta.json";
 const m = (meta as any)["get-started"];
 ---
 <Base title={`${m.title} | Longevity Intel`} description={m.description} path="/get-started" noindex>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Build your plan" }]} kicker="Beginner path" title="Build your" accent="plan." lede="Three quick questions about your goal, experience and budget. You get a short reading list to start with, not medical advice." shape="best" />
   <Page client:load />
 </Base>

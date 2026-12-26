@@ -503,7 +503,7 @@
   {
     "id": "creatine-mono",
     "name": "Creatine Monohydrate",
-    "brand": "Thorne",
+    "brand": "Supplement",
     "tagline": "Best-supported supplement here for muscle",
     "category": "Mitochondrial Support",
     "goals": [
@@ -519,7 +519,7 @@
       "Cheap"
     ],
     "bestFor": "Anyone who lifts weights",
-    "affiliateUrl": "/go/thorne-creatine",
+    "affiliateUrl": "/go/bulk-creatine",
     "dosage": "3–5g/day",
     "timing": "Anytime: consistency matters",
     "reviewSlug": "supplements/best-creatine-supplements",
@@ -552,7 +552,7 @@
   {
     "id": "vitamin-d3-k2",
     "name": "Vitamin D3+K2",
-    "brand": "Thorne",
+    "brand": "Supplement",
     "tagline": "Useful for some groups, not everyone",
     "category": "Vitamins & Minerals",
     "goals": [
@@ -623,7 +623,7 @@
   {
     "id": "berberine-hcl",
     "name": "Berberine HCl",
-    "brand": "Thorne",
+    "brand": "Supplement",
     "tagline": "Lowers blood sugar in type 2 diabetes",
     "category": "Mitochondrial Support",
     "goals": [
@@ -713,7 +713,7 @@
   {
     "id": "quercetin",
     "name": "Quercetin",
-    "brand": "Thorne",
+    "brand": "Supplement",
     "tagline": "Tested with a cancer drug, not alone",
     "category": "Antioxidants & Senolytics",
     "goals": [
@@ -1055,7 +1055,7 @@
   {
     "id": "alpha-lipoic-acid",
     "name": "R-Alpha Lipoic Acid",
-    "brand": "Jarrow Formulas",
+    "brand": "Supplement",
     "tagline": "Evidence in diabetic nerve pain only",
     "category": "Mitochondrial Support",
     "goals": [

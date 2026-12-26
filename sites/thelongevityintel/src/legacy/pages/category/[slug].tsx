@@ -8,12 +8,12 @@ import type { Metadata } from 'next'
 import { SITE, absoluteUrl } from '@/lib/site'
 import { categoryHubLinks } from '@/lib/categoryHubLinks'
 
-const categoryMeta: Record<string, { title: string; description: string; icon: React.ElementType; color: string }> = {
-  supplements: { title: 'Supplement Reviews', description: 'Evidence-based reviews of longevity supplements, researched from published studies.', icon: FlaskConical, color: 'text-green-bright' },
-  wearables: { title: 'Wearable Tech Reviews', description: 'In-depth reviews of health tracking wearables, CGMs, and diagnostic devices.', icon: Watch, color: 'text-blue-400' },
-  diagnostics: { title: 'Diagnostic Tests', description: 'Reviews of at-home and lab diagnostic panels for longevity optimisation.', icon: TestTube2, color: 'text-purple-400' },
-  protocols: { title: 'Longevity Protocols', description: 'Science-backed protocols for sleep, exercise, nutrition, and stress management.', icon: BookOpen, color: 'text-amber' },
-  recovery: { title: 'Recovery & Biohacking', description: 'Expert reviews of red light therapy panels, home saunas, cold plunges, and recovery devices.', icon: Zap, color: 'text-orange-400' },
+export const categoryMeta: Record<string, { title: string; description: string; icon: React.ElementType; color: string }> = {
+  supplements: { title: 'Supplement Reviews', description: 'What human trials found for each compound, what a study dose costs and who should avoid it.', icon: FlaskConical, color: 'text-green-bright' },
+  wearables: { title: 'Wearable Tech Reviews', description: 'Rings, bands, watches and glucose sensors: how accurate they are, what they cost and what they cannot tell you.', icon: Watch, color: 'text-blue-400' },
+  diagnostics: { title: 'Diagnostic Tests', description: 'Blood tests, body scans and fitness tests: what each one measures, what it costs and when it is worth doing.', icon: TestTube2, color: 'text-purple-400' },
+  protocols: { title: 'Longevity Protocols', description: 'Sleep, exercise, food and stress routines, with the trials behind each step.', icon: BookOpen, color: 'text-amber' },
+  recovery: { title: 'Recovery Devices', description: 'Red light panels, saunas, cold plunges and massage tools: measured output, real prices and what trials found.', icon: Zap, color: 'text-orange-400' },
   best: { title: 'Best Picks', description: 'Our top recommendations, curated for maximum impact on health and longevity.', icon: Star, color: 'text-amber' },
 }
 
@@ -49,23 +49,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
   const rest = articles.filter(a => a.slug !== featured?.slug)
 
   return (
-    <div className="pt-24 pb-24 min-h-screen">
-      {/* Category header */}
-      <div className="border-b border-border bg-surface/30 mb-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <AnimatedSection className="flex items-start gap-4">
-            <div className={`w-12 h-12 rounded-2xl bg-surface border border-border flex items-center justify-center shrink-0 ${meta.color}`}>
-              <Icon className="w-6 h-6" />
-            </div>
-            <div>
-              <p className="font-mono text-xs uppercase tracking-widest text-muted mb-1">{articles.length} articles</p>
-              <h1 className="font-display text-4xl sm:text-5xl text-ink mb-3">{meta.title}</h1>
-              <p className="text-muted text-lg max-w-2xl leading-relaxed">{meta.description}</p>
-            </div>
-          </AnimatedSection>
-        </div>
-      </div>
-
+    <div className="mast-body pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {articles.length === 0 ? (
           <AnimatedSection className="text-center py-24">
@@ -79,7 +63,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
             {featured && (
               <AnimatedSection>
                 <Link href={`/${featured.category}/${featured.slug}`}
-                  className="group block bg-surface border border-border rounded-2xl overflow-hidden hover:border-green/30 hover:shadow-xl hover:shadow-black/5 dark:hover:shadow-black/20 transition-all duration-300 cursor-pointer">
+                  className="group block bg-surface border border-border rounded-2xl overflow-hidden card-link cursor-pointer">
                   <div className="grid md:grid-cols-2">
                     <div className="relative h-56 md:h-72 overflow-hidden bg-surface-2">
                       <Image src={featured.frontmatter.image} alt={featured.frontmatter.title} fill className="object-cover group-hover:scale-[1.03] transition-transform duration-500" sizes="50vw" />
@@ -108,7 +92,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {rest.map((article, i) => (
                   <AnimatedSection key={article.slug} delay={i * 0.07}>
-                    <article className="group bg-surface border border-border rounded-2xl overflow-hidden hover:border-green/30 hover:shadow-lg hover:shadow-black/5 dark:hover:shadow-black/20 transition-all duration-300 cursor-pointer h-full flex flex-col">
+                    <article className="group bg-surface border border-border rounded-2xl overflow-hidden card-link cursor-pointer h-full flex flex-col">
                       <Link href={`/${article.category}/${article.slug}`} className="flex flex-col flex-1">
                         <div className="relative h-48 overflow-hidden bg-surface-2">
                           <Image src={article.frontmatter.image} alt={article.frontmatter.title} fill className="object-cover group-hover:scale-[1.03] transition-transform duration-500" sizes="(max-width: 640px) 100vw, 33vw" />

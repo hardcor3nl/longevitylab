@@ -1,9 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
+import Masthead from "../components/Masthead.astro";
 import Page from "../legacy/pages/quiz.tsx";
 import meta from "../legacy/pageMeta.json";
 const m = (meta as any)["quiz"];
 ---
 <Base title={`${m.title} | Longevity Intel`} description={m.description} path="/quiz" noindex>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Habit reflection" }]} kicker="Habit reflection" title="Health habits" accent="reflection." lede="Eight questions about sleep, movement, food and stress, then a clear summary of your answers. It does not calculate biological age, diagnose a condition, or recommend supplements." shape="protocols" />
   <Page client:load />
 </Base>

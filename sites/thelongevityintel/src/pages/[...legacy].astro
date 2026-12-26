@@ -5,13 +5,12 @@ import { authors, editorialTeam } from "../legacy/lib/authors";
 import pageMeta from "../legacy/pageMeta.json";
 import EvidenceRubric from "../components/EvidenceRubric.astro";
 import { supplements, mergedRoutes, pendingMerges } from "../legacy/lib/supplements";
-import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Masthead from "../components/Masthead.astro";
 import ItemListLd from "@portfolio/core/components/ItemListLd.astro";
 import { article as articleLd, canonicalUrl } from "@portfolio/core";
 import { getArticlesByCategory } from "../legacy/lib/content";
 import { orgInfo, withBrand, NOINDEX_ROUTES } from "../lib/seo";
 import { ogUrl } from "../lib/og";
-import { heroSrcSet, heroFallback } from "../lib/heroes";
 import site from "../../site.config.json";
 
 /**
@@ -47,7 +46,8 @@ const description = meta.description ?? "Evidence-focused longevity guides with 
 const isCategory = rel.startsWith("category/");
 const isProtocol = rel.startsWith("protocols/");
 const catLabel = isCategory ? String(params.slug).replace(/^./, (c) => c.toUpperCase()) : "";
-const short = String(meta.breadcrumb ?? raw ?? rel).replace(/\s*\(20\d\d\)$/, ""); // no year stamp in the trail
+const CRUMB: Record<string, string> = { best: "Best of", compare: "Comparisons", protocols: "Expert protocols", glossary: "Glossary", authors: "Editorial team", about: "About", privacy: "Privacy policy", terms: "Terms of service", "compare/nmn-vs-nr": "NMN vs NR" };
+const short = CRUMB[rel] ?? String(meta.breadcrumb ?? raw ?? rel).replace(/\s*\(20\d\d\)$/, ""); // no year stamp in the trail
 // visible trail + BreadcrumbList on every legacy page (the Breadcrumbs component emits the JSON-LD from the same items)
 const PARENT: Record<string, { name: string; href: string }> = {
   protocols: { name: "Protocols", href: "/protocols" },
@@ -64,26 +64,45 @@ const items = isCategory ? getArticlesByCategory(params.slug).map((a) => ({ name
 // expert protocol pages are article-like; their date is the day protocols.ts entered the old repo
 const pageUrl = canonicalUrl(site.origin, `/${rel}`, "never");
 const org = { ...orgInfo, name: site.name };
-// expert protocol pages open on a full-bleed priority hero photo: preload the same file the <img> requests
 const proto: any = isProtocol ? protocols.find((p) => p.id === params.id) : undefined;
-const protoImage = proto?.image as string | undefined;
 const protoChecked = (proto?.checked as string | undefined) ?? "2026-05-31"; // a dated re-check, else the day protocols.ts entered the old repo
 const ld = isProtocol
   ? [articleLd({ title: short, description, url: pageUrl, published: "2026-05-31", updated: protoChecked, image: ogUrl("default"), evidence: "research" }, org)]
   : [];
-const preloads = protoImage ? [{ href: heroFallback(protoImage), as: "image" as const, type: "image/webp", imagesrcset: heroSrcSet(protoImage) ?? undefined, imagesizes: "100vw" }] : [];
+// masthead copy for each page; the page bodies start below it
+const supp: any = rel.startsWith("database/") ? supplements.find((x) => x.id === params.id) : undefined;
+const person: any = rel.startsWith("authors/") ? [...authors, editorialTeam].find((x) => x.slug === params.slug) : undefined;
+const cat: any = isCategory ? mod.categoryMeta[params.slug] : undefined;
+type Mast = { kicker?: string; title: string; accent?: string; lede?: string; shape?: string; stats?: { value: string | number; label: string }[]; portrait?: { src: string; alt: string }; size?: "md" | "article" };
+const MAST: Record<string, Mast> = {
+  best: { kicker: "Best of", title: "The best in", accent: "longevity.", lede: "Ranked guides to products and routines, built from published studies, measured specs and dated prices.", shape: "best" },
+  compare: { kicker: "Comparisons", title: "Head to", accent: "head.", lede: "When two options both look good, use these evidence tables. Every page lists its sources and the date we checked them.", shape: "compare" },
+  "compare/nmn-vs-nr": { kicker: "Supplements · NAD+", title: "NMN vs NR: What Human Trials", accent: "Actually Show", lede: "Both compounds can affect NAD+ metabolism in humans. The available trials do not establish that either extends lifespan, prevents disease, or is broadly superior.", shape: "compare", size: "article" },
+  protocols: { kicker: "Expert protocols", title: "What they take,", accent: "and why.", lede: "The routines of three well-known longevity figures, with the evidence for and against each part.", shape: "protocols" },
+  glossary: { kicker: "Reference", title: "Biomarker", accent: "glossary.", lede: "Plain-English explanations of the biomarkers, tests and terms used in longevity research, and why each one matters.", shape: "diagnostics" },
+  authors: { kicker: "Accountability", title: "Our editorial", accent: "team.", lede: "Articles are attributed to the editorial team. A named contributor or reviewer is added only once their identity, credentials and article-specific review record are documented.", shape: "trust" },
+  about: { kicker: "Our mission", title: "Science first.", accent: "Always independent.", lede: "The longevity space is full of pseudoscience and marketing dressed as research. We are building the resource we wished existed.", shape: "trust" },
+  privacy: { kicker: "Legal", title: "Privacy policy", lede: "How thelongevityintel.com collects, uses and protects your information. Last updated 14 December 2026.", shape: "trust" },
+  terms: { kicker: "Legal", title: "Terms of service", lede: "The rules for using this site, in one page.", shape: "trust" },
+};
+const mast: Mast = MAST[rel]
+  ?? (cat ? { kicker: `${items.length} guides`, title: cat.title.split(" ").slice(0, -1).join(" "), accent: cat.title.split(" ").slice(-1)[0].toLowerCase() + ".", lede: cat.description, shape: params.slug } : undefined)
+  ?? (proto ? { kicker: proto.expert, title: proto.title, lede: proto.description, portrait: { src: proto.expertImage, alt: `Portrait of ${proto.expert}` }, size: "article" as const } : undefined)
+  ?? (supp ? { kicker: supp.category, title: supp.name, lede: supp.aliases?.length ? `Also known as ${supp.aliases.join(", ")}.` : undefined, shape: "supplements" } : undefined)
+  ?? (person ? { kicker: person.role, title: person.name, shape: "trust" } : undefined)
+  ?? { title: short };
 const published = isProtocol ? "2026-05-31" : undefined;
 const modified = isProtocol ? protoChecked : undefined;
 ---
-<Base title={title} description={description} path={`/${rel}`} type={rel.startsWith("compare/") || isProtocol ? "article" : "website"} jsonLd={ld} published={published} modified={modified} noindex={NOINDEX_ROUTES.has(`/${rel}`)} preloads={preloads}>
-  {crumbs.length > 0 && <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 crumb-top"><Breadcrumbs items={crumbs} /></div>}
+<Base title={title} description={description} path={`/${rel}`} type={rel.startsWith("compare/") || isProtocol ? "article" : "website"} jsonLd={ld} published={published} modified={modified} noindex={NOINDEX_ROUTES.has(`/${rel}`)}>
+  <Masthead crumbs={crumbs} {...mast} />
   {isCategory && <ItemListLd items={items} name={`${catLabel} guides`} />}
   {pendingMerges[`/${rel}`] && (
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6" role="note">
       <p class="rounded-xl border border-green/25 bg-green/5 px-4 py-3 text-sm text-ink">This short card is being folded into the full guide, which carries the dated trial and guideline sources: <a href={pendingMerges[`/${rel}`]} class="text-green-bright underline underline-offset-2">read the full evidence guide</a>.</p>
     </div>
   )}
-  <div class={crumbs.length ? "after-crumb" : ""}><Page params={params} /></div>
+  <Page params={params} />
   {rel === "category/supplements" && (
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20" aria-labelledby="cpd-h">
       <div class="rounded-2xl border border-border bg-surface p-6">

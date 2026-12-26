@@ -1,15 +1,17 @@
 'use client'
 import { useState, useMemo } from 'react'
-import { products, allCategories, categoryGroups, evidenceBadgeColors, badgeColors, type Product, type ProductCategory } from '@/lib/products'
+import { products, allCategories, categoryGroups, type Product, type ProductCategory } from '@/lib/products'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Search, ArrowUpRight, SlidersHorizontal, X, BookOpen, FlaskConical } from 'lucide-react'
+import { Search, ArrowUpRight, SlidersHorizontal, X, BookOpen } from 'lucide-react'
 import Fuse from 'fuse.js'
 import { AnimatedSection } from '@/components/AnimatedSection'
 import { AffiliateDisclosure } from '@/components/ArticleTrust'
 
 
 const GRADE_ORDER = ['Strong', 'Moderate', 'Emerging', 'Weak', 'Not graded']
+
+const BARS: Record<string, number> = { Strong: 4, Moderate: 3, Emerging: 2, Weak: 1, 'Not graded': 0 }
 
 function ProductCard({ p, index }: { p: Product; index: number }) {
   return (
@@ -25,45 +27,29 @@ function ProductCard({ p, index }: { p: Product; index: number }) {
       <div className="p-5 flex-1 flex flex-col">
         <div className="flex items-start justify-between gap-3 mb-3">
           <div className="flex-1 min-w-0">
-            {p.badge && (
-              <span className={`inline-block font-mono text-[9px] uppercase tracking-wider border px-2 py-0.5 rounded-full mb-2 ${badgeColors[p.badge] ?? ''}`}>
-                {p.badge}
-              </span>
-            )}
-            <span className="font-mono text-[9px] uppercase tracking-wider text-muted/70">{p.category}</span>
-            <p className="font-mono text-[10px] uppercase tracking-widest text-muted mb-0.5">{p.brand}</p>
+            <p className="tag mb-1">{p.brand}</p>
             <h2 className="font-display text-xl text-ink leading-tight">{p.name}</h2>
-            <p className="text-muted text-xs mt-0.5 italic line-clamp-1">{p.tagline}</p>
-          </div>
-          <div className="text-right shrink-0">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted">{p.evidenceLevel}</div>
-            <div className="font-mono text-[9px] text-muted">evidence grade</div>
+            <p className="text-muted text-sm mt-1 leading-snug">{p.tagline}</p>
           </div>
         </div>
 
-        <p className="text-sm text-muted mb-3 leading-relaxed">{p.summary}</p>
+        <p className="text-[.95rem] text-muted mb-3 leading-relaxed">{p.summary}</p>
 
         {/* Key benefits */}
         <ul className="space-y-1 mb-4">
           {p.keyBenefits.slice(0, 3).map(b => (
-            <li key={b} className="flex items-start gap-1.5 text-xs text-ink">
+            <li key={b} className="flex items-start gap-1.5 text-sm text-ink">
               <span className="text-green-bright mt-0.5 shrink-0">✓</span>
               {b}
             </li>
           ))}
         </ul>
 
-        {/* Tags */}
-        <div className="flex flex-wrap gap-1.5 mb-4">
-          <span className={`font-mono text-[9px] uppercase tracking-wider border px-2 py-0.5 rounded-full ${evidenceBadgeColors[p.evidenceLevel]}`}>
-            {p.evidenceLevel}
-          </span>
-          {p.price && (
-            <span className="font-mono text-[9px] uppercase tracking-wider border border-border text-muted px-2 py-0.5 rounded-full">
-              {p.price}
-            </span>
-          )}
+        <div className="mt-auto pt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+          <span className={`grade ${p.evidenceLevel === 'Not graded' ? 'text-muted' : `grade-${p.evidenceLevel.toLowerCase()}`}`}>{p.evidenceLevel}</span>
+          {BARS[p.evidenceLevel] > 0 && <span className="grade-bars" aria-hidden>{[1, 2, 3, 4].map(n => <i key={n} className={n <= BARS[p.evidenceLevel] ? 'on' : ''} />)}</span>}
         </div>
+        {p.price && <p className="text-sm text-ink mt-3">{p.price}</p>}
       </div>
 
       {/* Card footer: buttons */}
@@ -112,35 +98,10 @@ export default function DatabasePage() {
   }, [query, activeCategory, sort, fuse])
 
   return (
-    <div className="pt-28 pb-24 min-h-screen">
+    <div className="mast-body pb-24">
       {/* Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
-        <AnimatedSection>
-          <div className="flex items-center gap-2 mb-3">
-            <FlaskConical className="w-4 h-4 text-green-bright" />
-            <span className="font-mono text-xs uppercase tracking-widest text-green-bright">Product Database</span>
-          </div>
-          <h1 className="font-display text-5xl text-ink mb-3">Longevity Database</h1>
-          <p className="text-muted text-lg max-w-2xl leading-relaxed">
-            {products.length} longevity products across {allCategories.length} categories, graded by the strength of evidence where we have reviewed it
-            (rubric below). Grades describe the human evidence, not the brand. If we have not published a sourced review, the entry says so and has no grade.
-          </p>
-          <div className="flex flex-wrap gap-6 mt-6">
-            {[
-              { value: `${products.length}`, label: 'Products listed' },
-              { value: `${allCategories.length}`, label: 'Categories' },
-              { value: products.filter(p => p.reviewSlug).length.toString(), label: 'With a sourced review' },
-              { value: products.filter(p => p.evidenceLevel === 'Not graded').length.toString(), label: 'Not graded yet' },
-            ].map(stat => (
-              <div key={stat.label} className="flex items-center gap-2">
-                <span className="font-display text-2xl text-ink">{stat.value}</span>
-                <span className="font-mono text-[10px] uppercase tracking-widest text-muted">{stat.label}</span>
-              </div>
-            ))}
-          </div>
-        </AnimatedSection>
-
-        <AnimatedSection delay={0.05} className="mt-6">
+        <AnimatedSection delay={0.05}>
           <AffiliateDisclosure />
         </AnimatedSection>
 
@@ -183,7 +144,7 @@ export default function DatabasePage() {
                       <div className="flex flex-wrap gap-2">
                         {group.categories.map(cat => (
                           <button key={cat} onClick={() => setActiveCategory(activeCategory === cat ? null : cat)}
-                            className={`px-3 py-1.5 rounded-xl text-sm font-medium border transition-colors cursor-pointer ${activeCategory === cat ? 'bg-green text-white border-green' : 'bg-cream dark:bg-[#0a0f0b] border-border text-muted hover:border-green/40 hover:text-ink'}`}>
+                            className={`px-3 py-1.5 rounded-xl text-sm font-medium border transition-colors cursor-pointer ${activeCategory === cat ? 'bg-green text-white border-green' : 'bg-cream border-border text-muted hover:border-green/40 hover:text-ink'}`}>
                             {cat}
                           </button>
                         ))}
@@ -225,27 +186,20 @@ export default function DatabasePage() {
           </div>
           {categoryGroups.map((group, gi) => (
             <AnimatedSection key={group.label} delay={gi * 0.05} id={`group-${group.label.replace(/\s/g,'-')}`}>
-              <div className="flex items-center gap-4 mb-8">
-                <div className="flex-1 h-px bg-border" />
-                <div className="flex items-center gap-3">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">{group.label}</span>
-                  <span className="font-mono text-[10px] text-muted/50">{products.filter(p => group.categories.includes(p.category)).length} products</span>
-                </div>
-                <div className="flex-1 h-px bg-border" />
-              </div>
+              <div className="sec-head"><div><h2>{group.label}</h2><p>{products.filter(p => group.categories.includes(p.category)).length} products</p></div></div>
               <div className="flex flex-wrap gap-2 mb-6">
                 {group.categories.map(cat => {
                   const count = products.filter(p => p.category === cat).length
                   return (
                     <button key={cat} onClick={() => { setActiveCategory(cat); setShowFilters(false) }}
-                      className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider border border-border text-muted px-3 py-1.5 rounded-full hover:border-green/40 hover:text-ink transition-colors cursor-pointer">
+                      className="flex items-center gap-1.5 text-sm bg-surface border border-border text-muted px-3 py-1.5 rounded-full hover:border-green/40 hover:text-ink transition-colors cursor-pointer">
                       {cat}
-                      <span className="bg-surface-2 text-muted px-1.5 py-0.5 rounded-full text-[9px]">{count}</span>
+                      <span className="bg-surface-2 text-muted px-1.5 rounded-full text-xs">{count}</span>
                     </button>
                   )
                 })}
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {products.filter(p => group.categories.includes(p.category)).map((p, i) => (
                   <ProductCard key={p.id} p={p} index={i} />
                 ))}
@@ -255,7 +209,7 @@ export default function DatabasePage() {
         </div>
       ) : (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <AnimatePresence mode="popLayout">
               {filtered.map((p, i) => <ProductCard key={p.id} p={p} index={i} />)}
             </AnimatePresence>

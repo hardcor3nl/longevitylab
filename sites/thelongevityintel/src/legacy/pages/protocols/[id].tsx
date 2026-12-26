@@ -53,32 +53,11 @@ export default function ProtocolPage({ params }: { params: { id: string } }) {
   } : null
 
   return (
-    <div className="pt-24 pb-24">
+    <div className="mast-body pb-24">
       {faqJsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       )}
-      {/* Hero */}
-      <div className="relative h-[420px] mb-12 overflow-hidden">
-        <Image src={protocol.image} alt={protocol.expert} fill className="object-cover" priority />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
-        <div className="absolute inset-0 flex items-end">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-10">
-            <Link href="/protocols" className="inline-flex items-center gap-1.5 text-white/60 hover:text-white text-sm mb-6 transition-colors cursor-pointer">
-              <ArrowLeft className="w-3.5 h-3.5" /> All Protocols
-            </Link>
-            <div className="flex items-end gap-4">
-              <div className="flex-1">
-                <span className={`inline-block font-mono text-[10px] uppercase tracking-wider border px-2.5 py-1 rounded-full mb-3 ${difficultyColor[protocol.difficulty]}`}>
-                  {protocol.difficulty}
-                </span>
-                <h1 className="font-display text-4xl sm:text-5xl text-white leading-tight">{protocol.title}</h1>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-[1fr_320px] gap-12">
           {/* Main content */}
           <div>

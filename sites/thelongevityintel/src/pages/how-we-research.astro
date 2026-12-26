@@ -1,18 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
-import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Masthead from "../components/Masthead.astro";
 
 ---
 <Base title="How we research | Longevity Intel" description="How Longevity Intel researches health claims: the source hierarchy, what evidence grades mean, how prices are dated and how pages are checked." path="/how-we-research/">
-  <div class="pt-28 pb-24 trust-page">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "How we research" }]} />
-      <header class="mt-6 mb-10" style="max-width:46rem">
-        <p class="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Trust</p>
-        <h1 class="font-display text-5xl text-ink mb-5 leading-tight">How we research</h1>
-        <p class="text-muted text-xl leading-relaxed">Every health claim traces to a study or an official source we link. We do not test products ourselves, give dosing advice or claim medical review.</p>
-        <p class="font-mono text-xs uppercase tracking-widest text-muted mt-4">Last updated 1 October 2026</p>
-      </header>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "How we research" }]} kicker="Trust" title="How we" accent="research." lede="Every health claim traces to a study or an official source we link. We do not test products ourselves, give dosing advice or claim medical review." shape="trust"><p class="mast-meta">Last updated 1 October 2026</p></Masthead>
+  <div class="mast-body pb-24 trust-page">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="prose">
   <h2 id="hierarchy">Source hierarchy</h2>
   <p>For a health claim we use sources in this order:</p>

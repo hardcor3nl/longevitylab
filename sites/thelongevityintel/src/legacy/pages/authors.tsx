@@ -24,17 +24,8 @@ export const metadata: Metadata = {
 
 export default function AuthorsPage() {
   return (
-    <div className="pt-28 pb-24 min-h-screen">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="mb-14">
-          <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Accountability</p>
-          <h1 className="font-display text-5xl text-ink mb-4">Our Editorial Team</h1>
-          <p className="text-muted text-lg max-w-2xl leading-relaxed">
-            Articles are attributed to the editorial team. A named contributor or reviewer is added only once their
-            identity, credentials and article-specific review record are documented.
-          </p>
-        </AnimatedSection>
-
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-5">
           {authors.map((author, i) => {
             const count = getArticlesByAuthor(author.name).length

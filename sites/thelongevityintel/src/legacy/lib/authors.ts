@@ -15,7 +15,7 @@ export interface Author {
 const editorialTeam: Author = {
   name: 'Longevity Intel Editors',
   role: 'Editorial Team',
-  initials: 'LL',
+  initials: 'LI',
   bio: 'Collaborative articles researched and maintained by the Longevity Intel editorial team. Medical review is shown only when a named reviewer and review date are recorded for the article.',
   expertise: ['Research summaries', 'Product comparisons', 'Editorial maintenance'],
   articles: 0,

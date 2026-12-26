@@ -1,6 +1,5 @@
-import { AnimatedSection } from '@/components/AnimatedSection'
 import Link from 'next/link'
-import { BookOpen, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import { absoluteUrl } from '@/lib/site'
 
@@ -19,7 +18,7 @@ interface BiomarkerEntry {
   learnMore?: string
 }
 
-const biomarkers: BiomarkerEntry[] = [
+export const biomarkers: BiomarkerEntry[] = [
   { term: 'ApoB', category: 'Cardiovascular', short: 'Apolipoprotein B: the best marker of cardiovascular risk', optimal: '<70 mg/dL (aggressive: <60)', why: 'Each LDL, VLDL, and Lp(a) particle carries exactly one ApoB protein. ApoB counts total atherogenic particle number, which predicts plaque formation far better than LDL-C alone. High LDL-C with low ApoB = relatively safe. Normal LDL-C with high ApoB = dangerous.', learnMore: '/diagnostics/best-at-home-blood-tests-2024' },
   { term: 'Lp(a)', category: 'Cardiovascular', short: 'Lipoprotein(a), a genetically-determined cardiovascular risk factor', optimal: '<30 mg/dL or <75 nmol/L', why: "Lp(a) is largely genetic, you can't diet or exercise it away. It accelerates atherosclerosis and is found in ~20% of the population at elevated levels. Test once: it barely changes. High Lp(a) requires more aggressive LDL lowering as compensation." },
   { term: 'HRV', category: 'Recovery & Nervous System', short: 'Heart Rate Variability, a proxy for autonomic nervous system health', optimal: 'Highly individual, track your own trend', why: 'HRV measures the variation in time between heartbeats. Higher HRV = more adaptive ANS. It reflects recovery status, stress load, sleep quality, and training readiness. Declining HRV trend over weeks indicates cumulative stress or illness. Single values are less useful than 7-day rolling average.', learnMore: '/wearables/best-fitness-trackers-longevity' },
@@ -40,80 +39,36 @@ const biomarkers: BiomarkerEntry[] = [
 
 const categories = Array.from(new Set(biomarkers.map(b => b.category)))
 
-const categoryColor: Record<string, string> = {
-  'Cardiovascular': 'text-red-400 bg-red-500/10 border-red-500/20',
-  'Recovery & Nervous System': 'text-blue-400 bg-blue-500/10 border-blue-500/20',
-  'Fitness & Longevity': 'text-green-bright bg-green/10 border-green/20',
-  'Cellular Health': 'text-purple-400 bg-purple-500/10 border-purple-500/20',
-  'Longevity Pathways': 'text-amber bg-amber/10 border-amber/20',
-  'Metabolic Health': 'text-orange-400 bg-orange-500/10 border-orange-500/20',
-  'Inflammation': 'text-pink-400 bg-pink-500/10 border-pink-500/20',
-  'Exercise Physiology': 'text-teal-400 bg-teal-500/10 border-teal-500/20',
-  'Cognitive Health': 'text-indigo-400 bg-indigo-500/10 border-indigo-500/20',
-}
+const idOf = (c: string) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 
 export default function GlossaryPage() {
   return (
-    <div className="pt-28 pb-24 min-h-screen">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="mb-14">
-          <div className="flex items-center gap-2 mb-3">
-            <BookOpen className="w-4 h-4 text-green-bright" />
-            <span className="font-mono text-xs uppercase tracking-widest text-green-bright">Reference</span>
-          </div>
-          <h1 className="font-display text-5xl text-ink mb-4">Biomarker Glossary</h1>
-          <p className="text-muted text-lg max-w-2xl leading-relaxed">
-            Plain-English explanations of {biomarkers.length} biomarkers, tests, and scientific terms used in longevity medicine.
-            No jargon, no fluff, just what you need to know and why it matters.
-          </p>
-        </AnimatedSection>
-
-        {/* Category index */}
-        <AnimatedSection delay={0.1} className="mb-10">
-          <div className="flex flex-wrap gap-2">
-            {categories.map(cat => (
-              <a key={cat} href={`#${cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
-                className={`font-mono text-[10px] uppercase tracking-wider border px-2.5 py-1 rounded-full cursor-pointer hover:opacity-80 transition-opacity ${categoryColor[cat] ?? 'text-muted bg-surface border-border'}`}>
-                {cat}
-              </a>
-            ))}
-          </div>
-        </AnimatedSection>
-
-        {/* Grouped entries */}
-        {categories.map((cat, ci) => (
-          <AnimatedSection key={cat} delay={ci * 0.05} className="mb-12">
-            <div id={cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}
-              className={`inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider border px-2.5 py-1 rounded-full mb-5 ${categoryColor[cat] ?? 'text-muted bg-surface border-border'}`}>
-              {cat}
-            </div>
-            <div className="space-y-4">
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[230px_minmax(0,1fr)] gap-x-14 gap-y-8">
+        <nav className="gloss-nav" aria-label="Glossary sections">
+          <p className="tag mb-3">Sections</p>
+          <ul>{categories.map(cat => <li key={cat}><a href={`#${idOf(cat)}`}>{cat}<span>{biomarkers.filter(b => b.category === cat).length}</span></a></li>)}</ul>
+        </nav>
+        <div className="space-y-16 min-w-0">
+          {categories.map(cat => (
+            <section key={cat} id={idOf(cat)} aria-labelledby={`${idOf(cat)}-h`} className="scroll-mt-24">
+              <h2 id={`${idOf(cat)}-h`} className="font-display text-3xl text-ink pb-4 border-b-2 border-ink">{cat}</h2>
               {biomarkers.filter(b => b.category === cat).map(entry => (
-                <div key={entry.term} className="bg-surface border border-border rounded-2xl p-5 hover:border-green/25 transition-colors">
-                  <div className="flex items-start justify-between gap-4 mb-2">
-                    <div>
-                      <h2 className="font-display text-2xl text-ink">{entry.term}</h2>
-                      <p className="text-sm text-muted italic mt-0.5">{entry.short}</p>
-                    </div>
-                    {entry.optimal && (
-                      <div className="shrink-0 text-right">
-                        <p className="font-mono text-[9px] uppercase tracking-widest text-muted mb-0.5">Optimal</p>
-                        <p className="font-mono text-xs text-green-bright font-medium">{entry.optimal}</p>
-                      </div>
-                    )}
+                <article key={entry.term} className="gloss-row">
+                  <div>
+                    <h3 className="font-display text-xl text-ink">{entry.term}</h3>
+                    {entry.optimal && <p className="gloss-opt"><span>Often-cited target</span>{entry.optimal}</p>}
                   </div>
-                  <p className="text-ink text-sm leading-relaxed mt-3">{entry.why}</p>
-                  {entry.learnMore && (
-                    <Link href={entry.learnMore}
-                      className="inline-flex items-center gap-1 mt-3 text-xs text-green-bright hover:text-green transition-colors font-medium cursor-pointer">
-                      Deep dive <ArrowUpRight className="w-3 h-3" />
-                    </Link>
-                  )}
-                </div>
+                  <div>
+                    <p className="text-ink font-medium leading-snug mb-2">{entry.short}</p>
+                    <p className="text-muted text-[.97rem] leading-relaxed">{entry.why}</p>
+                    {entry.learnMore && <Link href={entry.learnMore} className="inline-flex items-center gap-1 mt-3 text-sm text-green font-semibold hover:underline">Read the guide <ArrowUpRight className="w-3.5 h-3.5" /></Link>}
+                  </div>
+                </article>
               ))}
-            </div>
-          </AnimatedSection>
-        ))}
+            </section>
+          ))}
+        </div>
       </div>
     </div>
   )

@@ -24,7 +24,7 @@ const questions: Question[] = [
 ]
 
 export default function QuizPage() {
-  const [step, setStep] = useState<'intro' | 'questions' | 'results'>('intro')
+  const [step, setStep] = useState<'questions' | 'results'>('questions')
   const [currentQ, setCurrentQ] = useState(0)
   const [answers, setAnswers] = useState<Record<string, string>>({})
   const [selected, setSelected] = useState<string | null>(null)
@@ -46,37 +46,13 @@ export default function QuizPage() {
   }
 
   const reset = () => {
-    setStep('intro'); setCurrentQ(0); setAnswers({}); setSelected(null)
+    setStep('questions'); setCurrentQ(0); setAnswers({}); setSelected(null)
   }
 
   return (
-    <div className="min-h-screen pt-24 pb-24 flex items-start justify-center">
+    <div className="mast-body pb-24 flex items-start justify-center">
       <div className="w-full max-w-2xl mx-auto px-4">
         <AnimatePresence mode="wait">
-          {step === 'intro' && (
-            <motion.div key="intro" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} className="text-center pt-12">
-              <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-green/10 border border-green/20 mb-6">
-                <Brain className="w-8 h-8 text-green-bright" />
-              </div>
-              <h1 className="font-display text-5xl text-ink mb-4">Health Habits Reflection</h1>
-              <p className="text-muted text-lg leading-relaxed mb-8 max-w-md mx-auto">
-                Answer eight questions about sleep, movement, food and stress, then review your selections. This reflection does not calculate biological age, diagnose a condition, or recommend supplements.
-              </p>
-              <div className="grid grid-cols-3 gap-4 mb-10 text-center">
-                {[['8', 'Questions'], ['No score', 'No age estimate'], ['Free', 'No sign-up']].map(([val, label]) => (
-                  <div key={label} className="bg-surface border border-border rounded-xl p-4">
-                    <div className="font-display text-2xl text-ink">{val}</div>
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-muted mt-1">{label}</div>
-                  </div>
-                ))}
-              </div>
-              <button onClick={() => setStep('questions')}
-                className="flex items-center gap-2 mx-auto px-8 py-4 bg-green text-white rounded-xl font-semibold text-base hover:bg-green-bright transition-colors cursor-pointer shadow-lg shadow-green/20">
-                Start reflection <ArrowRight className="w-5 h-5" />
-              </button>
-            </motion.div>
-          )}
-
           {step === 'questions' && currentQuestion && (
             <motion.div key={`q-${currentQ}`} initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -30 }} transition={{ duration: 0.3 }}>
               <div className="mb-8">
@@ -85,14 +61,14 @@ export default function QuizPage() {
                   <span>{currentQ + 1} / {questions.length}</span>
                 </div>
                 <div className="h-1.5 bg-border rounded-full overflow-hidden">
-                  <motion.div className="h-full bg-green-bright rounded-full" animate={{ width: `${progress}%` }} transition={{ duration: 0.4 }} />
+                  <div className="h-full bg-green-bright rounded-full transition-[width] duration-300" style={{ width: `${progress}%` }} />
                 </div>
               </div>
 
               <div className="mb-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-green/10 border border-green/20 flex items-center justify-center">
-                    <currentQuestion.icon className="w-5 h-5 text-green-bright" />
+                  <div className="icon-tile shrink-0">
+                    <currentQuestion.icon className="w-5 h-5" />
                   </div>
                   <h2 className="font-display text-2xl text-ink leading-tight">{currentQuestion.text}</h2>
                 </div>

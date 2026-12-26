@@ -1,92 +1,48 @@
-'use client'
-
 import { useState } from 'react'
-import { AnimatedSection } from '@/components/AnimatedSection'
 import { HubClusterStrip } from '@/components/ContentCluster'
-import { ArrowLeft, Heart } from 'lucide-react'
 import Link from 'next/link'
+
+const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n))
 
 export default function CardioProtocol() {
   const [age, setAge] = useState(40)
-  const [restingHR, setRestingHR] = useState(60)
-  const [maxHR, setMaxHR] = useState(220 - age)
-
-  const zone2_lower = Math.round(restingHR + (maxHR - restingHR) * 0.6)
-  const zone2_upper = Math.round(restingHR + (maxHR - restingHR) * 0.75)
+  const [rest, setRest] = useState(60)
+  const maxHR = 220 - age
+  const at = (p: number) => Math.round(rest + (maxHR - rest) * p)
+  const low = at(0.6), high = at(0.75)
+  const zones = [
+    { name: 'Very easy', from: 0.5, to: 0.6 }, { name: 'Zone 2', from: 0.6, to: 0.75 },
+    { name: 'Moderate', from: 0.75, to: 0.85 }, { name: 'Hard', from: 0.85, to: 1 },
+  ]
 
   return (
-    <div className="pt-24 pb-24">
-      {/* Hero */}
-      <div className="relative bg-gradient-to-br from-red-900/20 via-orange-800/10 to-transparent border-b border-border mb-12">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <Link href="/protocols" className="inline-flex items-center gap-1.5 text-muted hover:text-ink text-sm mb-6 transition-colors cursor-pointer">
-            <ArrowLeft className="w-3.5 h-3.5" /> All Protocols
-          </Link>
-          <div className="flex items-start gap-4 mb-6">
-            <div className="w-12 h-12 rounded-xl bg-red-500/20 border border-red-500/30 flex items-center justify-center shrink-0">
-              <Heart className="w-6 h-6 text-red-400" />
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="z2 mb-16" aria-labelledby="z2-h">
+          <div className="z2-form">
+            <h2 id="z2-h" className="font-display text-2xl text-ink mb-6">Your numbers</h2>
+            <div className="z2-field">
+              <label htmlFor="z2-age">Age <output>{age} years</output></label>
+              <input id="z2-age" type="range" min="18" max="90" value={age} onChange={e => setAge(clamp(+e.target.value, 18, 90))} />
             </div>
-            <div>
-              <span className="inline-block font-mono text-[10px] uppercase tracking-wider border border-red-500/30 px-2.5 py-1 rounded-full bg-red-500/5 text-red-400 mb-3">Calculator</span>
-              <h1 className="font-display text-5xl text-ink mb-2">Zone 2 Heart Rate Calculator</h1>
-              <p className="text-muted max-w-2xl text-lg">Find your easy-cardio heart rate in seconds, then see what research says about how much to do.</p>
+            <div className="z2-field">
+              <label htmlFor="z2-rhr">Resting heart rate <output>{rest} bpm</output></label>
+              <input id="z2-rhr" type="range" min="35" max="100" value={rest} onChange={e => setRest(clamp(+e.target.value, 35, 100))} />
             </div>
+            <p className="text-sm text-muted leading-relaxed">Measure your resting rate in bed, before you get up. Estimated maximum: {maxHR} bpm (220 minus age), which can be well off for one person.</p>
           </div>
-        </div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <HubClusterStrip clusterId="cardio" title="Priority cardio guides" />
-        <div className="grid lg:grid-cols-[1fr_340px] gap-12">
-          {/* Main Content */}
+          <div className="z2-out">
+            <p className="z2-label">Your Zone 2 range</p>
+            <p className="z2-num" aria-live="polite">{low}–{high}<span>bpm</span></p>
+            <div className="z2-bar" aria-hidden>
+              {zones.map(z => <div key={z.name} className={z.name === 'Zone 2' ? 'on' : ''} style={{ flexGrow: (z.to - z.from) * 100, flexBasis: 0 }}><b>{at(z.from)}</b><i /><span>{z.name}</span></div>)}
+            </div>
+            <p className="z2-tip">If you can talk in full sentences, you are about right. This is 60% to 75% of the gap between your resting and maximum rate: a starting range, not a lab result. Heart-rate medicines such as beta blockers make this formula wrong.</p>
+          </div>
+        </section>
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_340px] gap-12">
           <div>
-            <AnimatedSection>
-              {/* Zone 2 Calculator */}
-              <div className="mb-12">
-                <h2 className="font-display text-3xl text-ink mb-4">Your Zone 2 Heart Rate Range</h2>
-
-                <div className="bg-surface border border-border rounded-xl p-6 mb-6">
-                  <div className="grid md:grid-cols-2 gap-6 mb-6">
-                    <div>
-                      <label htmlFor="z2-age" className="block text-sm font-semibold text-ink mb-2">Age (years)</label>
-                      <input id="z2-age"
-                        type="number"
-                        min="18"
-                        max="100"
-                        value={age}
-                        onChange={(e) => {
-                          const newAge = parseInt(e.target.value)
-                          setAge(newAge)
-                          setMaxHR(220 - newAge)
-                        }}
-                        className="w-full px-4 py-2 bg-ink/5 border border-border rounded-lg text-ink font-mono"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="z2-rhr" className="block text-sm font-semibold text-ink mb-2">Resting Heart Rate (bpm)</label>
-                      <input id="z2-rhr"
-                        type="number"
-                        min="30"
-                        max="120"
-                        value={restingHR}
-                        onChange={(e) => setRestingHR(parseInt(e.target.value))}
-                        className="w-full px-4 py-2 bg-ink/5 border border-border rounded-lg text-ink font-mono"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="bg-green/5 border border-green/25 rounded-lg p-6 text-center">
-                    <p className="text-muted text-sm mb-2">Your Zone 2 Range</p>
-                    <div className="font-display text-4xl text-green-bright mb-2">{zone2_lower}–{zone2_upper} bpm</div>
-                    <p className="text-muted text-sm">60% to 75% of the gap between your resting and maximum heart rate. A starting range, not a lab result.</p>
-                  </div>
-
-                  <p className="text-xs text-muted mt-4">
-                    <strong>How it works:</strong> resting rate + (220 minus age, minus resting rate) x 60% to 75%. The 220-minus-age estimate can be well off for one person. If you can talk in full sentences, you are about right. Heart-rate medicines such as beta blockers make this formula wrong.
-                  </p>
-                </div>
-              </div>
-
+            <div>
               <div className="mb-12">
                 <h2 className="font-display text-3xl text-ink mb-4">What the research says</h2>
                 <ul className="space-y-3 text-muted">
@@ -108,7 +64,7 @@ export default function CardioProtocol() {
                     { activity: 'Rowing', pros: 'Uses legs, back and arms together', cons: 'Technique matters; can bother a sore back' },
                     { activity: 'Swimming', pros: 'Very low impact', cons: 'Needs a pool; heart rate is harder to track' },
                   ].map((item) => (
-                    <div key={item.activity} className="bg-surface border border-border rounded-lg p-5">
+                    <div key={item.activity} className="card p-5">
                       <h3 className="font-display text-lg text-ink mb-2">{item.activity}</h3>
                       <p className="text-sm text-muted"><strong>Good:</strong> {item.pros}</p>
                       <p className="text-sm text-muted"><strong>Watch for:</strong> {item.cons}</p>
@@ -121,14 +77,15 @@ export default function CardioProtocol() {
                 <h2 className="font-display text-3xl text-ink mb-4">Next steps</h2>
                 <p className="text-muted">See <Link href="/protocols/zone2-training-deep-dive" className="text-green-bright underline underline-offset-2">how to split easy and hard cardio</Link>, <Link href="/diagnostics/vo2-max-testing-guide" className="text-green-bright underline underline-offset-2">how to test your VO₂ max</Link> and the <Link href="/protocols/longevity-exercise-protocol" className="text-green-bright underline underline-offset-2">full weekly exercise plan</Link>. If you have heart disease, chest pain or have been inactive for years, talk to a doctor before hard sessions.</p>
               </div>
-            </AnimatedSection>
+            </div>
+            <HubClusterStrip clusterId="cardio" title="Priority cardio guides" />
           </div>
 
           {/* Sidebar */}
           <div>
             <div className="sticky top-28 space-y-5">
-              <AnimatedSection delay={0.1}>
-                <div className="bg-surface border border-border rounded-lg p-5">
+              <div>
+                <div className="card p-5">
                   <h3 className="font-mono text-xs uppercase tracking-widest text-muted mb-4">Quick Summary</h3>
                   <div className="space-y-3 text-sm">
                     <div>
@@ -149,21 +106,21 @@ export default function CardioProtocol() {
                     </div>
                   </div>
                 </div>
-              </AnimatedSection>
+              </div>
 
-              <AnimatedSection delay={0.2}>
+              <div>
                 <Link href="/wearables/best-fitness-trackers-longevity"
-                  className="block w-full text-center px-4 py-3 bg-red-500 text-white rounded-lg font-semibold text-sm hover:bg-red-600 transition-colors cursor-pointer">
+                  className="block w-full text-center px-4 py-3 bg-green text-white rounded-xl font-semibold text-sm hover:bg-green-bright transition-colors cursor-pointer">
                   Compare fitness trackers
                 </Link>
-              </AnimatedSection>
+              </div>
 
-              <AnimatedSection delay={0.3}>
+              <div>
                 <Link href="/get-started"
-                  className="block w-full text-center px-4 py-3 border border-border text-ink rounded-lg font-semibold text-sm hover:border-red-500/30 hover:bg-surface transition-colors cursor-pointer">
+                  className="block w-full text-center px-4 py-3 border border-border text-ink rounded-xl font-semibold text-sm hover:border-green/40 hover:bg-surface transition-colors cursor-pointer">
                   Beginner path
                 </Link>
-              </AnimatedSection>
+              </div>
             </div>
           </div>
         </div>

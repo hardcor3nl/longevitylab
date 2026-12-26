@@ -24,16 +24,8 @@ ${form.name} <${form.email}>`
   ]
 
   return (
-    <div className="pt-28 pb-24 min-h-screen">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="mb-14">
-          <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Get in Touch</p>
-          <h1 className="font-display text-5xl text-ink mb-4">Contact Us</h1>
-          <p className="text-muted text-lg max-w-xl leading-relaxed">
-            Have a question about our reviews, a correction to report, or interested in working together? We read every message.
-          </p>
-        </AnimatedSection>
-
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact form */}
           <AnimatedSection>
@@ -86,8 +78,8 @@ ${form.name} <${form.email}>`
               <AnimatedSection key={title} delay={i * 0.1}>
                 <div className="bg-surface border border-border rounded-2xl p-5">
                   <div className="flex items-start gap-4">
-                    <div className="w-9 h-9 rounded-xl bg-green/10 border border-green/20 flex items-center justify-center shrink-0">
-                      <Icon className="w-4 h-4 text-green-bright" />
+                    <div className="icon-tile">
+                      <Icon className="w-5 h-5" />
                     </div>
                     <div>
                       <h2 className="font-display text-lg text-ink mb-1">{title}</h2>

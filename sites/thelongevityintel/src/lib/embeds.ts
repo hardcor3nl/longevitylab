@@ -1,7 +1,7 @@
 import type { EmbedSpec, CiteSpec } from "@portfolio/core";
 import site from "../../site.config.json";
 
-export const EM_VARS = "--em-bg:#f5f2eb;--em-ink:#0f1410;--em-accent:#1a6b3a;--em-muted:#4a5a4c;--em-line:#c9c3b6;--em-radius:14px";
+export const EM_VARS = "--em-bg:#ffffff;--em-ink:#0b2137;--em-accent:#005fa6;--em-muted:#4d6175;--em-line:#d7e1eb;--em-radius:14px";
 
 /** Trailing slash "never" on this site: paths carry none. */
 export const cpdEmbed = (slug: string, name: string): EmbedSpec => ({

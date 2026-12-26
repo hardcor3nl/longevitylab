@@ -1,12 +1,16 @@
 ---
 import Base from "../layouts/Base.astro";
-import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Masthead from "../components/Masthead.astro";
 import EvidenceRubric from "../components/EvidenceRubric.astro";
 import Page from "../legacy/pages/database.tsx";
-import { products } from "../legacy/lib/products";
+import { products, allCategories } from "../legacy/lib/products";
 ---
 <Base title="Longevity Database: Evidence Grades | Longevity Intel" description={`${products.length} longevity products, graded by human evidence where we have published a sourced review. Search, filter by category and read why each got its grade.`} path="/database">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 crumb-top"><Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Database" }]} /></div>
-  <div class="after-crumb"><Page client:load /></div>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Database" }]} kicker="Product database" title="Longevity" accent="database." shape="diagnostics"
+    lede="Grades describe the human evidence, not the brand. If we have not published a sourced review, the entry says so and has no grade."
+    stats={[{ value: products.length, label: "Products listed" }, { value: allCategories.length, label: "Categories" }, { value: products.filter((p) => p.reviewSlug).length, label: "With a sourced review" }, { value: products.filter((p) => p.evidenceLevel === "Not graded").length, label: "Not graded yet" }]}>
+    <div class="mast-actions"><a href="#rubric">How grades work</a><a href="/cost-per-dose">Cost per study dose</a></div>
+  </Masthead>
+  <Page client:load />
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 -mt-8"><EvidenceRubric /></div>
 </Base>

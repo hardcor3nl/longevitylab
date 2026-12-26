@@ -42,15 +42,9 @@ export default function AuthorPage({ params }: { params: { slug: string } }) {
 
   return (
     <>
-      <div className="pt-28 pb-24 min-h-screen">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mast-body pb-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>
-            <Link
-              href="/authors"
-              className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink transition-colors mb-8"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" /> Editorial attribution
-            </Link>
 
             <div className="bg-surface border border-border rounded-3xl p-6 sm:p-8 mb-10" style={{ boxShadow: 'var(--shadow-sm)' }}>
               <div className="flex flex-col sm:flex-row sm:items-start gap-5">
@@ -63,7 +57,7 @@ export default function AuthorPage({ params }: { params: { slug: string } }) {
                       <BookOpen className="w-3 h-3" /> Editorial attribution
                     </span>
                   </div>
-                  <h1 className="font-display text-4xl sm:text-5xl text-ink leading-tight">{author.name}</h1>
+                  <h2 className="font-display text-3xl text-ink leading-tight">About this byline</h2>
                   <p className="font-mono text-xs uppercase tracking-widest text-green-bright mt-2">{author.role}</p>
                   <p className="text-muted leading-relaxed mt-4 max-w-2xl">{author.bio}</p>
                   <p className="text-xs text-muted font-mono mt-3">{author.credentials}</p>

@@ -25,19 +25,9 @@ export const metadata: Metadata = {
 export default function NMNvsNRPage() {
   const faqs = getCompareFaqs('nmn-vs-nr')
   return (
-    <div className="pt-28 pb-24">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 narrow">
         <AnimatedSection>
-          <Link href="/compare" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink transition-colors mb-8 cursor-pointer">
-            <ArrowLeft className="w-3.5 h-3.5" /> All Comparisons
-          </Link>
-
-          <div className="flex items-center gap-2 mb-3">
-            <span className="font-mono text-xs uppercase tracking-widest text-green-bright">Supplements · NAD+</span>
-          </div>
-          <h1 className="font-display text-5xl text-ink mb-4 leading-tight">NMN vs NR:<br />What Human Trials Actually Show</h1>
-          <p className="text-muted text-lg mb-10 leading-relaxed">Both compounds can affect NAD+ metabolism in humans. The available trials do not establish that either extends lifespan, prevents disease, or is broadly superior.</p>
-
           {/* Quick verdict */}
           <div className="bg-green/5 border border-green/20 rounded-2xl p-6 mb-10">
             <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-2">Evidence Summary</p>

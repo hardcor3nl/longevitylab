@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Masthead from "../components/Masthead.astro";
 const log: { date: string; page: string; href?: string; text: string }[] = [
  {
   "date": "26 December 2026",
@@ -143,15 +143,9 @@ const log: { date: string; page: string; href?: string; text: string }[] = [
 ];
 ---
 <Base title="Corrections log | Longevity Intel" description="Dated corrections to Longevity Intel pages: what was wrong, what we changed and why. Report an error through the contact page." path="/corrections/">
-  <div class="pt-28 pb-24 trust-page">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Corrections log" }]} />
-      <header class="mt-6 mb-10" style="max-width:46rem">
-        <p class="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Trust</p>
-        <h1 class="font-display text-5xl text-ink mb-5 leading-tight">Corrections log</h1>
-        <p class="text-muted text-xl leading-relaxed">When an independent review finds an error, or a reader reports one, we fix it and record it here with the date.</p>
-        <p class="font-mono text-xs uppercase tracking-widest text-muted mt-4">Last updated 1 October 2026</p>
-      </header>
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Corrections log" }]} kicker="Trust" title="Corrections" accent="log." lede="When an independent review finds an error, or a reader reports one, we fix it and record it here with the date." shape="trust"><p class="mast-meta">Last updated 26 December 2026</p></Masthead>
+  <div class="mast-body pb-24 trust-page">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="prose">
   <p>These entries come from independent audits, in which a reviewer who did not write a page re-read each cited study abstract and each price source. To report an error yourself, use <a href="/contact">contact</a>. Our approach is on the <a href="/editorial-policy">editorial policy</a>.</p>
   <ul class="corrections">

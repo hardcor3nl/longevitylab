@@ -1,0 +1,61 @@
+---
+/** The dark opening band shared by every inner page. The loop drawing is the same family as the home cover, with one shape per section. */
+import Breadcrumbs from "@portfolio/core/components/Breadcrumbs.astro";
+import Hero from "./Hero.astro";
+interface Props {
+  crumbs: { name: string; href?: string }[];
+  kicker?: string;
+  title: string;
+  /** last words of the title, set in the italic serif used on the home cover */
+  accent?: string;
+  lede?: string;
+  stats?: { value: string | number; label: string }[];
+  shape?: string;
+  /** hero library id */
+  photo?: string;
+  /** a public path, for portraits */
+  portrait?: { src: string; alt: string };
+  size?: "md" | "article";
+}
+const { crumbs, kicker, title, accent, lede, stats = [], shape = "default", photo, portrait, size = "md" } = Astro.props;
+// [lobes, twist, squash, hue, tilt, ring width]
+const SHAPES: Record<string, [number, number, number, number, number, number]> = {
+  default: [3, 34, .72, 193, -29, 62], supplements: [5, 26, .8, 176, 12, 52], wearables: [2, 62, .9, 212, -18, 58],
+  recovery: [4, 18, .62, 187, -38, 66], diagnostics: [6, 40, .86, 222, 24, 46], protocols: [3, 58, .78, 172, -8, 60],
+  best: [5, 48, .74, 200, -30, 54], compare: [2, 90, .58, 196, -24, 64], tools: [8, 20, .88, 206, 6, 44],
+  cardio: [2, 34, .7, 180, -40, 70], trust: [1, 22, .84, 204, -20, 50],
+};
+const [lobes, twist, squash, hue, tilt, rx] = SHAPES[shape] ?? SHAPES.default;
+const N = 104;
+const rings = photo || portrait ? [] : Array.from({ length: N }, (_, i) => {
+  const a = (i * 2 * Math.PI) / N;
+  const r = 150 + 20 * Math.cos(lobes * a);
+  const x = r * Math.cos(a), y = r * Math.sin(a) * squash + 30 * Math.sin(2 * a + .35);
+  const t = (180 * a) / Math.PI + twist * Math.sin(2 * a);
+  return { t: `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${t.toFixed(1)})`, ry: (30 + 24 * (1 + Math.sin(lobes * a + .9))).toFixed(1), c: `hsl(${Math.round(hue + 30 * Math.sin(a + .3))} 92% ${Math.round(66 + 11 * Math.cos(3 * a))}%)` };
+});
+const media = photo ? "photo" : portrait ? "portrait" : "loop";
+---
+<section class:list={["mast", `mast-${size}`, `has-${media}`]}>
+  <div class="mast-in">
+    <div class="mast-crumbs"><Breadcrumbs items={crumbs} /></div>
+    <div class="mast-text">
+      {kicker && <p class="mast-kicker"><span aria-hidden="true"></span>{kicker}</p>}
+      <h1>{title}{accent && <>{" "}<em>{accent}</em></>}</h1>
+      {lede && <p class="mast-lede">{lede}</p>}
+      <slot />
+    </div>
+    {media === "loop" && (
+      <div class="mast-loop" aria-hidden="true">
+        <svg viewBox="-260 -230 520 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle r="216" stroke="#a2ddff" opacity=".22" stroke-dasharray="1 6" />
+          {Array.from({ length: 36 }, (_, i) => <path d={i % 3 ? "M0 -219v5" : "M0 -221v11"} stroke="#a4e4fa" opacity={i % 3 ? ".25" : ".6"} transform={`rotate(${10 * i})`} />)}
+          <g transform={`rotate(${tilt})`}>{rings.map((r) => <ellipse rx={rx} ry={r.ry} transform={r.t} stroke={r.c} stroke-width="1.25" stroke-opacity=".78" />)}</g>
+        </svg>
+      </div>
+    )}
+    {photo && <div class="mast-media"><div class="mast-frame"><Hero id={photo} alt="" eager sizes="(min-width:1024px) 520px, 100vw" /></div></div>}
+    {portrait && <div class="mast-media"><div class="mast-frame"><img src={portrait.src} alt={portrait.alt} class="absolute inset-0 w-full h-full object-cover" style="object-position:50% 22%" fetchpriority="high" /></div></div>}
+    {stats.length > 0 && <dl class="mast-stats">{stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>}
+  </div>
+</section>

@@ -41,7 +41,7 @@ We do not sell your personal information to third parties.`
 **What this means for you:**
 - Clicking our affiliate links may result in a tracking cookie being set by the merchant
 - We earn a commission if you make a purchase, at no extra cost to you
-- This commission funding enables us to continue independent research and testing
+- This commission funding enables us to continue independent research
 - Our editorial recommendations are never influenced by commission rates
 
 We disclose all affiliate relationships clearly on every page that contains them.`
@@ -95,23 +95,13 @@ Always seek the advice of your physician or qualified healthcare provider with a
     },
     {
       title: 'Changes to This Policy',
-      content: `We may update this privacy policy from time to time. The date of the most recent revision appears at the bottom of this page. We encourage you to review this policy periodically.`
+      content: `We may update this privacy policy from time to time. The date of the most recent revision appears at the top of this page. We encourage you to review this policy periodically.`
     },
   ]
 
   return (
-    <div className="pt-28 pb-24 min-h-screen">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="mb-12">
-          <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Legal</p>
-          <h1 className="font-display text-5xl text-ink mb-4">Privacy Policy</h1>
-          <p className="text-muted leading-relaxed">Last updated: January 2025</p>
-          <p className="text-muted leading-relaxed mt-3">
-            Longevity Intel (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is committed to protecting your privacy.
-            This policy explains how we collect, use, and safeguard your information when you visit thelongevityintel.com.
-          </p>
-        </AnimatedSection>
-
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 legal">
         <div className="space-y-10">
           {sections.map((section, i) => (
             <AnimatedSection key={section.title} delay={i * 0.04}>
@@ -119,9 +109,10 @@ Always seek the advice of your physician or qualified healthcare provider with a
                 <h2 className="font-display text-2xl text-ink mb-4">{section.title}</h2>
                 <div className="text-muted text-sm leading-relaxed space-y-3">
                   {section.content.split('\n\n').map((para, j) => (
-                    <p key={j} className={para.startsWith('**') ? 'font-medium text-ink' : ''}>
-                      {para.replace(/\*\*(.*?)\*\*/g, '$1')}
-                    </p>
+                    <div key={j}>
+                      {para.split('\n').some(l => !l.startsWith('- ')) && <p className={para.startsWith('**') ? 'font-medium text-ink' : ''}>{para.split('\n').filter(l => !l.startsWith('- ')).join(' ').replace(/\*\*(.*?)\*\*/g, '$1')}</p>}
+                      {para.includes('- ') && para.split('\n').some(l => l.startsWith('- ')) && <ul className="list-disc pl-5 mt-1 space-y-1">{para.split('\n').filter(l => l.startsWith('- ')).map(l => <li key={l}>{l.slice(2).replace(/\*\*(.*?)\*\*/g, '$1')}</li>)}</ul>}
+                    </div>
                   ))}
                 </div>
               </div>

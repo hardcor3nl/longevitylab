@@ -112,4 +112,4 @@ export function citeBibtex(c: CiteSpec): string {
 }
 
 /** Theme for sites without bespoke tokens: follows the surrounding text colour, so it works on light and dark pages. */
-export const LK_ADAPTIVE = "--lk-bg:transparent;--lk-ink:currentColor;--lk-muted:color-mix(in srgb,currentColor 82%,transparent);--lk-line:color-mix(in srgb,currentColor 30%,transparent);--lk-accent:currentColor;--lk-btn:#1d4ed8;--lk-btn-ink:#fff;--lk-field:color-mix(in srgb,currentColor 7%,transparent);--lk-field-ink:currentColor";
+export const LK_ADAPTIVE = "--lk-bg:var(--surface,transparent);--lk-ink:currentColor;--lk-muted:color-mix(in srgb,currentColor 82%,transparent);--lk-line:var(--border,color-mix(in srgb,currentColor 30%,transparent));--lk-accent:currentColor;--lk-btn:#005fa6;--lk-btn-ink:#fff;--lk-field:color-mix(in srgb,currentColor 7%,transparent);--lk-field-ink:currentColor";

@@ -25,31 +25,18 @@ const scoringCriteria = [
 
 export default function AboutPage() {
   return (
-    <div className="pt-28 pb-24">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="mast-body pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
-        <AnimatedSection className="mb-16">
-          <p className="font-mono text-xs uppercase tracking-widest text-green-bright mb-3">Our Mission</p>
-          <h1 className="font-display text-5xl sm:text-6xl text-ink mb-6 leading-tight">
-            Science-First.<br />
-            <span className="text-green dark:text-green-bright">Always Independent.</span>
-          </h1>
-          <p className="text-muted text-xl leading-relaxed max-w-3xl">
-            Longevity Intel exists because the longevity space is flooded with pseudoscience,
-            marketing disguised as research, and conflicts of interest that compromise editorial integrity.
-            We&apos;re building the resource we wish existed.
-          </p>
-        </AnimatedSection>
-
         {/* Methodology grid */}
         <AnimatedSection className="mb-16" delay={0.1}>
-          <h2 className="font-display text-3xl text-ink mb-6">How We Work</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <h2 className="font-display text-3xl text-ink mb-6">How we work</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {methodology.map(({ icon: Icon, title, description }) => (
               <div key={title} className="bg-surface border border-border rounded-2xl p-6">
-                <div className="w-10 h-10 rounded-xl bg-green/10 border border-green/20 flex items-center justify-center mb-4">
-                  <Icon className="w-5 h-5 text-green-bright" />
+                <div className="icon-tile mb-4">
+                  <Icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-display text-xl text-ink mb-2">{title}</h3>
                 <p className="text-muted text-sm leading-relaxed">{description}</p>
@@ -86,7 +73,7 @@ export default function AboutPage() {
 
         {/* Editorial attribution */}
         <AnimatedSection className="mb-16" delay={0.2}>
-          <h2 className="font-display text-3xl text-ink mb-6">Editorial Attribution</h2>
+          <h2 className="font-display text-3xl text-ink mb-6">Editorial attribution</h2>
           <div className="bg-surface border border-border rounded-2xl p-6">
             <h3 className="font-display text-xl text-ink mb-2">Longevity Intel Editorial Team</h3>
             <p className="text-muted text-sm leading-relaxed">

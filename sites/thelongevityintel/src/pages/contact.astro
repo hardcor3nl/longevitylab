@@ -1,9 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
+import Masthead from "../components/Masthead.astro";
 import Page from "../legacy/pages/contact.tsx";
 import meta from "../legacy/pageMeta.json";
 const m = (meta as any)["contact"];
 ---
 <Base title={`${m.title} | Longevity Intel`} description={m.description} path="/contact">
+  <Masthead crumbs={[{ name: "Home", href: "/" }, { name: "Contact" }]} kicker="Get in touch" title="Contact" accent="us." lede="Have a question about our reviews, a correction to report, or interested in working together? We read every message." shape="trust" />
   <Page client:load />
 </Base>

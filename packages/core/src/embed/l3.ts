@@ -61,7 +61,7 @@ export function fetchSnippet(origin: string, path: string, format: "json" | "csv
   const url = origin.replace(/\/$/, "") + path;
   return format === "json"
     ? `const res = await fetch("${url}");\nconst data = await res.json();\nconsole.log(Array.isArray(data) ? data.length : Object.keys(data));`
-    : `const res = await fetch("${url}");\nconst rows = (await res.text()).trim().split(/\r?\n/);\nconsole.log(rows.length - 1, "rows");`;
+    : `const res = await fetch("${url}");\nconst rows = (await res.text()).trim().split(/\\r?\\n/);\nconsole.log(rows.length - 1, "rows");`;
 }
 
 /** Median of a list of numbers (used by press facts). */

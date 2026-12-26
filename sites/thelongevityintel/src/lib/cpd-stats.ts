@@ -41,7 +41,7 @@ export const stats = {
   under10: costed.filter((r) => r.costPerStudyDosePerMonth < 10).length, over100: costed.filter((r) => r.costPerStudyDosePerMonth > 100).length,
 };
 
-const theme = { ...DEFAULT_THEME, bg: "#f5f2eb", bar: "#1a6b3a", bar2: "#8a5300" };
+const theme = { ...DEFAULT_THEME, bg: "#ffffff", ink: "#0b2137", muted: "#4d6175", grid: "#d7e1eb", bar: "#005fa6", bar2: "#8a5300" };
 const domain = site.origin.replace("https://", "");
 const costItems: BarItem[] = byCompound.filter((c) => c.medianCost != null).sort((a, b) => a.medianCost! - b.medianCost!).map((c) => ({ label: shortCompound(c.compound), value: c.medianCost! }));
 const testItems: BarItem[] = (["named", "unnamed", "none"] as Testing[]).map((k) => ({ label: k === "named" ? "Named certification" : k === "unnamed" ? "Unnamed or self-stated" : "None stated", value: cls[k], highlight: k === "none" }));
